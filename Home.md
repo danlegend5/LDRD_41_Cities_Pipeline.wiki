@@ -12,7 +12,7 @@ Edit the file `<dir>/LDDA_MFD_Project1_Pipeline/config/bashrc` by inserting the 
 
 `export PYTHONPATH="<dir>:$PYTHONPATH"`
 
-Edit the file `<dir>/LDDA_MFD_Project1_Pipeline/config/config.py` to set the parameters as appropriate (e.g. input and output directories).
+Edit the file `<dir>/LDDA_MFD_Project1_Pipeline/config/config.py` to set the parameters as appropriate (e.g. the input and output directories).
 
 Add the following line to your `.bashrc` file in your home directory:
 
