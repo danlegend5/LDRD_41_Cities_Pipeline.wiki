@@ -6,6 +6,6 @@ To run this pipeline, you will need:
 
 Clone the repository into a destination directory `<dir>` of your choice.
 
-Edit the file `<dir>/LDDA_MFD_Project1_Pipeline/config/bashrc` by inserting the chosen directory <dir> into the line:
+Edit the file `<dir>/LDDA_MFD_Project1_Pipeline/config/bashrc` by inserting the chosen directory `<dir>` into the line:
 
 `export PYTHONPATH="<dir>:$PYTHONPATH"`
