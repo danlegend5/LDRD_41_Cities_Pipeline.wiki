@@ -4,7 +4,7 @@ Welcome to the wiki for the **Loop Detector Data Analysis MFD Project 1** pipeli
 
 To run this pipeline, you will need:
 
-- Python 3.7.3 (with: astropy 3.2.1)
+- `python 3.7.3` (with: `astropy 3.2.1`)
 
 - The data on the loop detector locations, associated roads, and the underlying transport network. Please contact us for access.
 
