@@ -1,10 +1,14 @@
 Welcome to the wiki for the **Loop Detector Data Analysis MFD Project 1** pipeline.
 
+### Requirements ###
+
 To run this pipeline, you will need:
 
 - Python 3.7.3 (with: astropy 3.2.1)
 
 - The data on the loop detector locations, associated roads, and the underlying transport network. Please contact us for access.
+
+### Installation And Configuration ###
 
 Clone the repository into a destination directory `<dir>/LDDA_MFD_Project1_Pipeline` of your choice.
 
@@ -22,7 +26,9 @@ Source the `.bashrc` file in your home directory for the change to have effect:
 
 `source .bashrc`
 
-Then run each stage of the pipeline in turn as follows:
+### Running The Pipeline ###
+
+To run each stage of the pipeline, issue the following commands in order:
 
 `./s0_import_and_organise_data.py`
 
