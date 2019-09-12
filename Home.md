@@ -4,7 +4,7 @@ To run this pipeline, you will need:
 
 - Python 3.7.3 (with: astropy 3.2.1)
 
-- The data on the loop detector locations, associated roads, and the underlying transport network. Please contact us.
+- The data on the loop detector locations, associated roads, and the underlying transport network. Please contact us for access.
 
 Clone the repository into a destination directory `<dir>` of your choice.
 
