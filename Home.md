@@ -28,7 +28,7 @@ To run this pipeline, you will need:
 
 ### Running The Pipeline ###
 
-To run each stage of the pipeline, issue the following commands in order:
+To run each stage of the pipeline, from within the directory `<dir>/LDDA_MFD_Project1_Pipeline`, issue the following commands in order:
 
 `./s0_import_and_organise_data.py`
 
