@@ -10,19 +10,19 @@ To run this pipeline, you will need:
 
 ### Installation And Configuration ###
 
-Clone the repository into a destination directory `<dir>/LDDA_MFD_Project1_Pipeline` of your choice.
+(i) Clone the repository into a destination directory `<dir>/LDDA_MFD_Project1_Pipeline` of your choice.
 
-Edit the file `<dir>/LDDA_MFD_Project1_Pipeline/config/bashrc` by inserting the destination directory `<dir>` into the line:
+(ii) Edit the file `<dir>/LDDA_MFD_Project1_Pipeline/config/bashrc` by inserting the destination directory `<dir>` into the line:
 
 `export PYTHONPATH="<dir>:$PYTHONPATH"`
 
-Edit the file `<dir>/LDDA_MFD_Project1_Pipeline/config/config.py` to set the parameters as appropriate (e.g. the input and output directories).
+(iii) Edit the file `<dir>/LDDA_MFD_Project1_Pipeline/config/config.py` to set the parameters as appropriate (e.g. the input and output directories).
 
-Add the following line to your `.bashrc` file in your home directory:
+(iv) Add the following line to your `.bashrc` file in your home directory:
 
 `source <dir>/LDDA_MFD_Project1_Pipeline/config/bashrc`
 
-Source the `.bashrc` file in your home directory for the change to have effect:
+(v) Source the `.bashrc` file in your home directory for the change to have effect:
 
 `source .bashrc`
 
