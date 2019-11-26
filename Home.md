@@ -1,4 +1,4 @@
-Welcome to the wiki for the **Loop Detector Data Analysis MFD Project 1** pipeline.
+Welcome to the wiki for the **Loop Detector Reformatted Data 41 Cities** pipeline.
 
 ### Requirements ###
 
@@ -10,17 +10,17 @@ To run this pipeline, you will need:
 
 ### Installation And Configuration ###
 
-(i) Clone the repository into a destination directory `<dir>/LDDA_MFD_Project1_Pipeline` of your choice.
+(i) Clone the repository into a destination directory `<dir>/LDRD_41_Cities_Pipeline` of your choice.
 
-(ii) Edit the file `<dir>/LDDA_MFD_Project1_Pipeline/config/bashrc` by inserting the destination directory `<dir>` into the line:
+(ii) Edit the file `<dir>/LDRD_41_Cities_Pipeline/config/bashrc` by inserting the destination directory `<dir>` into the line:
 
 `export PYTHONPATH="<dir>:$PYTHONPATH"`
 
-(iii) Edit the file `<dir>/LDDA_MFD_Project1_Pipeline/config/config.py` to set the parameters as appropriate (e.g. the input and output directories).
+(iii) Edit the file `<dir>/LDRD_41_Cities_Pipeline/config/config.py` to set the parameters as appropriate (e.g. the input and output directories).
 
 (iv) Add the following line to your `.bashrc` file in your home directory:
 
-`source <dir>/LDDA_MFD_Project1_Pipeline/config/bashrc`
+`source <dir>/LDRD_41_Cities_Pipeline/config/bashrc`
 
 (v) Source the `.bashrc` file in your home directory for the change to have effect:
 
@@ -28,7 +28,7 @@ To run this pipeline, you will need:
 
 ### Running The Pipeline ###
 
-To run each stage of the pipeline, from within the directory `<dir>/LDDA_MFD_Project1_Pipeline`, issue the following commands in order:
+To run each stage of the pipeline, from within the directory `<dir>/LDRD_41_Cities_Pipeline`, issue the following commands in order:
 
 `./s0_import_and_organise_data.py`
 
