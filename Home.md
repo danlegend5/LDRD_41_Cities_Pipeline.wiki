@@ -31,5 +31,6 @@ To run this pipeline, you will need:
 To run each stage of the pipeline, from within the directory `<dir>/LDRD_41_Cities_Pipeline`, issue the following commands in order:
 
 `./s0_import_and_organise_data.py`
+`./s1_filter_data.py`
 
 Note that a description of each stage is available in each script file.
