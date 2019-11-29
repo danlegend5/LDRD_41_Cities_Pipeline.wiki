@@ -9,88 +9,14 @@ three possible sources:
 (iii) Loop detectors and bluetooth => Loop detectors provide flow measurements, while bluetooth provides
                                       speed measurements, but there are no (useful) occupancy measurements.
 
-City:        Data source:
+The cities in group (i) are:
 
--------------------------
+augsburg, basel, bern, bordeaux, bremen, cagliari, constance, darmstadt, duisburg, essen, frankfurt, graz, hamburg, kassel, london, losangeles, luzern, madrid, marseille, munich, paris, santander, speyer, strasbourg, stuttgart, taipeh, tokyo, toronto, toulouse, vilnius, wolfsburg, zurich
+    
+The cities in group (ii) are:
 
-augsburg     (i)
+birmingham, bolton, innsbruck, manchester, rotterdam, torino
 
-basel        (i)
+The cities in group (iii) are:
 
-bern         (i)
-
-birmingham   (ii)
-
-bolton       (ii)
-
-bordeaux     (i)
-
-bremen       (i)
-
-cagliari     (i)
-
-constance    (i)
-
-darmstadt    (i)
-
-duisburg     (i)
-
-essen        (i)
-
-frankfurt    (i)
-
-graz         (i)
-
-groningen    (iii)
-
-hamburg      (i)
-
-innsbruck    (ii)
-
-kassel       (i)
-
-london       (i)
-
-losangeles   (i)
-
-luzern       (i)
-
-madrid       (i)
-
-melbourne    (iii)
-
-manchester   (ii)
-
-marseille    (i)
-
-munich       (i)
-
-paris        (i)
-
-rotterdam    (ii)
-
-santander    (i)
-
-speyer       (i)
-
-strasbourg   (i)
-
-stuttgart    (i)
-
-taipeh       (i)
-
-tokyo        (i)
-
-torino       (ii)
-
-toronto      (i)
-
-toulouse     (i)
-
-utrecht      (iii)
-
-vilnius      (i)
-
-wolfsburg    (i)
-
-zurich       (i)
+groningen, melbourne, utrecht
