@@ -4,6 +4,6 @@
 
 - The data on the loop detector locations is stored in the file `detectors.csv`. This file has data on 23,767 detectors with one line per detector. There are 23,766 **unique** "city + detector ID" entries. The columns in this file are:
 
-`detid` = The detector ID
+    `detid` = The detector ID
 
-`length` = The length of the associated link (km) [always positive; range 0.007 to 16.684]
+    `length` = The length of the associated link (km) [always positive; range 0.007 to 16.684]
