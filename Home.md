@@ -38,9 +38,9 @@ Note that a description of each stage is available in each script file.
 
 ### Links ###
 
-- [[Data provenance for each city|Data Provenance]]
+- [[Data provenance|Data Provenance]]
 
-- [[Description of original data|Description Of Original Data]]
+- [[Description of the original data|Description Of Original Data]]
 
 - [[Stage 0: Data format|Stage 0: Data Format]]
 
