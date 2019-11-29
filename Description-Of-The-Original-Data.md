@@ -2,4 +2,6 @@
 
 - The document `spatial_data_preparation_description.docx` (from June 2017) describes how: (i) the raw traffic measurements were converted to time-interval aggregated data, (ii) the loop detector locations and corresponding lane coverage/links were prepared, and (iii) the underlying network data were prepared.
 
-- 
+- The data on the loop detector locations is stored in the file `detectors.csv`. This file has data on 23,767 detectors with one line per detector. There are 23,766 **unique** "city + detector ID" entries. The columns in this file are:
+
+    - `detid` = The detector ID
