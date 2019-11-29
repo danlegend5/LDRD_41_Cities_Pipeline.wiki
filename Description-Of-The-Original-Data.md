@@ -12,16 +12,16 @@
 
     `fclass` = Classification of the road where the loop detector is located.
 
-    `road` = Name of the road where the loop detector is located [many have unintelligible characters]
+    `road` = Name of the road where the loop detector is located [many have unintelligible characters].
 
-    `limit` = Speed limit (km/h) of the road where the loop detector is located, as taken from Open Street Maps [not very reliable; some entries are 'NA', 0.0, or strings]
+    `limit` = Speed limit (km/h) of the road where the loop detector is located, as taken from Open Street Maps [not very reliable; some entries are 'NA', 0.0, or strings].
 
-    `citycode` = City name [41 unique values; some are in uppercase letters, while others are in lowercase letters]
+    `citycode` = City name [41 unique values; some are in uppercase letters, while others are in lowercase letters].
 
     `lanes` = Number of lanes covered by the loop detector.
 
-    `linkid` = An ID number for the road where the loop detector is located.
+    `linkid` = An ID number for the road where the loop detector is located [range 0 to 5268].
 
-    `coords.x1` = Longitude (deg) of the loop detector [WGS84 - World geodetic system 1984]
+    `coords.x1` = Longitude (deg) of the loop detector [WGS84 - World geodetic system 1984].
 
-    `coords.x2` = Latitude (deg) of the loop detector [WGS84 - World geodetic system 1984]
+    `coords.x2` = Latitude (deg) of the loop detector [WGS84 - World geodetic system 1984].
