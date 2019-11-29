@@ -44,6 +44,6 @@ Note that a description of each stage is available in each script file.
 
 - [[Stage 0: Data format|Stage 0: Data Format]]
 
-- [[Stage 1: Data format|Stage 0: Data Format]]
+- [[Stage 1: Data format|Stage 1: Data Format]]
 
-- [[Stage 2: Data format|Stage 0: Data Format]]
+- [[Stage 2: Data format|Stage 2: Data Format]]
