@@ -6,7 +6,7 @@
 
     `detid` = Detector ID [some entries have spaces].
 
-    `length` = Length of the road where the loop detector is located (km) [always positive; range 0.007 to 16.684].
+    `length` = Length (km) of the road where the loop detector is located [always positive; range 0.007 to 16.684].
 
     `pos` = Loop detector location as a distance (km) from the downstream intersection [some values are 'NA'; range 0.0 to 6.674].
 
