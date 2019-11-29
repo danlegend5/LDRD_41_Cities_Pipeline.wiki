@@ -40,7 +40,7 @@ Note that a description of each stage is available in each script file.
 
 - [[Data provenance|Data Provenance]]
 
-- [[Description of the original data|Description Of Original Data]]
+- [[Description of the original data|Description Of The Original Data]]
 
 - [[Stage 0: Data format|Stage 0: Data Format]]
 
