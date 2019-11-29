@@ -16,7 +16,7 @@
 
     `limit` = Speed limit (km/h) of the road where the loop detector is located, as taken from Open Street Maps [not very reliable; some entries are 'NA', 0.0, or strings]
 
-    `citycode` = City name [some are in uppercase letters, while others are in lowercase letters]
+    `citycode` = City name [41 unique values; some are in uppercase letters, while others are in lowercase letters]
 
     `lanes` = Number of lanes covered by the loop detector.
 
