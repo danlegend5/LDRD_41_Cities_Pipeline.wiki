@@ -1,4 +1,4 @@
-The source of the "detector" measurements for each city are listed below. Data for a city come from one of
+The source of the "detector" measurements for each city is listed below. Data for a city come from one of
 three possible sources:
 
 (i) Loop detectors => Provide flow and occupancy measurements, but no speed measurements.
