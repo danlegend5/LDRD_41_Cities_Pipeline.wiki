@@ -6,7 +6,7 @@
 
     (i) `POSITION` < 0 (45??? loop detectors rejected)
 
-    (ii) `ROAD_CLASS` in the set {'cycleway', 'footway', 'other', 'path', 'pedestrian'} (216??? loop detectors rejected)
+    (ii) `ROAD_CLASS` from the set: {'cycleway', 'footway', 'other', 'path', 'pedestrian'} (216??? loop detectors rejected)
 
     (iii) `NLANES` <= 0 (4??? loop detectors rejected)
 
@@ -47,3 +47,85 @@
         - Acceptable range: -90.0 to 90.0
 
         - No bad values
+
+    `LENGTH`:
+
+        - FLOAT64
+
+        - Length (km) of the corresponding link road
+
+        - Acceptable range: positive
+
+        - No bad values
+
+    `POSITION`:
+
+        - FLOAT64
+
+        - Loop detector location as a ratio of distance from the downstream intersection to the length of the link road
+
+        - Acceptable range: 0.0 to 1.0
+
+        - No bad values
+
+    `ROAD_CLASS`:
+
+        - STRING
+
+        - Classification of the corresponding link road (from Open Street Maps)
+
+        - Acceptable values from the set: {'living_street', 'motorway', 'motorway_link', 'primary', 'primary_link', 'residential', 'secondary', 'secondary_link', 'service', 'tertiary', 'tertiary_link', 'trunk', 'trunk_link', 'uncalssified'}
+
+    `SPEED_LIMIT`:
+
+        - FLOAT64
+
+        - Speed limit (km/h) of the corresponding link road (from Open Street Maps)
+
+        - Acceptable range: positive
+
+        - Bad values = -1.0
+
+    `NLANES`:
+
+        - INT32
+
+        - Number of lanes covered by the loop detector
+
+        - Acceptable range: positive
+
+        - No bad values
+
+    `LINK_ID`:
+
+        - INT32
+
+        - An ID number for the corresponding link road
+
+        - Acceptable range: non-negative
+
+        - Bad values = -1
+
+    `LINK_PTS_LONGITUDE`:
+
+        - FLOAT64 100-vector
+
+        - Longitudes (deg) of the points mapping out the corresponding link road
+
+        - Acceptable range: -180.0 to 180.0
+
+    `LINK_PTS_LATITUDE`:
+
+        - FLOAT64 100-vector
+
+        - Latitudes (deg) of the points mapping out the corresponding link road
+
+        - Acceptable range: -90.0 to 90.0
+
+    `LINK_PTS_FLAG`:
+
+        - INT32 100-vector
+
+        - Vector of flags indicating which points map out the corresponding link road [0 = Ignore; 1 = Point on the link road]
+
+        - The order of the points is from the beginning to the end of the vector
