@@ -111,3 +111,65 @@
         - Vector of flags indicating which points map out the corresponding link road [0 = Ignore; 1 = Point on the link road]
 
         - The order of the points is from the beginning to the end of the vector
+
+- The data on the loop detector measurements (raw) are stored in FITS binary table files with names of the form:
+
+    `<config.output_dir>/s0.Loop.Detector.Measurements.Raw/<COUNTRY>/<CITY>/<DETECTOR_ID>/measurements.raw.<COUNTRY>.<CITY>.<DETECTOR_ID>.fits`
+
+    There are **23,774 files**, with a total of 294,923,524 rows, of which **289,012,554 are unique**. In each file, the rows are sorted by DATE and then INTERVAL_START. The columns in each file are as follows:
+
+    `DATE`:
+
+        - STRING
+
+        - Date (YYYY-MM-DD) on which the measurement was taken (local time)
+
+        - Actual range: 2008-05-16 to 2018-06-30 [Bad values = 0000-00-00]
+
+    `INTERVAL_START`:
+
+        - INT32
+
+        - Time at the start of the aggregation time-interval (seconds after midnight local time)
+
+        - Acceptable range: non-negative
+
+        - Actual range: 0 to 86400 [Bad values = -1]
+
+    `FLOW`:
+
+        - FLOAT64
+
+        - Vehicle count in the aggregation time-interval scaled to 1 hour (veh/hour; flow)
+
+        - Acceptable range: non-negative
+
+        - Bad values = -1.0
+
+    `OCCUPANCY`:
+
+        - FLOAT64
+
+        - Fraction of time in the aggregation time-interval that the loop detector is occupied (occupancy)
+
+        - Acceptable range: 0.0 to 1.0
+
+        - Actual range: 0.0 to 1.0 [Bad values = -1.0]
+
+    `ERROR_FLAG`:
+
+        - INT32
+
+        - Flag indicating an error
+
+        - Acceptable values: 0 (no error) or 1 (error)
+
+    `SPEED`:
+
+        - FLOAT64
+
+        - Average vehicle speed (km/h) in the aggregation time-interval
+
+        - Acceptable range: non-negative
+
+        - Bad values = -1.0
