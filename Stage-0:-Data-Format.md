@@ -2,7 +2,7 @@
 
     `<config.output_dir>/s0.Loop.Detector.Locations/detectors.<COUNTRY>.<CITY>.fits`
 
-    There are **41 files**, with a total of 23,767 rows, of which **23,766 are unique**. In each file, the rows are sorted by LATITUDE. The columns in each file are as follows:
+    There are **41 files**, with a total of 23,767 rows, of which **23,766 correspond to unique detectors**. In each file, the rows are sorted by `LATITUDE`. The columns in each file are as follows:
 
     `DETECTOR_ID`:
 
@@ -18,7 +18,7 @@
 
         - Longitude (deg) of the loop detector
 
-        - Acceptable range: -180 to 180
+        - Acceptable range: -180.0 to 180.0
 
         - Actual range: -118.303 to 145.080 [No bad values]
 
@@ -28,7 +28,7 @@
 
         - Latitude (deg) of the loop detector
 
-        - Acceptable range: -90 to 90
+        - Acceptable range: -90.0 to 90.0
 
         - Actual range: -37.87 to 54.70 [No bad values]
 
@@ -94,7 +94,7 @@
 
         - Longitudes (deg) of the points mapping out the corresponding link road
 
-        - Acceptable range: -180 to 180
+        - Acceptable range: -180.0 to 180.0
 
     `LINK_PTS_LATITUDE`:
 
@@ -102,7 +102,7 @@
 
         - Latitudes (deg) of the points mapping out the corresponding link road
 
-        - Acceptable range: -180 to 180
+        - Acceptable range: -90.0 to 90.0
 
     `LINK_PTS_FLAG`:
 
@@ -116,7 +116,7 @@
 
     `<config.output_dir>/s0.Loop.Detector.Measurements.Raw/<COUNTRY>/<CITY>/<DETECTOR_ID>/measurements.raw.<COUNTRY>.<CITY>.<DETECTOR_ID>.fits`
 
-    There are **23,774 files**, with a total of 294,923,524 rows, of which **289,012,554 are unique**. In each file, the rows are sorted by DATE and then INTERVAL_START. The columns in each file are as follows:
+    There are **23,774 files**, with a total of **289,012,554 rows** (all unique). For a specific "CITY + DETECTOR_ID", any rows with duplicated "`DATE` + `INTERVAL_START`" entries are flagged with "`ERROR_FLAG` = 1". In each file, the rows are sorted by `DATE` and then `INTERVAL_START`. The columns in each file are as follows:
 
     `DATE`:
 
