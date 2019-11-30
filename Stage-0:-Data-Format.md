@@ -46,7 +46,7 @@
 
         - FLOAT64
 
-        - Loop detector location as a distance (km) from the downstream intersection.
+        - Loop detector location as a distance (km) from the downstream intersection
 
         - Acceptable range: non-negative
 
