@@ -46,13 +46,13 @@
 
     `day` = Date (YYYY-MM-DD) on which the measurement was taken (local time) [range 2008-05-16 to 2018-02-26].
 
-    `interval` = Time at the start of the aggregation interval (seconds after midnight local time).
+    `interval` = Time at the start of the aggregation time-interval (seconds after midnight local time).
 
     `detid` = Detector ID [some entries have spaces].
 
     `flow` = Vehicle count in the aggregation time-interval scaled to 1 hour (veh/hour; flow).
 
-    `occ` = Fraction of time in the aggregation interval that the loop detector is occupied (occupancy).
+    `occ` = Fraction of time in the aggregation time-interval that the loop detector is occupied (occupancy).
 
     `error` = Flag indicating an error [values 0 and 'NA' are not errors; values 1 and 2 are errors].
 
@@ -78,7 +78,7 @@
 
     `flow` = Vehicle count in the aggregation time-interval scaled to 1 hour (veh/hour; flow).
 
-    `occ` = Fraction of time in the aggregation interval that the loop detector is occupied (occupancy).
+    `occ` = Fraction of time in the aggregation time-interval that the loop detector is occupied (occupancy).
 
     `speed` = Average vehicle speed (km/h) in the aggregation time-interval.
 
@@ -88,4 +88,4 @@
 
     `arima.speed` = ARIMA-smoothed average vehicle speed (km/h) in the aggregation time-interval.
 
-    `interval` = Time at the start of the aggregation interval (seconds after midnight local time).
+    `interval` = Time at the start of the aggregation time-interval (seconds after midnight local time).
