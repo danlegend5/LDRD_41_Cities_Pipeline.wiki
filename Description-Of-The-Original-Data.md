@@ -52,11 +52,18 @@
 
     `flow` = Vehicle count in the aggregation time-interval scaled to 1 hour (veh/hour; flow).
 
-    `occ` = Fraction of time in the aggregation interval that the loop detector is occupied.
+    `occ` = Fraction of time in the aggregation interval that the loop detector is occupied (occupancy).
 
     `error` = Flag indicating an error [values 0 and 'NA' are not errors; values 1 and 2 are errors].
 
     `city` = City name [41 unique values; all are in lowercase letters].
 
-    `speed` = Average speed (km/h) in the aggregation time-interval.
+    `speed` = Average vehicle speed (km/h) in the aggregation time-interval.
     
+- The file `loops_measurements_arima.csv` stores the ARIMA-smoothed loop detector flow, occupancy, and speed measurements. This file has 123,322,998 rows with one row per measurement. There are **123,319,071 unique** rows. The data on 'innsbruck' and 'zurich' should be ignored. The columns in this file are the same as in `loops_measurements.csv`, except for the following extra columns:
+
+    `arima.flow` = ARIMA-smoothed flow (veh/hour).
+
+    `arima.occ` = ARIMA-smoothed occupancy.
+
+    `arima.speed` = ARIMA-smoothed average vehicle speed (km/h) in the aggregation time-interval.
