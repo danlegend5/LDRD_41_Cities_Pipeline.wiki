@@ -89,3 +89,25 @@
     `arima.speed` = ARIMA-smoothed average vehicle speed (km/h) in the aggregation time-interval.
 
     `interval` = Time at the start of the aggregation time-interval (seconds after midnight local time).
+
+- The file `loops_measurements_zurich_corrected.csv` stores the corrected data for 'zurich'. This file has 2,551,754 rows with one row per measurement. There are **2,551,754 unique** rows. The columns in this file are:
+
+    `day` = Date (DD-MM-YYYY) on which the measurement was taken (local time).
+
+    `detid` = Detector ID.
+
+    `outlier` = Ignore.
+
+    `flow` = Vehicle count in the aggregation time-interval scaled to 1 hour (veh/hour; flow).
+
+    `occ` = Fraction of time in the aggregation time-interval that the loop detector is occupied (occupancy).
+
+    `error` = Flag indicating an error [values 0 and 'NA' are not errors; values 1 and 2 are errors].
+
+    `plaus` = Ignore.
+
+    `arima.flow` = ARIMA-smoothed flow (veh/hour).
+
+    `arima.occ` = ARIMA-smoothed occupancy.
+
+    `interval` = Time at the start of the aggregation time-interval (seconds after midnight local time).
