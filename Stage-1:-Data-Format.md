@@ -62,7 +62,7 @@
 
         - FLOAT64
 
-        - Loop detector location as a ratio of distance from the downstream intersection to the length of the link road
+        - Loop detector location as a ratio of the distance from the downstream intersection to the length of the link road
 
         - Acceptable range: 0.0 to 1.0
 
