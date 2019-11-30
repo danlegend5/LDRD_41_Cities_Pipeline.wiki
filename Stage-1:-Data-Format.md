@@ -130,6 +130,8 @@
 
         - The order of the points is from the beginning to the end of the vector
 
+------------------------------
+
 - The data on the loop detector measurements (raw) are stored in FITS binary table files with names of the form:
 
     `<config.output_dir>/s1.Loop.Detector.Measurements.Raw/<DATA_SOURCE>/<COUNTRY>/<CITY>/<DETECTOR_ID>/measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.<DETECTOR_ID>.fits`
