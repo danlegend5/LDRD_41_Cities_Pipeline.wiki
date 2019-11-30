@@ -198,6 +198,8 @@
 
         - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Speed' or 'LD.Flow.BT.Speed'
 
+------------------------------
+
 - The data on the loop detector measurements (ARIMA) are stored in FITS binary table files with names of the form:
 
     `<config.output_dir>/s1.Loop.Detector.Measurements.ARIMA/<DATA_SOURCE>/<COUNTRY>/<CITY>/<DETECTOR_ID>/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.<DETECTOR_ID>.fits`
@@ -297,6 +299,8 @@
         - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
         - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Speed' or 'LD.Flow.BT.Speed'
+
+------------------------------
 
 - Stage 1 creates two summary statistics files:
 
