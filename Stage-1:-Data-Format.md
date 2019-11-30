@@ -1,4 +1,4 @@
-The data on the loop detector locations and their corresponding link roads are stored in FITS binary table files with names of the form:
+The data on the **loop detector locations** and their corresponding link roads are stored in FITS binary table files with names of the form:
 
 `<config.output_dir>/s1.Loop.Detector.Locations/detectors.<DATA_SOURCE>.<COUNTRY>.<CITY>.fits`
 
@@ -132,7 +132,7 @@ The columns in each file are as follows:
 
 ------------------------------
 
-The data on the loop detector measurements (raw) are stored in FITS binary table files with names of the form:
+The data on the **loop detector measurements (raw)** are stored in FITS binary table files with names of the form:
 
 `<config.output_dir>/s1.Loop.Detector.Measurements.Raw/<DATA_SOURCE>/<COUNTRY>/<CITY>/<DETECTOR_ID>/measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.<DETECTOR_ID>.fits`
 
@@ -200,7 +200,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
 ------------------------------
 
-The data on the loop detector measurements (ARIMA) are stored in FITS binary table files with names of the form:
+The data on the **loop detector measurements (ARIMA)** are stored in FITS binary table files with names of the form:
 
 `<config.output_dir>/s1.Loop.Detector.Measurements.ARIMA/<DATA_SOURCE>/<COUNTRY>/<CITY>/<DETECTOR_ID>/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.<DETECTOR_ID>.fits`
 
@@ -302,7 +302,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
 ------------------------------
 
-Stage 1 creates two summary statistics files:
+Stage 1 creates two **summary statistics files**:
 
 `<config.output_dir>/s1.Loop.Detector.Locations/summary.statistics.of.detectors.per.city.txt`
 
