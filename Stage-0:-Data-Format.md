@@ -8,6 +8,30 @@
 
         - STRING
 
-        - Detector ID [only characters in the set {'_', '-', '+', '0', ..., '9', 'a', ..., 'z', 'A', ..., 'Z'}].
+        - Detector ID
 
-    `LONGITUDE` - FLOAT64 - (deg) = The longitude of the loop detector [acceptable range -180 to 180; actual range -118.303 to 145.080].
+        - Only characters in the set {'_', '-', '+', '0', ..., '9', 'a', ..., 'z', 'A', ..., 'Z'}]
+
+    `LONGITUDE`:
+
+        - FLOAT64
+
+        - deg
+
+        - The longitude (deg) of the loop detector
+
+        - Acceptable range -180 to 180
+
+        - Actual range -118.303 to 145.080
+
+    `LATITUDE`:
+
+        - FLOAT64
+
+        - deg
+
+        - The latitude (deg) of the loop detector
+
+        - Acceptable range -90 to 90
+
+        - Actual range -37.87 to 54.70
