@@ -10,7 +10,7 @@
 
     (iii) `NLANES` <= 0 (4??? loop detectors rejected)
 
-    (iv) Ambiguous rows with duplicated "`CITY` + `DETECTOR_ID`" (2??? loop detectors rejected)
+    (iv) Ambiguous rows with duplicated "`CITY` + `DETECTOR_ID`" values (2??? loop detectors rejected)
 
     (v) The corresponding raw loop detector measurements file does not exist (127??? loop detectors rejected)
 
