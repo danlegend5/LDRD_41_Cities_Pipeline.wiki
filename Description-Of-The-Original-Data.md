@@ -2,7 +2,7 @@
 
 - The document `spatial_data_preparation_description.docx` (from June 2017) describes how: (i) the raw traffic measurements were converted to time-interval aggregated data, (ii) the loop detector locations and corresponding lane coverage/links were prepared, and (iii) the underlying network data were prepared.
 
-- The data on the loop detector locations are stored in the file `detectors.csv`. This file has data on 23,767 detectors with one row per detector. There are **23,766 unique** "CITY + DETECTOR_ID" entries. The columns in this file are:
+- The data on the loop detector locations are stored in the file `detectors.csv`. This file has data on 23,767 detectors with one row per detector. There are **23,766 unique** "citycode + detid" entries. The columns in this file are:
 
     `detid` = Detector ID [some entries have spaces].
 
@@ -26,7 +26,7 @@
 
     `coords.x2` = Latitude (deg) of the loop detector [WGS84 - World geodetic system 1984].
 
-- The data on the roads where the loop detectors are located are stored in the file `links.csv`. These roads are referred to as link roads. This file has 143,389 rows with N rows corresponding to a single link road (N can vary). There are **143,389 unique** "CITY + DETECTOR_ID + ORDER" entries. The columns in this file are:
+- The data on the roads where the loop detectors are located are stored in the file `links.csv`. These roads are referred to as link roads. This file has 143,389 rows with N rows corresponding to a single link road (N can vary). There are **143,389 unique** "city + id + order" entries. The columns in this file are:
 
     `long` = Longitude (deg) of a point on a link road [WGS84 - World geodetic system 1984].
 
