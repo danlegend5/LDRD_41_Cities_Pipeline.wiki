@@ -195,3 +195,103 @@
         - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
         - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Speed' or 'LD.Flow.BT.Speed'
+
+- The data on the loop detector measurements (ARIMA) are stored in FITS binary table files with names of the form:
+
+    `<config.output_dir>/s1.Loop.Detector.Measurements.ARIMA/<DATA_SOURCE>/<COUNTRY>/<CITY>/<DETECTOR_ID>/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.<DETECTOR_ID>.fits`
+
+    where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD.Flow.BT.Speed'. There are **16,103??? files**, with a total of **189,586,474??? rows** (all unique), where **166,974,571??? of these are good measurements**. For a specific "`CITY` + `DETECTOR_ID`" (i.e. for a specific file), any rows with duplicated "`DATE` + `INTERVAL_START`" entries are flagged with "`ERROR_FLAG` = 1". In each file, the rows are sorted by `DATE` and then `INTERVAL_START`. The columns in each file are as follows:
+
+    `DATE`:
+
+        - STRING
+
+        - Date (YYYY-MM-DD) on which the measurement was taken (local time)
+
+        - No bad values
+
+    `INTERVAL_START`:
+
+        - INT32
+
+        - Time at the start of the aggregation time-interval (seconds after midnight local time)
+
+        - Acceptable range: non-negative
+
+        - No bad values
+
+    `FLOW`:
+
+        - FLOAT64
+
+        - Vehicle count in the aggregation time-interval scaled to 1 hour (veh/hour; flow)
+
+        - Acceptable range: non-negative
+
+        - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+
+    `OCCUPANCY`:
+
+        - FLOAT64
+
+        - Fraction of time in the aggregation time-interval that the loop detector is occupied (occupancy)
+
+        - Acceptable range: 0.0 to 1.0
+
+        - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+
+        - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy'
+
+    `ERROR_FLAG`:
+
+        - INT32
+
+        - Flag indicating an error
+
+        - Acceptable values: 0 (no error) or 1 (error)
+
+    `SPEED`:
+
+        - FLOAT64
+
+        - Average vehicle speed (km/h) in the aggregation time-interval
+
+        - Acceptable range: non-negative
+
+        - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+
+        - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Speed' or 'LD.Flow.BT.Speed'
+
+    `ARIMA_FLOW`:
+
+        - FLOAT64
+
+        - ARIMA-smoothed flow (veh/hour)
+
+        - Acceptable range: non-negative
+
+        - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+
+    `ARIMA_OCCUPANCY`:
+
+        - FLOAT64
+
+        - ARIMA-smoothed occupancy
+
+        - Acceptable range: 0.0 to 1.0
+
+        - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+
+        - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy'
+
+    `ARIMA_SPEED`:
+
+        - FLOAT64
+
+        - ARIMA-smoothed average vehicle speed (km/h) in the aggregation time-interval
+
+        - Acceptable range: non-negative
+
+        - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+
+        - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Speed' or 'LD.Flow.BT.Speed'
