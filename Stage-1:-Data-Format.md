@@ -194,4 +194,4 @@
 
         - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
-        - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Speed' or DATA_SOURCE = 'LD.Flow.BT.Speed'
+        - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Speed' or 'LD.Flow.BT.Speed'
