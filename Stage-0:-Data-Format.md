@@ -116,7 +116,7 @@
 
     `<config.output_dir>/s0.Loop.Detector.Measurements.Raw/<COUNTRY>/<CITY>/<DETECTOR_ID>/measurements.raw.<COUNTRY>.<CITY>.<DETECTOR_ID>.fits`
 
-    There are **23,774 files**, with a total of **289,012,554 rows** (all unique). For a specific "CITY + DETECTOR_ID", any rows with duplicated "`DATE` + `INTERVAL_START`" entries are flagged with "`ERROR_FLAG` = 1". In each file, the rows are sorted by `DATE` and then `INTERVAL_START`. The columns in each file are as follows:
+    There are **23,774 files**, with a total of **289,012,554 rows** (all unique). For a specific "`CITY` + `DETECTOR_ID`", any rows with duplicated "`DATE` + `INTERVAL_START`" entries are flagged with "`ERROR_FLAG` = 1". In each file, the rows are sorted by `DATE` and then `INTERVAL_START`. The columns in each file are as follows:
 
     `DATE`:
 
