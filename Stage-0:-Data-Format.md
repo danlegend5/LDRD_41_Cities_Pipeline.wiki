@@ -16,7 +16,7 @@
 
         - FLOAT64
 
-        - The longitude (deg) of the loop detector
+        - Longitude (deg) of the loop detector
 
         - Acceptable range: -180 to 180
 
@@ -26,7 +26,7 @@
 
         - FLOAT64
 
-        - The latitude (deg) of the loop detector
+        - Latitude (deg) of the loop detector
 
         - Acceptable range: -90 to 90
 
@@ -36,7 +36,7 @@
 
         - FLOAT64
 
-        - The length (km) of the corresponding link road
+        - Length (km) of the corresponding link road
 
         - Acceptable range: positive
 
@@ -94,7 +94,7 @@
 
         - FLOAT64 100-vector
 
-        - The longitudes (deg) of the points mapping out the link road
+        - Longitudes (deg) of the points mapping out the link road
 
         - Acceptable range: -180 to 180
 
@@ -102,7 +102,7 @@
 
         - FLOAT64 100-vector
 
-        - The latitudes (deg) of the points mapping out the link road
+        - Latitudes (deg) of the points mapping out the link road
 
         - Acceptable range: -180 to 180
 
