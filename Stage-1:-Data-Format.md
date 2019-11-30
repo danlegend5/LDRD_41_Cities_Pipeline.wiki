@@ -1,309 +1,309 @@
-- The data on the loop detector locations and their corresponding link roads are stored in FITS binary table files with names of the form:
+The data on the loop detector locations and their corresponding link roads are stored in FITS binary table files with names of the form:
 
-    `<config.output_dir>/s1.Loop.Detector.Locations/detectors.<DATA_SOURCE>.<COUNTRY>.<CITY>.fits`
+`<config.output_dir>/s1.Loop.Detector.Locations/detectors.<DATA_SOURCE>.<COUNTRY>.<CITY>.fits`
 
-    where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD.Flow.BT.Speed'. There are **37??? files**, with a total of **17,040??? rows, each corresponding to a unique loop detector**. In each file, the rows are sorted by `LATITUDE`. Loop detectors were rejected at stage 1 for the following reasons:
+where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD.Flow.BT.Speed'. There are **37??? files**, with a total of **17,040??? rows, each corresponding to a unique loop detector**. In each file, the rows are sorted by `LATITUDE`. Loop detectors were rejected at stage 1 for the following reasons:
 
-    (i) `POSITION` < 0 (**45??? loop detectors rejected**)
+(i) `POSITION` < 0 (**45??? loop detectors rejected**)
 
-    (ii) `ROAD_CLASS` from the set: {'cycleway', 'footway', 'other', 'path', 'pedestrian'} (**216??? loop detectors rejected**)
+(ii) `ROAD_CLASS` from the set: {'cycleway', 'footway', 'other', 'path', 'pedestrian'} (**216??? loop detectors rejected**)
 
-    (iii) `NLANES` <= 0 (**4??? loop detectors rejected**)
+(iii) `NLANES` <= 0 (**4??? loop detectors rejected**)
 
-    (iv) Ambiguous rows with duplicated "`CITY` + `DETECTOR_ID`" values (**2??? loop detectors rejected**)
+(iv) Ambiguous rows with duplicated "`CITY` + `DETECTOR_ID`" values (**2??? loop detectors rejected**)
 
-    (v) The corresponding raw loop detector measurements file does not exist (**127??? loop detectors rejected**)
+(v) The corresponding raw loop detector measurements file does not exist (**127??? loop detectors rejected**)
 
-    (vi) All of the loop detector measurements have a bad `DATE` or `INTERVAL_START` value (**2??? loop detectors rejected**)
+(vi) All of the loop detector measurements have a bad `DATE` or `INTERVAL_START` value (**2??? loop detectors rejected**)
 
-    (vii) All of the loop detector measurements are flagged with `ERROR_FLAG` = 1 (**6,331??? loop detectors rejected**)
+(vii) All of the loop detector measurements are flagged with `ERROR_FLAG` = 1 (**6,331??? loop detectors rejected**)
 
-    The columns in each file are as follows:
+The columns in each file are as follows:
 
-    `DETECTOR_ID`:
+`DETECTOR_ID`:
 
-        - STRING
+    - STRING
 
-        - Detector ID
+    - Detector ID
 
-        - Only characters from the set: {'_', '-', '+', '0', ..., '9', 'a', ..., 'z', 'A', ..., 'Z'}
+    - Only characters from the set: {'_', '-', '+', '0', ..., '9', 'a', ..., 'z', 'A', ..., 'Z'}
 
-    `LONGITUDE`:
+`LONGITUDE`:
 
-        - FLOAT64
+    - FLOAT64
 
-        - Longitude (deg) of the loop detector
+    - Longitude (deg) of the loop detector
 
-        - Acceptable range: -180.0 to 180.0
+    - Acceptable range: -180.0 to 180.0
 
-        - No bad values
+    - No bad values
 
-    `LATITUDE`:
+`LATITUDE`:
 
-        - FLOAT64
+    - FLOAT64
 
-        - Latitude (deg) of the loop detector
+    - Latitude (deg) of the loop detector
 
-        - Acceptable range: -90.0 to 90.0
+    - Acceptable range: -90.0 to 90.0
 
-        - No bad values
+    - No bad values
 
-    `LENGTH`:
+`LENGTH`:
 
-        - FLOAT64
+    - FLOAT64
 
-        - Length (km) of the corresponding link road
+    - Length (km) of the corresponding link road
 
-        - Acceptable range: positive
+    - Acceptable range: positive
 
-        - No bad values
+    - No bad values
 
-    `POSITION`:
+`POSITION`:
 
-        - FLOAT64
+    - FLOAT64
 
-        - Loop detector location as a ratio of the distance from the downstream intersection to the length of the link road
+    - Loop detector location as a ratio of the distance from the downstream intersection to the length of the link road
 
-        - Acceptable range: 0.0 to 1.0
+    - Acceptable range: 0.0 to 1.0
 
-        - No bad values
+    - No bad values
 
-    `ROAD_CLASS`:
+`ROAD_CLASS`:
 
-        - STRING
+    - STRING
 
-        - Classification of the corresponding link road (from Open Street Maps)
+    - Classification of the corresponding link road (from Open Street Maps)
 
-        - Acceptable values from the set: {'living_street', 'motorway', 'motorway_link', 'primary', 'primary_link', 'residential', 'secondary', 'secondary_link', 'service', 'tertiary', 'tertiary_link', 'trunk', 'trunk_link', 'unclassified'}
+    - Acceptable values from the set: {'living_street', 'motorway', 'motorway_link', 'primary', 'primary_link', 'residential', 'secondary', 'secondary_link', 'service', 'tertiary', 'tertiary_link', 'trunk', 'trunk_link', 'unclassified'}
 
-    `SPEED_LIMIT`:
+`SPEED_LIMIT`:
 
-        - FLOAT64
+    - FLOAT64
 
-        - Speed limit (km/h) of the corresponding link road (from Open Street Maps)
+    - Speed limit (km/h) of the corresponding link road (from Open Street Maps)
 
-        - Acceptable range: positive
+    - Acceptable range: positive
 
-        - Bad values = -1.0
+    - Bad values = -1.0
 
-    `NLANES`:
+`NLANES`:
 
-        - INT32
+    - INT32
 
-        - Number of lanes covered by the loop detector
+    - Number of lanes covered by the loop detector
 
-        - Acceptable range: positive
+    - Acceptable range: positive
 
-        - No bad values
+    - No bad values
 
-    `LINK_ID`:
+`LINK_ID`:
 
-        - INT32
+    - INT32
 
-        - An ID number for the corresponding link road
+    - An ID number for the corresponding link road
 
-        - Acceptable range: non-negative
+    - Acceptable range: non-negative
 
-        - Bad values = -1
+    - Bad values = -1
 
-    `LINK_PTS_LONGITUDE`:
+`LINK_PTS_LONGITUDE`:
 
-        - FLOAT64 100-vector
+    - FLOAT64 100-vector
 
-        - Longitudes (deg) of the points mapping out the corresponding link road
+    - Longitudes (deg) of the points mapping out the corresponding link road
 
-        - Acceptable range: -180.0 to 180.0
+    - Acceptable range: -180.0 to 180.0
 
-    `LINK_PTS_LATITUDE`:
+`LINK_PTS_LATITUDE`:
 
-        - FLOAT64 100-vector
+    - FLOAT64 100-vector
 
-        - Latitudes (deg) of the points mapping out the corresponding link road
+    - Latitudes (deg) of the points mapping out the corresponding link road
 
-        - Acceptable range: -90.0 to 90.0
+    - Acceptable range: -90.0 to 90.0
 
-    `LINK_PTS_FLAG`:
+`LINK_PTS_FLAG`:
 
-        - INT32 100-vector
+    - INT32 100-vector
 
-        - Vector of flags indicating which points map out the corresponding link road [0 = Ignore; 1 = Point on the link road]
+    - Vector of flags indicating which points map out the corresponding link road [0 = Ignore; 1 = Point on the link road]
 
-        - The order of the points is from the beginning to the end of the vector
+    - The order of the points is from the beginning to the end of the vector
 
 ------------------------------
 
-- The data on the loop detector measurements (raw) are stored in FITS binary table files with names of the form:
+The data on the loop detector measurements (raw) are stored in FITS binary table files with names of the form:
 
-    `<config.output_dir>/s1.Loop.Detector.Measurements.Raw/<DATA_SOURCE>/<COUNTRY>/<CITY>/<DETECTOR_ID>/measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.<DETECTOR_ID>.fits`
+`<config.output_dir>/s1.Loop.Detector.Measurements.Raw/<DATA_SOURCE>/<COUNTRY>/<CITY>/<DETECTOR_ID>/measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.<DETECTOR_ID>.fits`
 
-    where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD.Flow.BT.Speed'. There are **17,040??? files**, with a total of **222,057,052??? rows** (all unique), where **174,362,773??? of these are good measurements**. For a specific "`CITY` + `DETECTOR_ID`" (i.e. for a specific file), any rows with duplicated "`DATE` + `INTERVAL_START`" entries are flagged with "`ERROR_FLAG` = 1". In each file, the rows are sorted by `DATE` and then `INTERVAL_START`. The columns in each file are as follows:
+where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD.Flow.BT.Speed'. There are **17,040??? files**, with a total of **222,057,052??? rows** (all unique), where **174,362,773??? of these are good measurements**. For a specific "`CITY` + `DETECTOR_ID`" (i.e. for a specific file), any rows with duplicated "`DATE` + `INTERVAL_START`" entries are flagged with "`ERROR_FLAG` = 1". In each file, the rows are sorted by `DATE` and then `INTERVAL_START`. The columns in each file are as follows:
 
-    `DATE`:
+`DATE`:
 
-        - STRING
+    - STRING
 
-        - Date (YYYY-MM-DD) on which the measurement was taken (local time)
+    - Date (YYYY-MM-DD) on which the measurement was taken (local time)
 
-        - No bad values
+    - No bad values
 
-    `INTERVAL_START`:
+`INTERVAL_START`:
 
-        - INT32
+    - INT32
 
-        - Time at the start of the aggregation time-interval (seconds after midnight local time)
+    - Time at the start of the aggregation time-interval (seconds after midnight local time)
 
-        - Acceptable range: non-negative
+    - Acceptable range: non-negative
 
-        - No bad values
+    - No bad values
 
-    `FLOW`:
+`FLOW`:
 
-        - FLOAT64
+    - FLOAT64
 
-        - Vehicle count in the aggregation time-interval scaled to 1 hour (veh/hour; flow)
+    - Vehicle count in the aggregation time-interval scaled to 1 hour (veh/hour; flow)
 
-        - Acceptable range: non-negative
+    - Acceptable range: non-negative
 
-        - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
-    `OCCUPANCY`:
+`OCCUPANCY`:
 
-        - FLOAT64
+    - FLOAT64
 
-        - Fraction of time in the aggregation time-interval that the loop detector is occupied (occupancy)
+    - Fraction of time in the aggregation time-interval that the loop detector is occupied (occupancy)
 
-        - Acceptable range: 0.0 to 1.0
+    - Acceptable range: 0.0 to 1.0
 
-        - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
-        - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy'
+    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy'
 
-    `ERROR_FLAG`:
+`ERROR_FLAG`:
 
-        - INT32
+    - INT32
 
-        - Flag indicating an error
+    - Flag indicating an error
 
-        - Acceptable values: 0 (no error) or 1 (error)
+    - Acceptable values: 0 (no error) or 1 (error)
 
-    `SPEED`:
+`SPEED`:
 
-        - FLOAT64
+    - FLOAT64
 
-        - Average vehicle speed (km/h) in the aggregation time-interval
+    - Average vehicle speed (km/h) in the aggregation time-interval
 
-        - Acceptable range: non-negative
+    - Acceptable range: non-negative
 
-        - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
-        - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Speed' or 'LD.Flow.BT.Speed'
+    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Speed' or 'LD.Flow.BT.Speed'
 
 ------------------------------
 
-- The data on the loop detector measurements (ARIMA) are stored in FITS binary table files with names of the form:
+The data on the loop detector measurements (ARIMA) are stored in FITS binary table files with names of the form:
 
-    `<config.output_dir>/s1.Loop.Detector.Measurements.ARIMA/<DATA_SOURCE>/<COUNTRY>/<CITY>/<DETECTOR_ID>/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.<DETECTOR_ID>.fits`
+`<config.output_dir>/s1.Loop.Detector.Measurements.ARIMA/<DATA_SOURCE>/<COUNTRY>/<CITY>/<DETECTOR_ID>/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.<DETECTOR_ID>.fits`
 
-    where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD.Flow.BT.Speed'. There are **16,103??? files**, with a total of **189,586,474??? rows** (all unique), where **166,974,571??? of these are good measurements**. For a specific "`CITY` + `DETECTOR_ID`" (i.e. for a specific file), any rows with duplicated "`DATE` + `INTERVAL_START`" entries are flagged with "`ERROR_FLAG` = 1". In each file, the rows are sorted by `DATE` and then `INTERVAL_START`. The columns in each file are as follows:
+where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD.Flow.BT.Speed'. There are **16,103??? files**, with a total of **189,586,474??? rows** (all unique), where **166,974,571??? of these are good measurements**. For a specific "`CITY` + `DETECTOR_ID`" (i.e. for a specific file), any rows with duplicated "`DATE` + `INTERVAL_START`" entries are flagged with "`ERROR_FLAG` = 1". In each file, the rows are sorted by `DATE` and then `INTERVAL_START`. The columns in each file are as follows:
 
-    `DATE`:
+`DATE`:
 
-        - STRING
+    - STRING
 
-        - Date (YYYY-MM-DD) on which the measurement was taken (local time)
+    - Date (YYYY-MM-DD) on which the measurement was taken (local time)
 
-        - No bad values
+    - No bad values
 
-    `INTERVAL_START`:
+`INTERVAL_START`:
 
-        - INT32
+    - INT32
 
-        - Time at the start of the aggregation time-interval (seconds after midnight local time)
+    - Time at the start of the aggregation time-interval (seconds after midnight local time)
 
-        - Acceptable range: non-negative
+    - Acceptable range: non-negative
 
-        - No bad values
+    - No bad values
 
-    `FLOW`:
+`FLOW`:
 
-        - FLOAT64
+    - FLOAT64
 
-        - Vehicle count in the aggregation time-interval scaled to 1 hour (veh/hour; flow)
+    - Vehicle count in the aggregation time-interval scaled to 1 hour (veh/hour; flow)
 
-        - Acceptable range: non-negative
+    - Acceptable range: non-negative
 
-        - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
-    `OCCUPANCY`:
+`OCCUPANCY`:
 
-        - FLOAT64
+    - FLOAT64
 
-        - Fraction of time in the aggregation time-interval that the loop detector is occupied (occupancy)
+    - Fraction of time in the aggregation time-interval that the loop detector is occupied (occupancy)
 
-        - Acceptable range: 0.0 to 1.0
+    - Acceptable range: 0.0 to 1.0
 
-        - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
-        - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy'
+    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy'
 
-    `ERROR_FLAG`:
+`ERROR_FLAG`:
 
-        - INT32
+    - INT32
 
-        - Flag indicating an error
+    - Flag indicating an error
 
-        - Acceptable values: 0 (no error) or 1 (error)
+    - Acceptable values: 0 (no error) or 1 (error)
 
-    `SPEED`:
+`SPEED`:
 
-        - FLOAT64
+    - FLOAT64
 
-        - Average vehicle speed (km/h) in the aggregation time-interval
+    - Average vehicle speed (km/h) in the aggregation time-interval
 
-        - Acceptable range: non-negative
+    - Acceptable range: non-negative
 
-        - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
-        - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Speed' or 'LD.Flow.BT.Speed'
+    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Speed' or 'LD.Flow.BT.Speed'
 
-    `ARIMA_FLOW`:
+`ARIMA_FLOW`:
 
-        - FLOAT64
+    - FLOAT64
 
-        - ARIMA-smoothed flow (veh/hour)
+    - ARIMA-smoothed flow (veh/hour)
 
-        - Acceptable range: non-negative
+    - Acceptable range: non-negative
 
-        - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
-    `ARIMA_OCCUPANCY`:
+`ARIMA_OCCUPANCY`:
 
-        - FLOAT64
+    - FLOAT64
 
-        - ARIMA-smoothed occupancy
+    - ARIMA-smoothed occupancy
 
-        - Acceptable range: 0.0 to 1.0
+    - Acceptable range: 0.0 to 1.0
 
-        - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
-        - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy'
+    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy'
 
-    `ARIMA_SPEED`:
+`ARIMA_SPEED`:
 
-        - FLOAT64
+    - FLOAT64
 
-        - ARIMA-smoothed average vehicle speed (km/h) in the aggregation time-interval
+    - ARIMA-smoothed average vehicle speed (km/h) in the aggregation time-interval
 
-        - Acceptable range: non-negative
+    - Acceptable range: non-negative
 
-        - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
-        - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Speed' or 'LD.Flow.BT.Speed'
+    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Speed' or 'LD.Flow.BT.Speed'
 
 ------------------------------
 
-- Stage 1 creates two summary statistics files:
+Stage 1 creates two summary statistics files:
 
-    `<config.output_dir>/s1.Loop.Detector.Locations/summary.statistics.of.detectors.per.city.txt`
+`<config.output_dir>/s1.Loop.Detector.Locations/summary.statistics.of.detectors.per.city.txt`
 
-    `<config.output_dir>/s1.Loop.Detector.Locations/summary.statistics.of.measurements.per.city.detector.txt`
+`<config.output_dir>/s1.Loop.Detector.Locations/summary.statistics.of.measurements.per.city.detector.txt`
