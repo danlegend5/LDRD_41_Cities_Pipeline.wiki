@@ -6,7 +6,7 @@
 
     (i) `POSITION` < 0 (45??? loop detectors rejected)
 
-    (ii) `ROAD_CLASS` in {'cycleway', 'footway', 'other', 'path', 'pedestrian'} (216??? loop detectors rejected)
+    (ii) `ROAD_CLASS` in the set {'cycleway', 'footway', 'other', 'path', 'pedestrian'} (216??? loop detectors rejected)
 
     (iii) `NLANES` <= 0 (4??? loop detectors rejected)
 
