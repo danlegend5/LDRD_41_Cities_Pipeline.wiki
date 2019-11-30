@@ -41,3 +41,22 @@
     `group` = Ignore.
 
     `city` = City name [41 unique values; all are in lowercase letters].
+
+- Most of the data on the loop detector measurements is stored in the file `loops_measurements.csv`. This file has 175,379,738 rows with one row per measurement. There are **173,004,278 unique** rows. The data on 'innsbruck' and 'zurich' should be ignored. The columns in this file are:
+
+    `day` = Date (YYYY-MM-DD) on which the measurement was taken (local time) [range 2008-05-16 to 2018-02-26].
+
+    `interval` = Time at the start of the aggregation interval (seconds after midnight local time).
+
+    `detid` = Detector ID [some entries have spaces].
+
+    `flow` = Vehicle count in the aggregation time-interval scaled to 1 hour (veh/hour; flow).
+
+    `occ` = Fraction of time in the aggregation interval that the loop detector is occupied.
+
+    `error` = Flag indicating an error [values 0 and 'NA' are not errors; values 1 and 2 are errors].
+
+    `city` = City name [41 unique values; all are in lowercase letters].
+
+    `speed` = Average speed (km/h) in the aggregation time-interval.
+    
