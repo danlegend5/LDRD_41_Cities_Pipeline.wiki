@@ -58,8 +58,6 @@
 
         - Classification of the corresponding link road (from Open Street Maps)
 
-        - Acceptable values: various
-
     `SPEED_LIMIT`:
 
         - FLOAT64
