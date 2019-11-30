@@ -10,7 +10,7 @@
 
     `pos` = Loop detector location as a distance (km) from the downstream intersection [some values are 'NA'; range 0.0 to 6.674].
 
-    `fclass` = Classification of the road where the loop detector is located.
+    `fclass` = Classification of the road where the loop detector is located, as taken from Open Street Maps.
 
     `road` = Name of the road where the loop detector is located [many have unintelligible characters].
 
