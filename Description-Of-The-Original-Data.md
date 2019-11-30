@@ -50,7 +50,7 @@ The data on the roads where the loop detectors are located are stored in the fil
 
 ------------------------------
 
-- Most of the data on the loop detector measurements are stored in the file `loops_measurements.csv`. This file has 175,379,738 rows with one row per measurement. There are **173,004,278 unique rows**. The data on 'innsbruck' and 'zurich' should be ignored. The columns in this file are:
+Most of the data on the loop detector measurements are stored in the file `loops_measurements.csv`. This file has 175,379,738 rows with one row per measurement. There are **173,004,278 unique rows**. The data on 'innsbruck' and 'zurich' should be ignored. The columns in this file are:
 
 `day` = Date (YYYY-MM-DD) on which the measurement was taken (local time) [range 2008-05-16 to 2018-02-26].
 
