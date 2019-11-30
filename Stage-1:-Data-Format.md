@@ -296,7 +296,7 @@
 
         - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Speed' or 'LD.Flow.BT.Speed'
 
-- Stage 2 creates two summary statistics files:
+- Stage 1 creates two summary statistics files:
 
     `<config.output_dir>/s1.Loop.Detector.Locations/summary.statistics.of.detectors.per.city.txt`
 
