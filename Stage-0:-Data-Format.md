@@ -2,7 +2,7 @@
 
     `<config.output_dir>/s0.Loop.Detector.Locations/detectors.<COUNTRY>.<CITY>.fits`
 
-    There are 41 files, with a total of 23,767 rows, of which **23,766 are unique**. In each file, the rows are sorted by LATITUDE. The columns in each file are as follows:
+    There are **41 files**, with a total of 23,767 rows, of which **23,766 are unique**. In each file, the rows are sorted by LATITUDE. The columns in each file are as follows:
 
     `DETECTOR_ID`:
 
