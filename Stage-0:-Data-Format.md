@@ -56,7 +56,7 @@
 
         - STRING
 
-        - Classification of the road where the loop detector is located
+        - Classification of the corresponding link road (from Open Street Maps)
 
         - Acceptable values: various
 
@@ -64,7 +64,7 @@
 
         - FLOAT64
 
-        - Speed limit (km/h) of the road where the loop detector is located, as taken from Open Street Maps
+        - Speed limit (km/h) of the corresponding link road (from Open Street Maps)
 
         - Acceptable range: positive
 
@@ -84,7 +84,7 @@
 
         - INT32
 
-        - An ID number for the road where the loop detector is located
+        - An ID number for the corresponding link road
 
         - Acceptable range: non-negative
 
@@ -94,7 +94,7 @@
 
         - FLOAT64 100-vector
 
-        - Longitudes (deg) of the points mapping out the link road
+        - Longitudes (deg) of the points mapping out the corresponding link road
 
         - Acceptable range: -180 to 180
 
@@ -102,7 +102,7 @@
 
         - FLOAT64 100-vector
 
-        - Latitudes (deg) of the points mapping out the link road
+        - Latitudes (deg) of the points mapping out the corresponding link road
 
         - Acceptable range: -180 to 180
 
@@ -110,6 +110,6 @@
 
         - INT32 100-vector
 
-        - Vector of flags indicating which points map out the link road [0 = Ignore; 1 = Point on the link road]
+        - Vector of flags indicating which points map out the corresponding link road [0 = Ignore; 1 = Point on the link road]
 
         - The order of the points is from the beginning to the end of the vector
