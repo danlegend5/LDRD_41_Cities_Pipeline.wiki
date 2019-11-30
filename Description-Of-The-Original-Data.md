@@ -111,3 +111,21 @@
     `arima.occ` = ARIMA-smoothed occupancy.
 
     `interval` = Time at the start of the aggregation time-interval (seconds after midnight local time).
+
+- The file `loops_measurements_zurich_3min_1year.csv` stores the extra year of data for 'zurich' (2017-2018). This file has 116,858,400 rows with one row per measurement. There are **116,858,400 unique** rows. The columns in this file are:
+
+    `detid` = Detector ID.
+
+    `day` = Date (DD-MM-YYYY) on which the measurement was taken (local time).
+
+    `interval` = Time at the start of the aggregation time-interval (seconds after midnight local time).
+
+    `flow` = Vehicle count in the aggregation time-interval scaled to 1 hour (veh/hour; flow).
+
+    `occ` = Fraction of time in the aggregation time-interval that the loop detector is occupied (occupancy).
+
+    `arima.flow` = ARIMA-smoothed flow (veh/hour).
+
+    `arima.occ` = ARIMA-smoothed occupancy.
+
+    `error` = Flag indicating an error [values 0 and 'NA' are not errors; values 1 and 2 are errors].
