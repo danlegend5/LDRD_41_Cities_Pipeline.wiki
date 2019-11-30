@@ -6,7 +6,7 @@ The document `spatial_data_preparation_description.docx` (from June 2017) descri
 
 ------------------------------
 
-The data on the loop detector locations are stored in the file `detectors.csv`. This file has data on 23,767 detectors with one row per detector. There are **23,766 unique** "`citycode` + `detid`" entries. The columns in this file are:
+The data on the **loop detector locations** are stored in the file `detectors.csv`. This file has data on 23,767 detectors with one row per detector. There are **23,766 unique** "`citycode` + `detid`" entries. The columns in this file are:
 
 `detid` = Detector ID [some entries have spaces].
 
@@ -32,7 +32,7 @@ The data on the loop detector locations are stored in the file `detectors.csv`. 
 
 ------------------------------
 
-The data on the roads where the loop detectors are located are stored in the file `links.csv`. These roads are referred to as link roads. This file has 143,389 rows with N rows corresponding to a single link road (N can vary). There are **143,389 unique** "`city` + `id` + `order`" entries. The columns in this file are:
+The data **on the roads where the loop detectors are located** are stored in the file `links.csv`. These roads are referred to as link roads. This file has 143,389 rows with N rows corresponding to a single link road (N can vary). There are **143,389 unique** "`city` + `id` + `order`" entries. The columns in this file are:
 
 `long` = Longitude (deg) of a point on a link road [WGS84 - World geodetic system 1984].
 
@@ -50,7 +50,7 @@ The data on the roads where the loop detectors are located are stored in the fil
 
 ------------------------------
 
-Most of the data on the loop detector measurements are stored in the file `loops_measurements.csv`. This file has 175,379,738 rows with one row per measurement. There are **173,004,278 unique rows**. The data on 'innsbruck' and 'zurich' should be ignored. The columns in this file are:
+Most of the data on the **loop detector measurements** are stored in the file `loops_measurements.csv`. This file has 175,379,738 rows with one row per measurement. There are **173,004,278 unique rows**. The data on 'innsbruck' and 'zurich' should be ignored. The columns in this file are:
 
 `day` = Date (YYYY-MM-DD) on which the measurement was taken (local time) [range 2008-05-16 to 2018-02-26].
 
@@ -70,7 +70,7 @@ Most of the data on the loop detector measurements are stored in the file `loops
     
 ------------------------------
 
-The file `loops_measurements_arima.csv` stores the ARIMA-smoothed version of the loop detector flow, occupancy, and speed measurements from `loops_measurements.csv`. This file has 123,322,998 rows with one row per measurement. There are **123,319,071 unique rows**. The data on 'innsbruck' and 'zurich' should be ignored. The columns in this file are the same as in `loops_measurements.csv`, except for the following extra columns:
+The file `loops_measurements_arima.csv` stores the **ARIMA-smoothed version of the loop detector flow, occupancy, and speed measurements** from `loops_measurements.csv`. This file has 123,322,998 rows with one row per measurement. There are **123,319,071 unique rows**. The data on 'innsbruck' and 'zurich' should be ignored. The columns in this file are the same as in `loops_measurements.csv`, except for the following extra columns:
 
 `arima.flow` = ARIMA-smoothed flow (veh/hour).
 
@@ -80,7 +80,7 @@ The file `loops_measurements_arima.csv` stores the ARIMA-smoothed version of the
 
 ------------------------------
 
-The file `loops_measurements_innsbruck_corrected.csv` stores the corrected data for 'innsbruck'. This file has 133,632 rows with one row per measurement. There are **133,632 unique rows**. The columns in this file are:
+The file `loops_measurements_innsbruck_corrected.csv` stores the **corrected data for 'innsbruck'**. This file has 133,632 rows with one row per measurement. There are **133,632 unique rows**. The columns in this file are:
 
 `day` = Date (DD-MM-YYYY) on which the measurement was taken (local time).
 
@@ -104,7 +104,7 @@ The file `loops_measurements_innsbruck_corrected.csv` stores the corrected data 
 
 ------------------------------
 
-The file `loops_measurements_zurich_corrected.csv` stores the corrected data for 'zurich'. This file has 2,551,754 rows with one row per measurement. There are **2,551,754 unique rows**. The columns in this file are:
+The file `loops_measurements_zurich_corrected.csv` stores the **corrected data for 'zurich'**. This file has 2,551,754 rows with one row per measurement. There are **2,551,754 unique rows**. The columns in this file are:
 
 `day` = Date (DD-MM-YYYY) on which the measurement was taken (local time).
 
@@ -128,7 +128,7 @@ The file `loops_measurements_zurich_corrected.csv` stores the corrected data for
 
 ------------------------------
 
-The file `loops_measurements_zurich_3min_1year.csv` stores the extra year of data for 'zurich' (2017-2018). This file has 116,858,400 rows with one row per measurement. There are **116,858,400 unique rows**. The columns in this file are:
+The file `loops_measurements_zurich_3min_1year.csv` stores the **extra year of data for 'zurich' (2017-2018)**. This file has 116,858,400 rows with one row per measurement. There are **116,858,400 unique rows**. The columns in this file are:
 
 `detid` = Detector ID.
 
@@ -148,4 +148,4 @@ The file `loops_measurements_zurich_3min_1year.csv` stores the extra year of dat
 
 ------------------------------
 
-The files with prefix `network_` and extensions `.dbf`, `.prj`, `.shp`, `.shx` are network files from Open Street Maps, which have various problems in the network representation. The files with prefix `graph_` and extensions `.dbf`, `.prj`, `.shp`, `.shx` are improved versions (manually modified) of the `network_` files. These files store the data on the underlying networks in each city. Use `QGIS` or `ArcGIS` to read in these files (open the `.shp` file).
+The files with prefix `network_` and extensions `.dbf`, `.prj`, `.shp`, `.shx` are network files from Open Street Maps, which have various problems in the network representation. The files with prefix `graph_` and extensions `.dbf`, `.prj`, `.shp`, `.shx` are improved versions (manually modified) of the `network_` files. These files store the data on the **underlying networks** in each city. Use `QGIS` or `ArcGIS` to read in these files (open the `.shp` file).
