@@ -130,4 +130,4 @@
 
     `error` = Flag indicating an error [values 0 and 'NA' are not errors; values 1 and 2 are errors].
 
-- The files with prefix `network_` and extensions `.dbf`, `.prj`, `.shp`, `.shx` are network files from Open Street Maps, which have various problems in the network representation. The files with prefix `graph_` and extensions `.dbf`, `.prj`, `.shp`, `.shx` are improved versions of the `network_` files (manually modified).
+- The files with prefix `network_` and extensions `.dbf`, `.prj`, `.shp`, `.shx` are network files from Open Street Maps, which have various problems in the network representation. The files with prefix `graph_` and extensions `.dbf`, `.prj`, `.shp`, `.shx` are improved versions (manually modified) of the `network_` files.
