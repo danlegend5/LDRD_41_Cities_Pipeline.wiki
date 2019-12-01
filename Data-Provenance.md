@@ -7,7 +7,7 @@ four possible sources:
 
 (iii) Loop detectors => Provide flow and occupancy measurements, and speed measurements have been inferred.
 
-(iv) Loop detectors and bluetooth detectors => Loop detectors provide flow measurements, while bluetooth detectors provide speed measurements, but there are no (useful) occupancy measurements. The loop detectors and blue tooth detectors are not necessarily at the same location.
+(iv) Loop detectors and bluetooth detectors => Loop detectors provide flow measurements, while bluetooth detectors provide speed measurements, but there are no (useful) occupancy measurements. The loop detectors and bluetooth detectors are not necessarily at the same location.
 
 The cities in group (i) are:
 
