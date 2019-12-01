@@ -74,6 +74,8 @@ The columns in each file are as follows:
 
     - Acceptable values from the set: {'living_street', 'motorway', 'motorway_link', 'primary', 'primary_link', 'residential', 'secondary', 'secondary_link', 'service', 'tertiary', 'tertiary_link', 'trunk', 'trunk_link', 'unclassified'}
 
+    - No bad values
+
 `SPEED_LIMIT`:
 
     - FLOAT64
