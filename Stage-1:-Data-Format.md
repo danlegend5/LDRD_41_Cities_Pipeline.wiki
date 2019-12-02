@@ -164,7 +164,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Fl
 
     - Acceptable range: non-negative
 
-    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+    - Bad values = -1.0 (if DATA_SOURCE = 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Speed' or 'LD.Flow.LD.Occupancy.LD.Speed', then the bad values are also flagged with ERROR_FLAG = 1)
 
 `OCCUPANCY`:
 
@@ -176,7 +176,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Fl
 
     - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
-    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy'
+    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'
 
 `ERROR_FLAG`:
 
@@ -186,6 +186,8 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Fl
 
     - Acceptable values: 0 (no error) or 1 (error)
 
+    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Speed' or 'LD.Flow.LD.Occupancy.LD.Speed'
+
 `SPEED`:
 
     - FLOAT64
@@ -194,9 +196,9 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Fl
 
     - Acceptable range: non-negative
 
-    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+    - Bad values = -1.0 (if DATA_SOURCE = 'LD.Flow.LD.Speed' or 'LD.Flow.LD.Occupancy.LD.Speed', then the bad values are also flagged with ERROR_FLAG = 1)
 
-    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Speed' or 'LD.Flow.BT.Speed'
+    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Speed' or 'LD.Flow.LD.Occupancy.LD.Speed' or 'LD.Flow.BT.Speed'
 
 ------------------------------
 
