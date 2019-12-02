@@ -10,7 +10,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Fl
 
 (iii) Ambiguous rows with duplicated "`CITY` + `DETECTOR_ID`" values (**2??? loop detectors rejected**)
 
-(iv) The corresponding raw loop detector measurements file does not exist (**127??? loop detectors rejected**)
+(iv) The corresponding loop detector measurements data file (raw) does not exist (**127??? loop detectors rejected**)
 
 (v) All of the loop detector measurements have a bad `DATE` or `INTERVAL_START` value (**2??? loop detectors rejected**)
 
