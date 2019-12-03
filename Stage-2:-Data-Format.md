@@ -117,3 +117,59 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
     - The order of the points is from the beginning to the end of the vector
 
 ------------------------------
+
+The data on the **time-stamps** are stored in FITS binary table files with names of the form:
+
+`<config.output_dir>/s2.Loop.Detector.Data/timestamps.<DATA_SOURCE>.<COUNTRY>.<CITY>.fits`
+
+where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **38 files**, with a total of **??? rows, each corresponding to a unique time stamp**. In each file, the rows are sorted by `LOWER_BIN_LIMIT_TIMESTAMP`. The columns in each file are as follows:
+
+`LOWER_BIN_LIMIT_TIMESTAMP`:
+
+    - STRING
+
+    - Time stamp (YYYY-MM-DDTHH:MM:SS.SSS; local time) for the lower limit of the time bin for the loop detector measurement
+
+    - No bad values
+
+`UPPER_BIN_LIMIT_TIMESTAMP`:
+
+    - STRING
+
+    - Time stamp (YYYY-MM-DDTHH:MM:SS.SSS; local time) for the upper limit of the time bin for the loop detector measurement
+
+    - No bad values
+
+`BIN_MIDPOINT_TIMESTAMP`:
+
+    - STRING
+
+    - Time stamp (YYYY-MM-DDTHH:MM:SS.SSS; local time) for the mid-point of the time bin for the loop detector measurement
+
+    - No bad values
+
+`LOWER_BIN_LIMIT_MJD`:
+
+    - STRING
+
+    - Time stamp (Modified Julian Date; days; local time) for the lower limit of the time bin for the loop detector measurement
+
+    - No bad values
+
+`UPPER_BIN_LIMIT_MJD`:
+
+    - STRING
+
+    - Time stamp (Modified Julian Date; days; local time) for the upper limit of the time bin for the loop detector measurement
+
+    - No bad values
+
+`BIN_MIDPOINT_MJD`:
+
+    - STRING
+
+    - Time stamp (Modified Julian Date; days; local time) for the mid-point of the time bin for the loop detector measurement
+
+    - No bad values
+
+------------------------------
