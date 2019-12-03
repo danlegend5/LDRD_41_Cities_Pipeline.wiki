@@ -128,7 +128,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - STRING
 
-    - Time stamp (YYYY-MM-DDTHH:MM:SS.SSS; local time) for the lower limit of the time bin for the loop detector measurement
+    - Time stamp (YYYY-MM-DDTHH:MM:SS.SSS; local time) for the lower limit of the time bin for the corresponding loop detector measurement
 
     - No bad values
 
@@ -136,7 +136,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - STRING
 
-    - Time stamp (YYYY-MM-DDTHH:MM:SS.SSS; local time) for the upper limit of the time bin for the loop detector measurement
+    - Time stamp (YYYY-MM-DDTHH:MM:SS.SSS; local time) for the upper limit of the time bin for the corresponding loop detector measurement
 
     - No bad values
 
@@ -144,7 +144,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - STRING
 
-    - Time stamp (YYYY-MM-DDTHH:MM:SS.SSS; local time) for the mid-point of the time bin for the loop detector measurement
+    - Time stamp (YYYY-MM-DDTHH:MM:SS.SSS; local time) for the mid-point of the time bin for the corresponding loop detector measurement
 
     - No bad values
 
@@ -152,7 +152,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - STRING
 
-    - Time stamp (Modified Julian Date; days; local time) for the lower limit of the time bin for the loop detector measurement
+    - Time stamp (Modified Julian Date; days; local time) for the lower limit of the time bin for the corresponding loop detector measurement
 
     - No bad values
 
@@ -160,7 +160,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - STRING
 
-    - Time stamp (Modified Julian Date; days; local time) for the upper limit of the time bin for the loop detector measurement
+    - Time stamp (Modified Julian Date; days; local time) for the upper limit of the time bin for the corresponding loop detector measurement
 
     - No bad values
 
@@ -168,7 +168,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - STRING
 
-    - Time stamp (Modified Julian Date; days; local time) for the mid-point of the time bin for the loop detector measurement
+    - Time stamp (Modified Julian Date; days; local time) for the mid-point of the time bin for the corresponding loop detector measurement
 
     - No bad values
 
