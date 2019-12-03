@@ -202,5 +202,9 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', or 'LD.Flow.LD.Speed'. The
 
 ------------------------------
 
+Stage 2 provides two **summary statistics files**:
 
+`<config.output_dir>/s2.Loop.Detector.Data/summary.statistics.of.detectors.per.city.txt`
+
+`<config.output_dir>/s2.Loop.Detector.Data/summary.statistics.of.measurements.per.city.detector.txt`
 
