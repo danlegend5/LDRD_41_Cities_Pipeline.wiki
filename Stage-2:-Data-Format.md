@@ -174,7 +174,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
 ------------------------------
 
-The data on the **loop detector measurements (raw)** are stored in FITS image files (FLOAT64) with names of the form:
+The data on the **loop detector measurements (raw)** are stored in FITS image files with names of the form:
 
 `<config.output_dir>/s2.Loop.Detector.Data/measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.flow.fits`
 
@@ -226,7 +226,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
 ------------------------------
 
-The data on the **loop detector measurements (ARIMA)** are stored in FITS image files (FLOAT64) with names of the form:
+The data on the **loop detector measurements (ARIMA)** are stored in FITS image files with names of the form:
 
 `<config.output_dir>/s2.Loop.Detector.Data/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.flow.fits`
 
