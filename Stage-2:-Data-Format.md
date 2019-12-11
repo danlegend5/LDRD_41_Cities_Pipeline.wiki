@@ -238,6 +238,44 @@ The data on the **loop detector measurements (ARIMA)** are stored in FITS image 
 
 where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', or 'LD.Flow.LD.Speed'. There are **??? sets of 3 files**. Each image is of size M rows by N columns, where M and N are the numbers of loop detectors and time stamps, respectively, for the corresponding city. The *(i,j)th* value in an image file corresponds to the *ith* loop detector at the *jth* time stamp.
 
+`measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.flow.fits`:
+
+    - FLOAT64
+
+    - Pixel values represent the ARIMA-smoothed flow (veh/hour)
+
+    - Acceptable range: non-negative
+
+    - Bad values = -1.0 (flagged with the value 1 in the ".error_flag.fits" image)
+
+`measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.occupancy.fits`
+
+    - FLOAT64
+
+    - Pixel values represent the ARIMA-smoothed occupancy
+
+    - Acceptable range: 0.0 to 1.0
+
+    - Bad values = -1.0 (flagged with the value 1 in the ".error_flag.fits" image)
+
+`measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.speed.fits`:
+
+    - FLOAT64
+
+    - Pixel values represent the ARIMA-smoothed average vehicle speed (km/h) in the aggregation time-interval
+
+    - Acceptable range: non-negative
+
+    - Bad values = -1.0 (flagged with the value 1 in the ".error_flag.fits" image)
+
+`measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.error_flag.fits`:
+
+    - INT32
+
+    - Pixel values represent a flag indicating an error
+
+    - Acceptable values: 0 (no error) or 1 (error)
+
 ------------------------------
 
 Stage 2 provides two **summary statistics files**:
