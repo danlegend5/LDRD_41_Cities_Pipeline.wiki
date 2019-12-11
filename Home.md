@@ -34,6 +34,8 @@ To run each stage of the pipeline, from within the directory `<dir>/LDRD_41_Citi
 
 `./s1_filter_data.py`
 
+`./s2_convert_data_to_2D_format.py`
+
 Note that a description of each stage is available in each script file.
 
 ### Links ###
