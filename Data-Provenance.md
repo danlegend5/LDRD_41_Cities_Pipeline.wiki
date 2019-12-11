@@ -11,7 +11,7 @@ four possible sources:
 
 The cities in group (i) are:
 
-augsburg, basel, bern, bordeaux, bremen, cagliari, darmstadt, duisburg, frankfurt, graz, hamburg, kassel, london, losangeles, luzern, madrid, marseille, munich, paris, santander, speyer, strasbourg, stuttgart, taipeh, tokyo, toronto, toulouse, vilnius, wolfsburg, zurich
+augsburg, basel, bern, bordeaux, bremen, cagliari, darmstadt, duisburg, frankfurt, graz, hamburg, kassel, london, losangeles, luzern, madrid, marseille, munich, paris, santander, speyer, strasbourg, stuttgart, taipeh, tokyo, toronto, toulouse, vilnius, wolfsburg, zurich (Note that the loop detector measurements for duisburg are not available due to an NDA)
     
 The cities in group (ii) are:
 
