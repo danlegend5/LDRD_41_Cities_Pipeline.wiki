@@ -194,7 +194,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - Acceptable range: non-negative
 
-    - Bad values = -1.0 (flagged with the value 1 in the `.error_flag.fits` image)
+    - Bad values = -1.0 (flagged with the value 1 in the ".error_flag.fits" image)
 
 `measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.occupancy.fits`
 
@@ -204,7 +204,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - Acceptable range: 0.0 to 1.0
 
-    - Bad values = -1.0 (flagged with the value 1 in the `.error_flag.fits` image)
+    - Bad values = -1.0 (flagged with the value 1 in the ".error_flag.fits" image)
 
 `measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.speed.fits`:
 
@@ -214,7 +214,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - Acceptable range: non-negative
 
-    - Bad values = -1.0 (flagged with the value 1 in the `.error_flag.fits` image)
+    - Bad values = -1.0 (flagged with the value 1 in the ".error_flag.fits" image)
 
 `measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.error_flag.fits`:
 
