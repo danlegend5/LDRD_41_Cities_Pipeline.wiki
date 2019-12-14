@@ -38,7 +38,7 @@ To run each stage of the pipeline, from within the directory `<dir>/LDRD_41_Citi
 
 Note that a description of each stage is available in each script file.
 
-In the directory `<dir>/LDRD_41_Cities_Pipeline/extract_osm_network`, there is a set of instructions in the `README` file for downloading, extracting, and preparing the files describing the underlying network for each city.
+Also, in the directory `<dir>/LDRD_41_Cities_Pipeline/extract_osm_network`, there is a set of instructions in the `README` file for downloading, extracting, and preparing the files describing the underlying network for each city.
 
 ### Links ###
 
