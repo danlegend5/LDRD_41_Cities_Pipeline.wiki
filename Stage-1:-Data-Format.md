@@ -2,19 +2,19 @@ The data on the **loop detector locations** and their corresponding link roads a
 
 `<config.output_dir>/s1.Loop.Detector.Locations/detectors.<DATA_SOURCE>.<COUNTRY>.<CITY>.fits`
 
-where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Flow.LD.Occupancy.LD.Speed', or 'LD.Flow.BT.Speed'. There are **41 files**, with a total of **19,742 rows, each corresponding to a unique loop detector**. In each file, the rows are sorted by `LATITUDE`. Loop detectors were rejected at stage 1 for the following reasons:
+where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Flow.LD.Occupancy.LD.Speed', or 'LD.Flow.BT.Speed'. There are **40 files**, with a total of **19,579 rows, each corresponding to a unique loop detector**. In each file, the rows are sorted by `LATITUDE`. Loop detectors were rejected at stage 1 for the following reasons:
 
-(i) `ROAD_CLASS` from the set: {'cycleway', 'footway', 'other', 'path', 'pedestrian'} (**216 loop detectors rejected**)
+(i) `ROAD_CLASS` from the set: {'cycleway', 'footway', 'other', 'path', 'pedestrian'}
 
-(ii) `NLANES` <= 0 (**4 loop detectors rejected**)
+(ii) `NLANES` <= 0
 
-(iii) Ambiguous rows with duplicated "`CITY` + `DETECTOR_ID`" values (**2 loop detectors rejected**)
+(iii) Ambiguous rows with duplicated "`CITY` + `DETECTOR_ID`" values
 
-(iv) The corresponding loop detector measurements data file (raw) does not exist (**127 loop detectors rejected**)
+(iv) The corresponding loop detector measurements data file (raw) does not exist
 
-(v) All of the loop detector measurements have a bad `DATE` or `INTERVAL_START` value (**2 loop detectors rejected**)
+(v) All of the loop detector measurements have a bad `DATE` or `INTERVAL_START` value
 
-(vi) All of the loop detector measurements are flagged with `ERROR_FLAG` = 1 (**3,674 loop detectors rejected**)
+(vi) All of the loop detector measurements are flagged with `ERROR_FLAG` = 1
 
 The columns in each file are as follows:
 
