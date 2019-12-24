@@ -4,17 +4,17 @@ The data on the **loop detector locations** and their corresponding link roads a
 
 where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Flow.LD.Occupancy.LD.Speed', or 'LD.Flow.BT.Speed'. There are **40 files**, with a total of **19,579 rows, each corresponding to a unique loop detector**. In each file, the rows are sorted by `LATITUDE`. Loop detectors were rejected at stage 1 for the following reasons:
 
-(i) `ROAD_CLASS` from the set: {'cycleway', 'footway', 'other', 'path', 'pedestrian'}
+(i) `ROAD_CLASS` from the set: {'cycleway', 'footway', 'other', 'path', 'pedestrian'} (**216 loop detectors rejected**)
 
-(ii) `NLANES` <= 0
+(ii) `NLANES` <= 0 (**4 loop detectors rejected**)
 
-(iii) Ambiguous rows with duplicated "`CITY` + `DETECTOR_ID`" values
+(iii) Ambiguous rows with duplicated "`CITY` + `DETECTOR_ID`" values (**2 loop detectors rejected**)
 
-(iv) The corresponding loop detector measurements data file (raw) does not exist
+(iv) The corresponding loop detector measurements data file (raw) does not exist (**319 loop detectors rejected**)
 
-(v) All of the loop detector measurements have a bad `DATE` or `INTERVAL_START` value
+(v) All of the loop detector measurements have a bad `DATE` or `INTERVAL_START` value (**No loop detectors rejected**)
 
-(vi) All of the loop detector measurements are flagged with `ERROR_FLAG` = 1
+(vi) All of the loop detector measurements are flagged with `ERROR_FLAG` = 1 (**3647 loop detectors rejected**)
 
 The columns in each file are as follows:
 
