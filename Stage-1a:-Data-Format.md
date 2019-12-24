@@ -14,7 +14,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Fl
 
 (v) All of the loop detector measurements have a bad `DATE` or `INTERVAL_START` value (**No loop detectors rejected**)
 
-(vi) All of the loop detector measurements are flagged with `ERROR_FLAG` = 1 (**3647 loop detectors rejected**)
+(vi) All of the loop detector measurements are flagged with `ERROR_FLAG` = 1 (**3,647 loop detectors rejected**)
 
 The columns in each file are as follows:
 
