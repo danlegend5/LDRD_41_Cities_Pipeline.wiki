@@ -44,7 +44,7 @@ or:
 
 `./s2b_convert_data_to_2D_format.py`
 
-The latter branch of the pipeline includes a minimum acceptable number of loop detector measurements and a manual aacceptance of each fundamental diagram.
+The latter branch of the pipeline includes a filter on the minimum acceptable number of loop detector measurements and a manual acceptance of each fundamental diagram.
 
 Note that a description of each stage is available in each script file.
 
