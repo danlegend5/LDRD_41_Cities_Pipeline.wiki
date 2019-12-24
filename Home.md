@@ -32,9 +32,19 @@ To run each stage of the pipeline, from within the directory `<dir>/LDRD_41_Citi
 
 `./s0_import_and_organise_data.py`
 
-`./s1_filter_data.py`
+Continue with either:
 
-`./s2_convert_data_to_2D_format.py`
+`./s1a_filter_data.py`
+
+`./s2a_convert_data_to_2D_format.py`
+
+or:
+
+`./s1b_filter_data.py`
+
+`./s2b_convert_data_to_2D_format.py`
+
+The latter branch of the pipeline includes a minimum acceptable number of loop detector measurements and a manual aacceptance of each fundamental diagram.
 
 Note that a description of each stage is available in each script file.
 
@@ -48,6 +58,10 @@ Also, in the directory `<dir>/LDRD_41_Cities_Pipeline/extract_osm_network`, ther
 
 - [[Stage 0: Data format|Stage 0: Data Format]]
 
-- [[Stage 1: Data format|Stage 1: Data Format]]
+- [[Stage 1a: Data format|Stage 1a: Data Format]]
 
-- [[Stage 2: Data format|Stage 2: Data Format]]
+- [[Stage 2a: Data format|Stage 2a: Data Format]]
+
+- [[Stage 1b: Data format|Stage 1a: Data Format]]
+
+- [[Stage 2b: Data format|Stage 2a: Data Format]]
