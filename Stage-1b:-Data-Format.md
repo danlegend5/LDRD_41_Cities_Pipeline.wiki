@@ -20,6 +20,8 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
 (viii) The number of good loop detector measurements (raw) is less than the minimum required (**669 loop detectors rejected**)
 
+The columns in each file are as follows:
+
 `DETECTOR_ID`:
 
     - STRING
@@ -136,9 +138,9 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
 The data on the **loop detector measurements (raw)** are stored in FITS binary table files with names of the form:
 
-`<config.output_dir>/s1a.Loop.Detector.Measurements.Raw/<DATA_SOURCE>/<COUNTRY>/<CITY>/<DETECTOR_ID>/measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.<DETECTOR_ID>.fits`
+`<config.output_dir>/s1b.Loop.Detector.Measurements.Raw/<DATA_SOURCE>/<COUNTRY>/<CITY>/<DETECTOR_ID>/measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.<DETECTOR_ID>.fits`
 
-where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Flow.LD.Occupancy.LD.Speed', or 'LD.Flow.BT.Speed'. There are **19,579 files**, with a total of **225,328,752 rows** (all unique). For a specific "`CITY` + `DETECTOR_ID`" (i.e. for a specific file), any rows with duplicated "`DATE` + `INTERVAL_START`" entries are flagged with "`ERROR_FLAG` = 1". In each file, the rows are sorted by `DATE` and then `INTERVAL_START`. The columns in each file are as follows:
+where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **??? files**, with a total of **??? rows** (all unique). For a specific "`CITY` + `DETECTOR_ID`" (i.e. for a specific file), any rows with duplicated "`DATE` + `INTERVAL_START`" entries are flagged with "`ERROR_FLAG` = 1". In each file, the rows are sorted by `DATE` and then `INTERVAL_START`. The columns in each file are as follows:
 
 `DATE`:
 
@@ -166,7 +168,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Fl
 
     - Acceptable range: non-negative
 
-    - Bad values = -1.0 (if DATA_SOURCE = 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Speed' or 'LD.Flow.LD.Occupancy.LD.Speed', then the bad values are also flagged with ERROR_FLAG = 1)
+    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
 `OCCUPANCY`:
 
@@ -178,8 +180,6 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Fl
 
     - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
-    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'
-
 `ERROR_FLAG`:
 
     - INT32
@@ -187,8 +187,6 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Fl
     - Flag indicating an error
 
     - Acceptable values: 0 (no error) or 1 (error)
-
-    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Speed' or 'LD.Flow.LD.Occupancy.LD.Speed'
 
 `SPEED`:
 
@@ -198,17 +196,17 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Fl
 
     - Acceptable range: non-negative
 
-    - Bad values = -1.0 (if DATA_SOURCE = 'LD.Flow.LD.Speed' or 'LD.Flow.LD.Occupancy.LD.Speed', then the bad values are also flagged with ERROR_FLAG = 1)
+    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
-    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Speed' or 'LD.Flow.LD.Occupancy.LD.Speed' or 'LD.Flow.BT.Speed'
+    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy.LD.Speed'
 
 ------------------------------
 
 The data on the **loop detector measurements (ARIMA)** are stored in FITS binary table files with names of the form:
 
-`<config.output_dir>/s1a.Loop.Detector.Measurements.ARIMA/<DATA_SOURCE>/<COUNTRY>/<CITY>/<DETECTOR_ID>/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.<DETECTOR_ID>.fits`
+`<config.output_dir>/s1b.Loop.Detector.Measurements.ARIMA/<DATA_SOURCE>/<COUNTRY>/<CITY>/<DETECTOR_ID>/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.<DETECTOR_ID>.fits`
 
-where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Flow.LD.Occupancy.LD.Speed', or 'LD.Flow.BT.Speed'. There are **18,303 files**, with a total of **184,048,596 rows** (all unique). For a specific "`CITY` + `DETECTOR_ID`" (i.e. for a specific file), any rows with duplicated "`DATE` + `INTERVAL_START`" entries are flagged with "`ERROR_FLAG` = 1". In each file, the rows are sorted by `DATE` and then `INTERVAL_START`. The columns in each file are as follows:
+where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **??? files**, with a total of **??? rows** (all unique). For a specific "`CITY` + `DETECTOR_ID`" (i.e. for a specific file), any rows with duplicated "`DATE` + `INTERVAL_START`" entries are flagged with "`ERROR_FLAG` = 1". In each file, the rows are sorted by `DATE` and then `INTERVAL_START`. The columns in each file are as follows:
 
 `DATE`:
 
@@ -236,7 +234,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Fl
 
     - Acceptable range: non-negative
 
-    - Bad values = -1.0 (if DATA_SOURCE = 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Speed' or 'LD.Flow.LD.Occupancy.LD.Speed', then the bad values are also flagged with ERROR_FLAG = 1)
+    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
 `OCCUPANCY`:
 
@@ -248,8 +246,6 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Fl
 
     - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
-    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'
-
 `ERROR_FLAG`:
 
     - INT32
@@ -257,8 +253,6 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Fl
     - Flag indicating an error
 
     - Acceptable values: 0 (no error) or 1 (error)
-
-    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Speed' or 'LD.Flow.LD.Occupancy.LD.Speed'
 
 `SPEED`:
 
@@ -268,9 +262,9 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Fl
 
     - Acceptable range: non-negative
 
-    - Bad values = -1.0 (if DATA_SOURCE = 'LD.Flow.LD.Speed' or 'LD.Flow.LD.Occupancy.LD.Speed', then the bad values are also flagged with ERROR_FLAG = 1)
+    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
-    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Speed' or 'LD.Flow.LD.Occupancy.LD.Speed' or 'LD.Flow.BT.Speed'
+    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy.LD.Speed'
 
 `ARIMA_FLOW`:
 
@@ -280,7 +274,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Fl
 
     - Acceptable range: non-negative
 
-    - Bad values = -1.0 (if DATA_SOURCE = 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Speed' or 'LD.Flow.LD.Occupancy.LD.Speed', then the bad values are also flagged with ERROR_FLAG = 1)
+    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
 `ARIMA_OCCUPANCY`:
 
@@ -292,8 +286,6 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Fl
 
     - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
-    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'
-
 `ARIMA_SPEED`:
 
     - FLOAT64
@@ -302,14 +294,14 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Fl
 
     - Acceptable range: non-negative
 
-    - Bad values = -1.0 (if DATA_SOURCE = 'LD.Flow.LD.Speed' or 'LD.Flow.LD.Occupancy.LD.Speed', then the bad values are also flagged with ERROR_FLAG = 1)
+    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
-    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Speed' or 'LD.Flow.LD.Occupancy.LD.Speed' or 'LD.Flow.BT.Speed'
+    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy.LD.Speed'
 
 ------------------------------
 
 Stage 1b creates two **summary statistics files**:
 
-`<config.output_dir>/s1a.Loop.Detector.Locations/summary.statistics.of.detectors.per.city.txt`
+`<config.output_dir>/s1b.Loop.Detector.Locations/summary.statistics.of.detectors.per.city.txt`
 
-`<config.output_dir>/s1a.Loop.Detector.Locations/summary.statistics.of.measurements.per.city.detector.txt`
+`<config.output_dir>/s1b.Loop.Detector.Locations/summary.statistics.of.measurements.per.city.detector.txt`
