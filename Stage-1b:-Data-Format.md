@@ -306,7 +306,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Fl
 
 ------------------------------
 
-Stage 1 creates two **summary statistics files**:
+Stage 1b creates two **summary statistics files**:
 
 `<config.output_dir>/s1a.Loop.Detector.Locations/summary.statistics.of.detectors.per.city.txt`
 
