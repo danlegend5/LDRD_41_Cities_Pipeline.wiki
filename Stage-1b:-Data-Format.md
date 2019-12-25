@@ -2,9 +2,9 @@ The data on the **loop detector locations** and their corresponding link roads a
 
 `<config.output_dir>/s1b.Loop.Detector.Locations/detectors.<DATA_SOURCE>.<COUNTRY>.<CITY>.fits`
 
-where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **27 files**, with a total of **??? rows, each corresponding to a unique loop detector**. In each file, the rows are sorted by `LATITUDE`. Loop detectors were rejected at stage 1b for the following reasons:
+where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **27 files**, with a total of **???should be 14,346??? rows, each corresponding to a unique loop detector**. In each file, the rows are sorted by `LATITUDE`. Loop detectors were rejected at stage 1b for the following reasons:
 
-(i) All of the loop detectors from the following cities were rejected (see the script `s1b_filter_data.py` for the reasons): birmingham (**66 loop detectors**), bolton (**166 loop detectors**), duisburg (**190 loop detectors**), frankfurt (**112 loop detectors**), groningen (**55 detectors**), innsbruck (**16 loop detectors**), manchester (**181 loop detectors**), melbourne (**1,630 detectors**), munich (**520 loop detectors**), paris (**247 loop detectors**), rotterdam (**259 loop detectors**), torino (**399 loop detectors**), utrecht (**1,072 detectors**), vilnius (**581 loop detectors**)
+(i) All of the loop detectors from the following cities were rejected (see the script `s1b_filter_data.py` for the reasons): birmingham (**66 loop detectors rejected**), bolton (**166 loop detectors rejected**), duisburg (**190 loop detectors rejected**), frankfurt (**112 loop detectors rejected**), groningen (**55 detectors rejected**), innsbruck (**16 loop detectors rejected**), manchester (**181 loop detectors rejected**), melbourne (**1,630 detectors rejected**), munich (**520 loop detectors rejected**), paris (**247 loop detectors rejected**), rotterdam (**259 loop detectors rejected**), torino (**399 loop detectors rejected**), utrecht (**1,072 detectors rejected**), vilnius (**581 loop detectors rejected**)
 
 (ii) `ROAD_CLASS` from the set: {'cycleway', 'footway', 'other', 'path', 'pedestrian'} (**133 loop detectors rejected**)
 
