@@ -206,7 +206,7 @@ The data on the **loop detector measurements (ARIMA)** are stored in FITS binary
 
 `<config.output_dir>/s1b.Loop.Detector.Measurements.ARIMA/<DATA_SOURCE>/<COUNTRY>/<CITY>/<DETECTOR_ID>/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.<DETECTOR_ID>.fits`
 
-where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **??? files**, with a total of **??? rows** (all unique). For a specific "`CITY` + `DETECTOR_ID`" (i.e. for a specific file), any rows with duplicated "`DATE` + `INTERVAL_START`" entries are flagged with "`ERROR_FLAG` = 1". In each file, the rows are sorted by `DATE` and then `INTERVAL_START`. The columns in each file are as follows:
+where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **??? files**, with a total of **??? rows** (all unique). For a specific "`CITY` + `DETECTOR_ID`" (i.e. for a specific file), any rows with duplicated "`DATE` + `INTERVAL_START`" entries are flagged with "`ERROR_FLAG` = 1". In each file, the rows are sorted by `DATE` and then `INTERVAL_START`. The columns in each file are as follows:
 
 `DATE`:
 
@@ -254,18 +254,6 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
     - Acceptable values: 0 (no error) or 1 (error)
 
-`SPEED`:
-
-    - FLOAT64
-
-    - Average vehicle speed (km/h) in the aggregation time-interval
-
-    - Acceptable range: non-negative
-
-    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
-
-    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy.LD.Speed'
-
 `ARIMA_FLOW`:
 
     - FLOAT64
@@ -285,18 +273,6 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
     - Acceptable range: 0.0 to 1.0
 
     - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
-
-`ARIMA_SPEED`:
-
-    - FLOAT64
-
-    - ARIMA-smoothed average vehicle speed (km/h) in the aggregation time-interval
-
-    - Acceptable range: non-negative
-
-    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
-
-    - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy.LD.Speed'
 
 ------------------------------
 
