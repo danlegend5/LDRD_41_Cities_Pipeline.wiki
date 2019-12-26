@@ -68,7 +68,7 @@ The columns in each file are as follows:
 
     - Acceptable range: 0.0 to 1.0
 
-    - Bad values = -1.0
+    - No bad values
 
 `ROAD_CLASS`:
 
