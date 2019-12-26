@@ -18,7 +18,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
 (vii) All of the loop detector measurements are flagged with `ERROR_FLAG` = 1 (**2,990 loop detectors rejected**)
 
-(viii) The number of good loop detector measurements (raw) is less than the minimum required (**669 loop detectors rejected**)
+(viii) The number of good loop detector measurements (raw) is less than the minimum required (see the parameter `min_ngood_ld_measurements` in `config.py`; **669 loop detectors rejected**)
 
 The columns in each file are as follows:
 
