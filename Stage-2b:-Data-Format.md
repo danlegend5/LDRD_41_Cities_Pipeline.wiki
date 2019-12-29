@@ -16,9 +16,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
 (vi) The flow-occupancy fundamental diagram exhibits one or more repeated versions of the main structure that have been shifted up the flow axis(**34 loop detectors rejected**)
 
-(vii) All of the loop detector measurements are flagged with `ERROR_FLAG` = 1 (**1,526 loop detectors rejected** = all loop detectors for `losangeles`)
-
-(viii) The number of good loop detector measurements (raw) is less than the minimum required (see the parameter `config.min_ngood_ld_measurements`; **669 loop detectors rejected**)
+(vii) All of the loop detector measurements are flagged with `ERROR_FLAG` = 1 (**1,526 loop detectors rejected**; specifically this reason alone explains the rejection of all loop detectors for `losangeles`)
 
 The columns in each file are as follows:
 
@@ -138,9 +136,9 @@ The columns in each file are as follows:
 
 The data on the **loop detector measurements (raw)** are stored in FITS binary table files with names of the form:
 
-`<config.output_dir>/s1b.Loop.Detector.Measurements.Raw/<DATA_SOURCE>/<COUNTRY>/<CITY>/<DETECTOR_ID>/measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.<DETECTOR_ID>.fits`
+`<config.output_dir>/s2b.Loop.Detector.Measurements.Raw/<DATA_SOURCE>/<COUNTRY>/<CITY>/<DETECTOR_ID>/measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.<DETECTOR_ID>.fits`
 
-where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **14,346 files**, with a total of **210,351,360 rows** (all unique). For a specific "`CITY` + `DETECTOR_ID`" (i.e. for a specific file), any rows with duplicated "`DATE` + `INTERVAL_START`" entries are flagged with "`ERROR_FLAG` = 1". In each file, the rows are sorted by `DATE` and then `INTERVAL_START`. The columns in each file are as follows:
+where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **11,581 files**, with a total of **??? rows** (all unique), of which **??? rows correspond to good measurements**. For a specific "`CITY` + `DETECTOR_ID`" (i.e. for a specific file), any rows with duplicated "`DATE` + `INTERVAL_START`" entries are flagged with "`ERROR_FLAG` = 1". In each file, the rows are sorted by `DATE` and then `INTERVAL_START`. The columns in each file are as follows:
 
 `DATE`:
 
@@ -204,9 +202,9 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
 The data on the **loop detector measurements (ARIMA)** are stored in FITS binary table files with names of the form:
 
-`<config.output_dir>/s1b.Loop.Detector.Measurements.ARIMA/<DATA_SOURCE>/<COUNTRY>/<CITY>/<DETECTOR_ID>/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.<DETECTOR_ID>.fits`
+`<config.output_dir>/s2b.Loop.Detector.Measurements.ARIMA/<DATA_SOURCE>/<COUNTRY>/<CITY>/<DETECTOR_ID>/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.<DETECTOR_ID>.fits`
 
-where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **13,240 files**, with a total of **173,253,741 rows** (all unique). For a specific "`CITY` + `DETECTOR_ID`" (i.e. for a specific file), any rows with duplicated "`DATE` + `INTERVAL_START`" entries are flagged with "`ERROR_FLAG` = 1". In each file, the rows are sorted by `DATE` and then `INTERVAL_START`. The columns in each file are as follows:
+where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **13,240 files**, with a total of **173,253,741 rows** (all unique), of which **??? rows correspond to good measurements**. For a specific "`CITY` + `DETECTOR_ID`" (i.e. for a specific file), any rows with duplicated "`DATE` + `INTERVAL_START`" entries are flagged with "`ERROR_FLAG` = 1". In each file, the rows are sorted by `DATE` and then `INTERVAL_START`. The columns in each file are as follows:
 
 `DATE`:
 
@@ -276,8 +274,8 @@ where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **13,240 files**, with 
 
 ------------------------------
 
-Stage 1b creates two **summary statistics files**:
+Stage 2b creates two **summary statistics files**:
 
-`<config.output_dir>/s1b.Loop.Detector.Locations/summary.statistics.of.detectors.per.city.txt`
+`<config.output_dir>/s2b.Loop.Detector.Locations/summary.statistics.of.detectors.per.city.txt`
 
-`<config.output_dir>/s1b.Loop.Detector.Locations/summary.statistics.of.measurements.per.city.detector.txt`
+`<config.output_dir>/s2b.Loop.Detector.Locations/summary.statistics.of.measurements.per.city.detector.txt`
