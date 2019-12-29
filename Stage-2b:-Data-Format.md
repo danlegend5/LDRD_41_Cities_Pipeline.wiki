@@ -204,7 +204,7 @@ The data on the **loop detector measurements (ARIMA)** are stored in FITS binary
 
 `<config.output_dir>/s2b.Loop.Detector.Measurements.ARIMA/<DATA_SOURCE>/<COUNTRY>/<CITY>/<DETECTOR_ID>/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.<DETECTOR_ID>.fits`
 
-where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **13,240 files**, with a total of **173,253,741 rows** (all unique), of which **??? rows correspond to good measurements**. For a specific "`CITY` + `DETECTOR_ID`" (i.e. for a specific file), any rows with duplicated "`DATE` + `INTERVAL_START`" entries are flagged with "`ERROR_FLAG` = 1". In each file, the rows are sorted by `DATE` and then `INTERVAL_START`. The columns in each file are as follows:
+where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **10,805 files**, with a total of **154,043,738 rows** (all unique), of which **140,109,644 rows correspond to good measurements**. For a specific "`CITY` + `DETECTOR_ID`" (i.e. for a specific file), any rows with duplicated "`DATE` + `INTERVAL_START`" entries are flagged with "`ERROR_FLAG` = 1". In each file, the rows are sorted by `DATE` and then `INTERVAL_START`. The columns in each file are as follows:
 
 `DATE`:
 
