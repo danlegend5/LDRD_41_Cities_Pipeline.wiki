@@ -12,9 +12,9 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
 (iv) The flow-occupancy fundamental diagram shows clear straight-line features due to interpolation of bad data over too many time intervals (**232 loop detectors rejected**; specifically this reason alone explains the rejection of all loop detectors for `strasbourg`)
 
-(v) The flow-occupancy fundamental diagram exhibits one or more repeated versions of the main structure that have been shifted to the right along the occupancy axis (**238 loop detectors rejected**)
+(v) The flow-occupancy fundamental diagram exhibits one or more repeated versions of the main relationship that have been shifted to the right along the occupancy axis (**238 loop detectors rejected**)
 
-(vi) The flow-occupancy fundamental diagram exhibits one or more repeated versions of the main structure that have been shifted up the flow axis(**34 loop detectors rejected**)
+(vi) The flow-occupancy fundamental diagram exhibits one or more repeated versions of the main relationship that have been shifted up the flow axis(**34 loop detectors rejected**)
 
 (vii) All of the loop detector measurements are flagged with `ERROR_FLAG` = 1 (**1,526 loop detectors rejected**; specifically this reason alone explains the rejection of all loop detectors for `losangeles`)
 
