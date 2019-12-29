@@ -10,7 +10,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
 (iii) The flow-occupancy fundamental diagram shows a near-uniform random distribution of points with at most some vague structure discernable to the eye (**66 loop detectors rejected**)
 
-(iv) The flow-occupancy fundamental diagram shows clear straight-line features from interpolation over too many time intervals (**232 loop detectors rejected**; specifically this reason alone explains the rejection of all loop detectors for `strasbourg`)
+(iv) The flow-occupancy fundamental diagram shows clear straight-line features due to interpolation over too many time intervals (**232 loop detectors rejected**; specifically this reason alone explains the rejection of all loop detectors for `strasbourg`)
 
 (v) The flow-occupancy fundamental diagram exhibits one or more repeated versions of the main structure that have been shifted to the right along the occupancy axis (**238 loop detectors rejected**)
 
