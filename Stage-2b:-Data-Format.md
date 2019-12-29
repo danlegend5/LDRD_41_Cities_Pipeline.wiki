@@ -16,7 +16,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
 (vi) The flow-occupancy fundamental diagram exhibits one or more repeated versions of the main relationship that have been shifted up the flow axis (**34 loop detectors rejected**)
 
-(vii) All of the loop detector measurements are flagged with `ERROR_FLAG` = 1 (**1,526 loop detectors rejected**; specifically this reason alone explains the rejection of all loop detectors for `losangeles`)
+(vii) The data points in the flow-occupancy fundamental diagram appear to trace out loops indicating very strong temporal correlations that are caused by interpolation over large data gaps (**1,526 loop detectors rejected**; specifically this reason alone explains the rejection of all loop detectors for `losangeles`)
 
 The columns in each file are as follows:
 
