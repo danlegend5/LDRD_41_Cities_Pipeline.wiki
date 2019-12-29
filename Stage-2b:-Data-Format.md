@@ -6,7 +6,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
 (i) The flow-occupancy fundamental diagram exhibits two or more clearly defined and separate branches with different gradients in the free-flow regime (**389 loop detectors rejected**)
 
-(ii) The flow-occupancy fundamental diagram exhibits a horizontal branch of points (i.e. independent of occupancy) at very low (or zero) flow, separate from the free-flow branch, that covers a significant fraction of the occupancy range (e.g. more than a quarter; **280 loop detectors rejected**)
+(ii) The flow-occupancy fundamental diagram exhibits a horizontal branch of points (i.e. flow independent of occupancy) at very low (or zero) flow, separate from the free-flow branch, that covers a significant fraction of the occupancy range (e.g. more than a quarter; **280 loop detectors rejected**)
 
 (iii) The flow-occupancy fundamental diagram shows a near-uniform random distribution of points with at most some vague structure discernable to the eye (**66 loop detectors rejected**)
 
