@@ -80,7 +80,7 @@ The file `loops_measurements_arima.csv` stores the **ARIMA-smoothed version of t
 
 ------------------------------
 
-The file `loops_measurements_innsbruck_corrected.csv` stores the **corrected data for `innsbruck`**. This file has 133,632 rows with one row per measurement. There are **133,632 unique rows**. The columns in this file are:
+The file `loops_measurements_innsbruck_corrected.csv` stores the **corrected data** for `innsbruck`. This file has 133,632 rows with one row per measurement. There are **133,632 unique rows**. The columns in this file are:
 
 `day` = Date (DD-MM-YYYY) on which the measurement was taken (local time).
 
@@ -104,7 +104,7 @@ The file `loops_measurements_innsbruck_corrected.csv` stores the **corrected dat
 
 ------------------------------
 
-The file `loops_measurements_zurich_corrected.csv` stores the **corrected data for `zurich`**. This file has 2,551,754 rows with one row per measurement. There are **2,551,754 unique rows**. The columns in this file are:
+The file `loops_measurements_zurich_corrected.csv` stores the **corrected data** for `zurich`. This file has 2,551,754 rows with one row per measurement. There are **2,551,754 unique rows**. The columns in this file are:
 
 `day` = Date (DD-MM-YYYY) on which the measurement was taken (local time).
 
@@ -128,7 +128,7 @@ The file `loops_measurements_zurich_corrected.csv` stores the **corrected data f
 
 ------------------------------
 
-The file `loops_measurements_zurich_3min_1year.csv` stores the **extra year of data for `zurich` (2017-2018)**. This file has 116,858,400 rows with one row per measurement. There are **116,858,400 unique rows**. The columns in this file are:
+The file `loops_measurements_zurich_3min_1year.csv` stores the **extra year of data** for `zurich` (2017-2018). This file has 116,858,400 rows with one row per measurement. There are **116,858,400 unique rows**. The columns in this file are:
 
 `detid` = Detector ID.
 
