@@ -67,3 +67,5 @@ Also, in the directory `<dir>/LDRD_41_Cities_Pipeline/extract_osm_network`, ther
 - [[Stage 1b: Data format|Stage 1b: Data Format]]
 
 - [[Stage 2b: Data format|Stage 2b: Data Format]]
+
+- [[Stage 3b: Data format|Stage 3b: Data Format]]
