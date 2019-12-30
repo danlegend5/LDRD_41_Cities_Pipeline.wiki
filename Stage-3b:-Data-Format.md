@@ -1,1 +1,285 @@
-he
+The data on the **loop detector locations** and their corresponding link roads are stored in FITS binary table files with names of the form:
+
+`<config.output_dir>/s2a.Loop.Detector.Data/detectors.<DATA_SOURCE>.<COUNTRY>.<CITY>.fits`
+
+where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **37 files**, with a total of **16,905 rows, each corresponding to a unique loop detector**. In each file, the rows are sorted by `LATITUDE`. The columns in each file are as follows:
+
+`DETECTOR_ID`:
+
+    - STRING
+
+    - Detector ID
+
+    - Only characters from the set: {'_', '-', '+', '0', ..., '9', 'a', ..., 'z', 'A', ..., 'Z'}
+
+`LONGITUDE`:
+
+    - FLOAT64
+
+    - Longitude (deg) of the loop detector
+
+    - Acceptable range: -180.0 to 180.0
+
+    - No bad values
+
+`LATITUDE`:
+
+    - FLOAT64
+
+    - Latitude (deg) of the loop detector
+
+    - Acceptable range: -90.0 to 90.0
+
+    - No bad values
+
+`LENGTH`:
+
+    - FLOAT64
+
+    - Length (km) of the corresponding link road
+
+    - Acceptable range: positive
+
+    - No bad values
+
+`POSITION`:
+
+    - FLOAT64
+
+    - Loop detector location as a ratio of the distance from the downstream intersection to the length of the link road
+
+    - Acceptable range: 0.0 to 1.0
+
+    - Bad values = -1.0
+
+`ROAD_CLASS`:
+
+    - STRING
+
+    - Classification of the corresponding link road (from Open Street Maps)
+
+    - Acceptable values from the set: {'living_street', 'motorway', 'motorway_link', 'primary', 'primary_link', 'residential', 'secondary', 'secondary_link', 'service', 'tertiary', 'tertiary_link', 'trunk', 'trunk_link', 'unclassified'}
+
+    - No bad values
+
+`SPEED_LIMIT`:
+
+    - FLOAT64
+
+    - Speed limit (km/h) of the corresponding link road (from Open Street Maps)
+
+    - Acceptable range: positive
+
+    - Bad values = -1.0
+
+`NLANES`:
+
+    - INT32
+
+    - Number of lanes covered by the loop detector
+
+    - Acceptable range: positive
+
+    - No bad values
+
+`LINK_ID`:
+
+    - INT32
+
+    - An ID number for the corresponding link road
+
+    - Acceptable range: non-negative
+
+    - Bad values = -1
+
+`LINK_PTS_LONGITUDE`:
+
+    - FLOAT64 100-vector
+
+    - Longitudes (deg) of the points mapping out the corresponding link road
+
+    - Acceptable range: -180.0 to 180.0
+
+`LINK_PTS_LATITUDE`:
+
+    - FLOAT64 100-vector
+
+    - Latitudes (deg) of the points mapping out the corresponding link road
+
+    - Acceptable range: -90.0 to 90.0
+
+`LINK_PTS_FLAG`:
+
+    - INT32 100-vector
+
+    - Vector of flags indicating which points map out the corresponding link road [0 = Ignore; 1 = Point on the link road]
+
+    - The order of the points is from the beginning to the end of the vector
+
+------------------------------
+
+The data on the **time-stamps** are stored in FITS binary table files with names of the form:
+
+`<config.output_dir>/s2a.Loop.Detector.Data/timestamps.<DATA_SOURCE>.<COUNTRY>.<CITY>.fits`
+
+where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **37 files**, with a total of **1,550,258 rows**. In each file, the rows are sorted by `LOWER_BIN_LIMIT_TIMESTAMP`. The columns in each file are as follows:
+
+`LOWER_BIN_LIMIT_TIMESTAMP`:
+
+    - STRING
+
+    - Time stamp (YYYY-MM-DDTHH:MM:SS.SSS; local time) for the lower limit of the time bin for the corresponding loop detector measurement
+
+    - No bad values
+
+`UPPER_BIN_LIMIT_TIMESTAMP`:
+
+    - STRING
+
+    - Time stamp (YYYY-MM-DDTHH:MM:SS.SSS; local time) for the upper limit of the time bin for the corresponding loop detector measurement
+
+    - No bad values
+
+`BIN_MIDPOINT_TIMESTAMP`:
+
+    - STRING
+
+    - Time stamp (YYYY-MM-DDTHH:MM:SS.SSS; local time) for the mid-point of the time bin for the corresponding loop detector measurement
+
+    - No bad values
+
+`LOWER_BIN_LIMIT_MJD`:
+
+    - STRING
+
+    - Time stamp (Modified Julian Date; days; local time) for the lower limit of the time bin for the corresponding loop detector measurement
+
+    - No bad values
+
+`UPPER_BIN_LIMIT_MJD`:
+
+    - STRING
+
+    - Time stamp (Modified Julian Date; days; local time) for the upper limit of the time bin for the corresponding loop detector measurement
+
+    - No bad values
+
+`BIN_MIDPOINT_MJD`:
+
+    - STRING
+
+    - Time stamp (Modified Julian Date; days; local time) for the mid-point of the time bin for the corresponding loop detector measurement
+
+    - No bad values
+
+------------------------------
+
+The data on the **loop detector measurements (raw)** are stored in FITS image files with names of the form:
+
+`<config.output_dir>/s2a.Loop.Detector.Data/measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.flow.fits`
+
+`<config.output_dir>/s2a.Loop.Detector.Data/measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.occupancy.fits`
+
+`<config.output_dir>/s2a.Loop.Detector.Data/measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.speed.fits`
+
+`<config.output_dir>/s2a.Loop.Detector.Data/measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.error_flag.fits`
+
+where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **37 sets of 3 (or 4) files**. Each image is of size M rows by N columns, where M and N are the numbers of loop detectors and time stamps, respectively, for the corresponding city. The *(i,j)th* value in an image file corresponds to the *ith* loop detector at the *jth* time stamp.
+
+`measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.flow.fits`:
+
+    - FLOAT64
+
+    - Pixel values represent the vehicle count in the aggregation time-interval scaled to 1 hour (veh/hour; flow)
+
+    - Acceptable range: non-negative
+
+    - Bad values = -1.0 (flagged with the value 1 in the ".error_flag.fits" image)
+
+`measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.occupancy.fits`
+
+    - FLOAT64
+
+    - Pixel values represent the fraction of time in the aggregation time-interval that the loop detector is occupied (occupancy)
+
+    - Acceptable range: 0.0 to 1.0
+
+    - Bad values = -1.0 (flagged with the value 1 in the ".error_flag.fits" image)
+
+`measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.speed.fits`:
+
+    - FLOAT64
+
+    - Pixel values represent the average vehicle speed (km/h) in the aggregation time-interval
+
+    - Acceptable range: non-negative
+
+    - Bad values = -1.0 (flagged with the value 1 in the ".error_flag.fits" image)
+
+`measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.error_flag.fits`:
+
+    - INT32
+
+    - Pixel values represent a flag indicating an error
+
+    - Acceptable values: 0 (no error) or 1 (error)
+
+------------------------------
+
+The data on the **loop detector measurements (ARIMA)** are stored in FITS image files with names of the form:
+
+`<config.output_dir>/s2a.Loop.Detector.Data/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.flow.fits`
+
+`<config.output_dir>/s2a.Loop.Detector.Data/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.occupancy.fits`
+
+`<config.output_dir>/s2a.Loop.Detector.Data/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.speed.fits`
+
+`<config.output_dir>/s2a.Loop.Detector.Data/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.error_flag.fits`
+
+where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', or 'LD.Flow.LD.Speed'. There are **34 sets of 3 files**. Each image is of size M rows by N columns, where M and N are the numbers of loop detectors and time stamps, respectively, for the corresponding city. The *(i,j)th* value in an image file corresponds to the *ith* loop detector at the *jth* time stamp.
+
+`measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.flow.fits`:
+
+    - FLOAT64
+
+    - Pixel values represent the ARIMA-smoothed flow (veh/hour)
+
+    - Acceptable range: non-negative
+
+    - Bad values = -1.0 (flagged with the value 1 in the ".error_flag.fits" image)
+
+`measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.occupancy.fits`
+
+    - FLOAT64
+
+    - Pixel values represent the ARIMA-smoothed occupancy
+
+    - Acceptable range: 0.0 to 1.0
+
+    - Bad values = -1.0 (flagged with the value 1 in the ".error_flag.fits" image)
+
+`measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.speed.fits`:
+
+    - FLOAT64
+
+    - Pixel values represent the ARIMA-smoothed average vehicle speed (km/h) in the aggregation time-interval
+
+    - Acceptable range: non-negative
+
+    - Bad values = -1.0 (flagged with the value 1 in the ".error_flag.fits" image)
+
+`measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.error_flag.fits`:
+
+    - INT32
+
+    - Pixel values represent a flag indicating an error
+
+    - Acceptable values: 0 (no error) or 1 (error)
+
+------------------------------
+
+Stage 2a provides two **summary statistics files**:
+
+`<config.output_dir>/s2a.Loop.Detector.Data/summary.statistics.of.detectors.per.city.txt`
+
+`<config.output_dir>/s2a.Loop.Detector.Data/summary.statistics.of.measurements.per.city.detector.txt`
