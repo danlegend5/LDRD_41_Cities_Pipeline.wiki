@@ -1,8 +1,8 @@
 The data on the **loop detector locations** and their corresponding link roads are stored in FITS binary table files with names of the form:
 
-`<config.output_dir>/s2a.Loop.Detector.Data/detectors.<DATA_SOURCE>.<COUNTRY>.<CITY>.fits`
+`<config.output_dir>/s3b.Loop.Detector.Data/detectors.<DATA_SOURCE>.<COUNTRY>.<CITY>.fits`
 
-where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **37 files**, with a total of **16,905 rows, each corresponding to a unique loop detector**. In each file, the rows are sorted by `LATITUDE`. The columns in each file are as follows:
+where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **25?? files**, with a total of **11,581?? rows, each corresponding to a unique loop detector**. In each file, the rows are sorted by `LATITUDE`. The columns in each file are as follows:
 
 `DETECTOR_ID`:
 
@@ -50,7 +50,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - Acceptable range: 0.0 to 1.0
 
-    - Bad values = -1.0
+    - No bad values
 
 `ROAD_CLASS`:
 
@@ -120,9 +120,9 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
 The data on the **time-stamps** are stored in FITS binary table files with names of the form:
 
-`<config.output_dir>/s2a.Loop.Detector.Data/timestamps.<DATA_SOURCE>.<COUNTRY>.<CITY>.fits`
+`<config.output_dir>/s3b.Loop.Detector.Data/timestamps.<DATA_SOURCE>.<COUNTRY>.<CITY>.fits`
 
-where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **37 files**, with a total of **1,550,258 rows**. In each file, the rows are sorted by `LOWER_BIN_LIMIT_TIMESTAMP`. The columns in each file are as follows:
+where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **25?? files**, with a total of **??? rows**. In each file, the rows are sorted by `LOWER_BIN_LIMIT_TIMESTAMP`. The columns in each file are as follows:
 
 `LOWER_BIN_LIMIT_TIMESTAMP`:
 
@@ -176,15 +176,15 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
 The data on the **loop detector measurements (raw)** are stored in FITS image files with names of the form:
 
-`<config.output_dir>/s2a.Loop.Detector.Data/measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.flow.fits`
+`<config.output_dir>/s3b.Loop.Detector.Data/measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.flow.fits`
 
-`<config.output_dir>/s2a.Loop.Detector.Data/measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.occupancy.fits`
+`<config.output_dir>/s3b.Loop.Detector.Data/measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.occupancy.fits`
 
-`<config.output_dir>/s2a.Loop.Detector.Data/measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.speed.fits`
+`<config.output_dir>/s3b.Loop.Detector.Data/measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.speed.fits`
 
-`<config.output_dir>/s2a.Loop.Detector.Data/measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.error_flag.fits`
+`<config.output_dir>/s3b.Loop.Detector.Data/measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.error_flag.fits`
 
-where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **37 sets of 3 (or 4) files**. Each image is of size M rows by N columns, where M and N are the numbers of loop detectors and time stamps, respectively, for the corresponding city. The *(i,j)th* value in an image file corresponds to the *ith* loop detector at the *jth* time stamp.
+where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **25??? sets of 3 (or 4) files**. Each image is of size M rows by N columns, where M and N are the numbers of loop detectors and time stamps, respectively, for the corresponding city. The *(i,j)th* value in an image file corresponds to the *ith* loop detector at the *jth* time stamp.
 
 `measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.flow.fits`:
 
@@ -228,15 +228,13 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
 The data on the **loop detector measurements (ARIMA)** are stored in FITS image files with names of the form:
 
-`<config.output_dir>/s2a.Loop.Detector.Data/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.flow.fits`
+`<config.output_dir>/s3b.Loop.Detector.Data/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.flow.fits`
 
-`<config.output_dir>/s2a.Loop.Detector.Data/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.occupancy.fits`
+`<config.output_dir>/s3b.Loop.Detector.Data/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.occupancy.fits`
 
-`<config.output_dir>/s2a.Loop.Detector.Data/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.speed.fits`
+`<config.output_dir>/s3b.Loop.Detector.Data/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.error_flag.fits`
 
-`<config.output_dir>/s2a.Loop.Detector.Data/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.error_flag.fits`
-
-where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', or 'LD.Flow.LD.Speed'. There are **34 sets of 3 files**. Each image is of size M rows by N columns, where M and N are the numbers of loop detectors and time stamps, respectively, for the corresponding city. The *(i,j)th* value in an image file corresponds to the *ith* loop detector at the *jth* time stamp.
+where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **??? sets of 3 files**. Each image is of size M rows by N columns, where M and N are the numbers of loop detectors and time stamps, respectively, for the corresponding city. The *(i,j)th* value in an image file corresponds to the *ith* loop detector at the *jth* time stamp.
 
 `measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.flow.fits`:
 
@@ -258,16 +256,6 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', or 'LD.Flow.LD.Speed'. The
 
     - Bad values = -1.0 (flagged with the value 1 in the ".error_flag.fits" image)
 
-`measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.speed.fits`:
-
-    - FLOAT64
-
-    - Pixel values represent the ARIMA-smoothed average vehicle speed (km/h) in the aggregation time-interval
-
-    - Acceptable range: non-negative
-
-    - Bad values = -1.0 (flagged with the value 1 in the ".error_flag.fits" image)
-
 `measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.error_flag.fits`:
 
     - INT32
@@ -278,8 +266,8 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', or 'LD.Flow.LD.Speed'. The
 
 ------------------------------
 
-Stage 2a provides two **summary statistics files**:
+Stage 3b provides two **summary statistics files**:
 
-`<config.output_dir>/s2a.Loop.Detector.Data/summary.statistics.of.detectors.per.city.txt`
+`<config.output_dir>/s3b.Loop.Detector.Data/summary.statistics.of.detectors.per.city.txt`
 
-`<config.output_dir>/s2a.Loop.Detector.Data/summary.statistics.of.measurements.per.city.detector.txt`
+`<config.output_dir>/s3b.Loop.Detector.Data/summary.statistics.of.measurements.per.city.detector.txt`
