@@ -2,7 +2,7 @@ The data on the **loop detector locations** and their corresponding link roads a
 
 `<config.output_dir>/s3b.Loop.Detector.Data/detectors.<DATA_SOURCE>.<COUNTRY>.<CITY>.fits`
 
-where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **25?? files**, with a total of **11,581?? rows, each corresponding to a unique loop detector**. In each file, the rows are sorted by `LATITUDE`. The columns in each file are as follows:
+where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **25 files**, with a total of **11,581 rows, each corresponding to a unique loop detector**. In each file, the rows are sorted by `LATITUDE`. The columns in each file are as follows:
 
 `DETECTOR_ID`:
 
@@ -122,7 +122,7 @@ The data on the **time-stamps** are stored in FITS binary table files with names
 
 `<config.output_dir>/s3b.Loop.Detector.Data/timestamps.<DATA_SOURCE>.<COUNTRY>.<CITY>.fits`
 
-where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **25?? files**, with a total of **??? rows**. In each file, the rows are sorted by `LOWER_BIN_LIMIT_TIMESTAMP`. The columns in each file are as follows:
+where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **25 files**, with a total of **1,373,308 rows**. In each file, the rows are sorted by `LOWER_BIN_LIMIT_TIMESTAMP`. The columns in each file are as follows:
 
 `LOWER_BIN_LIMIT_TIMESTAMP`:
 
