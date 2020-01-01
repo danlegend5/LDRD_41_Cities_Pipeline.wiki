@@ -234,7 +234,7 @@ The data on the **loop detector measurements (ARIMA)** are stored in FITS image 
 
 `<config.output_dir>/s3b.Loop.Detector.Data/measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.error_flag.fits`
 
-where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **??? sets of 3 files**. Each image is of size M rows by N columns, where M and N are the numbers of loop detectors and time stamps, respectively, for the corresponding city. The *(i,j)th* value in an image file corresponds to the *ith* loop detector at the *jth* time stamp.
+where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **22 sets of 3 files**. Each image is of size M rows by N columns, where M and N are the numbers of loop detectors and time stamps, respectively, for the corresponding city. The *(i,j)th* value in an image file corresponds to the *ith* loop detector at the *jth* time stamp.
 
 `measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.flow.fits`:
 
