@@ -140,10 +140,6 @@ The file `loops_measurements_zurich_3min_1year.csv` stores the **extra year of d
 
 `occ` = Fraction of time in the aggregation time-interval that the loop detector is occupied (occupancy).
 
-`arima.flow` = ARIMA-smoothed flow (veh/hour).
-
-`arima.occ` = ARIMA-smoothed occupancy.
-
 `error` = Flag indicating an error [values 0 and 'NA' are not errors; values 1 and 2 are errors].
 
 ------------------------------
