@@ -1,4 +1,4 @@
-The **original data** come from the publication "[Understanding traffic capacity of urban networks](https://www.nature.com/articles/s41598-019-51539-5)" by Loder et al. (2019), except for the extra one year of data on `zurich` covering 01/07/2017 to 30/06/2018.
+The **original data** come from the publication "[Understanding traffic capacity of urban networks](https://www.nature.com/articles/s41598-019-51539-5)" by Loder et al. (2019), except for the extra one year of data on `zurich` covering 01/07/2017 to 30/06/2018 inclusive.
 
 ------------------------------
 
@@ -128,7 +128,7 @@ The file `loops_measurements_zurich_corrected.csv` stores the **corrected data**
 
 ------------------------------
 
-The file `loops_measurements_zurich_3min_1year.csv` stores the **extra year of data** for `zurich` (01/07/2017 to 30/06/2018). This file has 93,502,299 rows with one row per measurement. There are **93,502,299 unique rows**. The columns in this file are:
+The file `loops_measurements_zurich_3min_1year.csv` stores the **extra year of data** for `zurich` (01/07/2017 to 30/06/2018 inclusive). This file has 93,502,299 rows with one row per measurement. There are **93,502,299 unique rows**. The columns in this file are:
 
 `detid` = Detector ID.
 
