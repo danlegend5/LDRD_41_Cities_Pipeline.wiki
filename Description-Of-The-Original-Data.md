@@ -106,7 +106,7 @@ The file `loops_measurements_innsbruck_corrected.csv` stores the **corrected dat
 
 The file `loops_measurements_zurich_corrected.csv` stores the **corrected data** for `zurich`. This file has 2,551,754 rows with one row per measurement. There are **2,551,754 unique rows**. The columns in this file are:
 
-`day` = Date (DD-MM-YYYY) on which the measurement was taken (local time).
+`day` = Date (DD.MM.YYYY) on which the measurement was taken (local time).
 
 `detid` = Detector ID.
 
@@ -132,7 +132,7 @@ The file `loops_measurements_zurich_3min_1year.csv` stores the **extra year of d
 
 `detid` = Detector ID.
 
-`day` = Date (DD-MM-YYYY) on which the measurement was taken (local time).
+`day` = Date (DD.MM.YYYY) on which the measurement was taken (local time).
 
 `interval` = Time at the start of the aggregation time-interval (seconds after midnight local time).
 
