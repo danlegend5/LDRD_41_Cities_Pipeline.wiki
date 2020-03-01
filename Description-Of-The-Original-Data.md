@@ -82,7 +82,7 @@ The file `loops_measurements_arima.csv` stores the **ARIMA-smoothed version of t
 
 The file `loops_measurements_innsbruck_corrected.csv` stores the **corrected data** for `innsbruck`. This file has 133,632 rows with one row per measurement. There are **133,632 unique rows**. The columns in this file are:
 
-`day` = Date (DD-MM-YYYY) on which the measurement was taken (local time).
+`day` = Date (DD.MM.YYYY) on which the measurement was taken (local time).
 
 `detid` = Detector ID.
 
