@@ -10,7 +10,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
 (iii) `NLANES` <= 0 (**4 loop detectors rejected**)
 
-(iv) `NLANES` >= 2 (**3,039 loop detectors rejected**
+(iv) `NLANES` >= 2 (**3,039 loop detectors rejected**)
 
 (iv) Ambiguous rows with duplicated "`CITY` + `DETECTOR_ID`" values (**2 loop detectors rejected**)
 
