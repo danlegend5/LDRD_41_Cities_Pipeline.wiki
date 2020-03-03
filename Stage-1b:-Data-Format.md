@@ -2,7 +2,7 @@ The data on the **loop detector locations** and their corresponding link roads a
 
 `<config.output_dir>/s1b.Loop.Detector.Locations/detectors.<DATA_SOURCE>.<COUNTRY>.<CITY>.fits`
 
-where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **27 files**, with a total of **14,346 rows, each corresponding to a unique loop detector**. In each file, the rows are sorted by `LATITUDE`. Loop detectors were rejected at stage 1b for the following reasons:
+where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **27 files**, with a total of **11,577 rows, each corresponding to a unique loop detector**. In each file, the rows are sorted by `LATITUDE`. Loop detectors were rejected at stage 1b for the following reasons:
 
 (i) All of the loop detectors from the following cities were rejected (see the script `s1b_filter_data.py` for the reasons): `birmingham` (**66 loop detectors rejected**), `bolton` (**166 loop detectors rejected**), `duisburg` (**190 loop detectors rejected**), `frankfurt` (**112 loop detectors rejected**), `groningen` (**55 detectors rejected**), `innsbruck` (**16 loop detectors rejected**), `manchester` (**181 loop detectors rejected**), `melbourne` (**1,630 detectors rejected**), `munich` (**520 loop detectors rejected**), `paris` (**247 loop detectors rejected**), `rotterdam` (**259 loop detectors rejected**), `torino` (**399 loop detectors rejected**), `utrecht` (**1,072 detectors rejected**), `vilnius` (**581 loop detectors rejected**)
 
@@ -10,15 +10,17 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
 (iii) `NLANES` <= 0 (**4 loop detectors rejected**)
 
+(iv) `NLANES` >= 2 (**3,039 loop detectors rejected**
+
 (iv) Ambiguous rows with duplicated "`CITY` + `DETECTOR_ID`" values (**2 loop detectors rejected**)
 
-(v) The corresponding loop detector measurements data file (raw) does not exist (**129 loop detectors rejected**)
+(v) The corresponding loop detector measurements data file (raw) does not exist (**138 loop detectors rejected**)
 
 (vi) All of the loop detector measurements have a bad `DATE` or `INTERVAL_START` value (**No loop detectors rejected**)
 
-(vii) All of the loop detector measurements are flagged with `ERROR_FLAG` = 1 (**2,990 loop detectors rejected**)
+(vii) All of the loop detector measurements are flagged with `ERROR_FLAG` = 1 (**2,775 loop detectors rejected**)
 
-(viii) The number of good loop detector measurements (raw) is less than the minimum required (see the parameter `config.min_ngood_ld_measurements`; **669 loop detectors rejected**)
+(viii) The number of good loop detector measurements (raw) is less than the minimum required (see the parameter `config.min_ngood_ld_measurements`; **605 loop detectors rejected**)
 
 The columns in each file are as follows:
 
