@@ -12,15 +12,15 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
 (iv) `NLANES` >= 2 (**3,039 loop detectors rejected**)
 
-(iv) Ambiguous rows with duplicated "`CITY` + `DETECTOR_ID`" values (**2 loop detectors rejected**)
+(v) Ambiguous rows with duplicated "`CITY` + `DETECTOR_ID`" values (**2 loop detectors rejected**)
 
-(v) The corresponding loop detector measurements data file (raw) does not exist (**138 loop detectors rejected**)
+(vi) The corresponding loop detector measurements data file (raw) does not exist (**138 loop detectors rejected**)
 
-(vi) All of the loop detector measurements have a bad `DATE` or `INTERVAL_START` value (**No loop detectors rejected**)
+(vii) All of the loop detector measurements have a bad `DATE` or `INTERVAL_START` value (**No loop detectors rejected**)
 
-(vii) All of the loop detector measurements are flagged with `ERROR_FLAG` = 1 (**2,775 loop detectors rejected**)
+(viii) All of the loop detector measurements are flagged with `ERROR_FLAG` = 1 (**2,775 loop detectors rejected**)
 
-(viii) The number of good loop detector measurements (raw) is less than the minimum required (see the parameter `config.min_ngood_ld_measurements`; **605 loop detectors rejected**)
+(ix) The number of good loop detector measurements (raw) is less than the minimum required (see the parameter `config.min_ngood_ld_measurements`; **605 loop detectors rejected**)
 
 The columns in each file are as follows:
 
