@@ -2,21 +2,21 @@ The data on the **loop detector locations** and their corresponding link roads a
 
 `<config.output_dir>/s2b.Loop.Detector.Locations/detectors.<DATA_SOURCE>.<COUNTRY>.<CITY>.fits`
 
-where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **25 files**, with a total of **11,581 rows, each corresponding to a unique loop detector**. In each file, the rows are sorted by `LATITUDE`. Loop detectors were rejected at stage 2b for the following reasons:
+where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **25 files**, with a total of **10,150 rows, each corresponding to a unique loop detector**. In each file, the rows are sorted by `LATITUDE`. Loop detectors were rejected at stage 2b for the following reasons:
 
-(i) The flow-occupancy fundamental diagram exhibits two or more clearly defined and separate branches with different gradients in the free-flow regime (**389 loop detectors rejected**)
+(i) The flow-occupancy fundamental diagram exhibits two or more clearly defined and separate branches with different gradients in the free-flow regime (**426 loop detectors rejected**)
 
-(ii) The flow-occupancy fundamental diagram exhibits a horizontal branch of points (i.e. flow independent of occupancy) at very low (or zero) flow, separate from the free-flow branch, that covers a significant fraction of the occupancy range (e.g. more than a quarter; **280 loop detectors rejected**)
+(ii) The flow-occupancy fundamental diagram exhibits a horizontal branch of points (i.e. flow independent of occupancy) at very low (or zero) flow, separate from the free-flow branch, that covers a significant fraction of the occupancy range (e.g. more than a quarter; **267 loop detectors rejected**)
 
-(iii) The flow-occupancy fundamental diagram shows a near-uniform random distribution of points with at most some vague structure discernable to the eye (**66 loop detectors rejected**)
+(iii) The flow-occupancy fundamental diagram shows a near-uniform random distribution of points with at most some vague structure discernable to the eye (**57 loop detectors rejected**)
 
-(iv) The flow-occupancy fundamental diagram shows clear straight-line features due to interpolation of bad data over too many time intervals (**232 loop detectors rejected**; specifically this reason alone explains the rejection of all loop detectors for `strasbourg`)
+(iv) The flow-occupancy fundamental diagram shows clear straight-line features due to interpolation of bad data over too many time intervals (**164 loop detectors rejected**; specifically this reason alone explains the rejection of all loop detectors for `strasbourg`)
 
-(v) The flow-occupancy fundamental diagram exhibits one or more repeated versions of the main relationship that have been shifted to the right along the occupancy axis (**238 loop detectors rejected**)
+(v) The flow-occupancy fundamental diagram exhibits one or more repeated versions of the main relationship that have been shifted to the right along the occupancy axis (**293 loop detectors rejected**)
 
-(vi) The flow-occupancy fundamental diagram exhibits one or more repeated versions of the main relationship that have been shifted up the flow axis (**34 loop detectors rejected**)
+(vi) The flow-occupancy fundamental diagram exhibits one or more repeated versions of the main relationship that have been shifted up the flow axis (**18 loop detectors rejected**)
 
-(vii) The data points in the flow-occupancy fundamental diagram appear to trace out loops indicating very strong temporal correlations that are caused by interpolation over large data gaps (**1,526 loop detectors rejected**; specifically this reason alone explains the rejection of all loop detectors for `losangeles`)
+(vii) The data points in the flow-occupancy fundamental diagram appear to trace out loops indicating very strong temporal correlations that are caused by interpolation over large data gaps (**202 loop detectors rejected**; specifically this reason alone explains the rejection of all loop detectors for `losangeles`)
 
 The columns in each file are as follows:
 
