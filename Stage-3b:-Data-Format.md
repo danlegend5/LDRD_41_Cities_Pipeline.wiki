@@ -2,7 +2,7 @@ The data on the **loop detector locations** and their corresponding link roads a
 
 `<config.output_dir>/s3b.Loop.Detector.Data/detectors.<DATA_SOURCE>.<COUNTRY>.<CITY>.fits`
 
-where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **25 files**, with a total of **11,581 rows, each corresponding to a unique loop detector**. In each file, the rows are sorted by `LATITUDE`. The columns in each file are as follows:
+where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'. There are **25 files**, with a total of **10,150 rows, each corresponding to a unique loop detector**. In each file, the rows are sorted by `LATITUDE`. The columns in each file are as follows:
 
 `DETECTOR_ID`:
 
