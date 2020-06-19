@@ -246,7 +246,7 @@ where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **9,328 files**, with a
 
     - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
-    - N.B: Positive flow or speed measurements at zero occupancy are not flagged as errors
+    - N.B: Positive flow measurements at zero occupancy are not flagged as errors
 
 `ERROR_FLAG`:
 
