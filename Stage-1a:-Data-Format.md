@@ -180,6 +180,8 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Fl
 
     - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD.Speed'
 
+    - N.B: Positive flow or speed measurements at zero occupancy are not flagged as errors
+
 `ERROR_FLAG`:
 
     - INT32
@@ -249,6 +251,8 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
     - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
     - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy'
+
+    - N.B: Positive flow or speed measurements at zero occupancy are not flagged as errors
 
 `ERROR_FLAG`:
 
