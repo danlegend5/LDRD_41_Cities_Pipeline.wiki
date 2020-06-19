@@ -206,6 +206,8 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - Bad values = -1.0 (flagged with the value 1 in the ".error_flag.fits" image)
 
+    - N.B: Positive flow or speed measurements at zero occupancy are not flagged as errors
+
 `measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.speed.fits`:
 
     - FLOAT64
@@ -257,6 +259,8 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', or 'LD.Flow.LD.Speed'. The
     - Acceptable range: 0.0 to 1.0
 
     - Bad values = -1.0 (flagged with the value 1 in the ".error_flag.fits" image)
+
+    - N.B: Positive flow or speed measurements at zero occupancy are not flagged as errors
 
 `measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.speed.fits`:
 
