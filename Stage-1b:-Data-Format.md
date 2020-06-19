@@ -182,6 +182,8 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
     - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
 
+    - N.B: Positive flow or speed measurements at zero occupancy are not flagged as errors
+
 `ERROR_FLAG`:
 
     - INT32
@@ -247,6 +249,8 @@ where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **10,675 files**, with 
     - Acceptable range: 0.0 to 1.0
 
     - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+
+    - N.B: Positive flow or speed measurements at zero occupancy are not flagged as errors
 
 `ERROR_FLAG`:
 
