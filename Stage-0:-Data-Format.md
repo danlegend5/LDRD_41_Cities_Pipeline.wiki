@@ -158,6 +158,8 @@ There are **23,590 files**, with a total of **265,663,941 rows** (all unique). F
 
     - Actual range: 0.0 to 1.0 [Bad values = -1.0]
 
+    - N.B: Positive flow or speed measurements at zero occupancy are not flagged as errors.
+
 `ERROR_FLAG`:
 
     - INT32
@@ -221,6 +223,8 @@ There are **20,816 files**, with a total of **122,313,754 rows** (all unique). F
     - Acceptable range: 0.0 to 1.0
 
     - Bad values = -1.0
+
+    - N.B: Positive flow or speed measurements at zero occupancy are not flagged as errors.
 
 `ERROR_FLAG`:
 
