@@ -58,14 +58,14 @@ Also, in the directory `<dir>/LDRD_41_Cities_Pipeline/extract_osm_network`, ther
 
 - [[Description of the original data|Description Of The Original Data]]
 
-- [[Stage 0: Data format|Stage 0: Data Format]]
+- [[Stage 0: Output data format|Stage 0: Output Data Format]]
 
-- [[Stage 1a: Data format|Stage 1a: Data Format]]
+- [[Stage 1a: Output data format|Stage 1a: Output Data Format]]
 
-- [[Stage 2a: Data format|Stage 2a: Data Format]]
+- [[Stage 2a: Output data format|Stage 2a: Output Data Format]]
 
-- [[Stage 1b: Data format|Stage 1b: Data Format]]
+- [[Stage 1b: Output data format|Stage 1b: Output Data Format]]
 
-- [[Stage 2b: Data format|Stage 2b: Data Format]]
+- [[Stage 2b: Output data format|Stage 2b: Output Data Format]]
 
-- [[Stage 3b: Data format|Stage 3b: Data Format]]
+- [[Stage 3b: Output data format|Stage 3b: Output Data Format]]
