@@ -6,7 +6,7 @@ To run this pipeline, you will need:
 
 - `Python 3.7.3` (with packages: `astropy 3.2.1`, `numpy 1.16.4`)
 
-- The data on the loop detector locations and their time-series measurements, and the associated roads. Please contact us for access.
+- The original data on the loop detector locations and their time-series measurements, and the associated roads. Please contact us for access.
 
 ### Installation And Configuration ###
 
