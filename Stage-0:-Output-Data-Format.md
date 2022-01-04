@@ -96,7 +96,7 @@ There are **41 files**, with a total of 23,767 rows, of which **23,766 correspon
 
     - Longitudes (deg; WGS84) of the points mapping out the corresponding link road
 
-    - All values are in the range -180.0 to 180.0
+    - All values are in the range -180.0 to 180.0 with no bad values
 
 `LINK_PTS_LATITUDE`:
 
@@ -104,7 +104,7 @@ There are **41 files**, with a total of 23,767 rows, of which **23,766 correspon
 
     - Latitudes (deg; WGS84) of the points mapping out the corresponding link road
 
-    - All values are in the range -90.0 to 90.0
+    - All values are in the range -90.0 to 90.0 with no bad values
 
 `LINK_PTS_FLAG`:
 
@@ -128,7 +128,9 @@ There are **23,590 files**, with a total of **265,663,941 rows** (all unique). F
 
     - Date (YYYY-MM-DD) on which the measurement was taken (local time)
 
-    - Good values are valid dates, while bad values are '0000-00-00'
+    - Good values are valid dates, while bad values are 0000-00-00
+
+    - The values are sorted
 
     - Actual range: 2008-05-16 to 2018-06-30
 
@@ -138,9 +140,9 @@ There are **23,590 files**, with a total of **265,663,941 rows** (all unique). F
 
     - Time at the start of the aggregation time-interval (seconds after midnight local time)
 
-    - Acceptable range: non-negative
+    - Good values are in the range 0 to 86400, while bad values are -1
 
-    - Actual range: 0 to 86400 [Bad values = -1]
+    - Actual range: 0 to 86400
 
 `FLOW`:
 
@@ -148,9 +150,8 @@ There are **23,590 files**, with a total of **265,663,941 rows** (all unique). F
 
     - Vehicle count in the aggregation time-interval scaled to 1 hour (veh/hour; flow)
 
-    - Acceptable range: non-negative
+    - Good values are non-negative, while bad values are -1.0
 
-    - Bad values = -1.0
 
 `OCCUPANCY`:
 
@@ -158,9 +159,9 @@ There are **23,590 files**, with a total of **265,663,941 rows** (all unique). F
 
     - Fraction of time in the aggregation time-interval that the loop detector is occupied (occupancy)
 
-    - Acceptable range: 0.0 to 1.0
+    - Good values are in the range 0.0 to 1.0, while bad values are -1.0
 
-    - Actual range: 0.0 to 1.0 [Bad values = -1.0]
+    - Actual range: 0.0 to 1.0
 
     - N.B: Positive flow or speed measurements at zero occupancy are not flagged as errors
 
@@ -170,17 +171,15 @@ There are **23,590 files**, with a total of **265,663,941 rows** (all unique). F
 
     - Flag indicating an error
 
-    - Acceptable values: 0 (no error) or 1 (error)
+    - All values are 0 (no error) or 1 (error)
 
 `SPEED`:
 
     - FLOAT64
 
-    - Average vehicle speed (km/h) in the aggregation time-interval
+    - Mean vehicle speed (km/h) in the aggregation time-interval
 
-    - Acceptable range: non-negative
-
-    - Bad values = -1.0
+    - Good values are non-negative, while bad values are -1.0
 
 ------------------------------
 
@@ -196,7 +195,9 @@ There are **20,816 files**, with a total of **122,313,754 rows** (all unique). F
 
     - Date (YYYY-MM-DD) on which the measurement was taken (local time)
 
-    - Bad values = 0000-00-00
+    - Good values are valid dates, while bad values are 0000-00-00
+
+    - The values are sorted
 
 `INTERVAL_START`:
 
@@ -204,9 +205,7 @@ There are **20,816 files**, with a total of **122,313,754 rows** (all unique). F
 
     - Time at the start of the aggregation time-interval (seconds after midnight local time)
 
-    - Acceptable range: non-negative
-
-    - Bad values = -1
+    - Good values are in the range 0 to 86400, while bad values are -1
 
 `FLOW`:
 
@@ -214,9 +213,7 @@ There are **20,816 files**, with a total of **122,313,754 rows** (all unique). F
 
     - Vehicle count in the aggregation time-interval scaled to 1 hour (veh/hour; flow)
 
-    - Acceptable range: non-negative
-
-    - Bad values = -1.0
+    - Good values are non-negative, while bad values are -1.0
 
 `OCCUPANCY`:
 
@@ -224,9 +221,7 @@ There are **20,816 files**, with a total of **122,313,754 rows** (all unique). F
 
     - Fraction of time in the aggregation time-interval that the loop detector is occupied (occupancy)
 
-    - Acceptable range: 0.0 to 1.0
-
-    - Bad values = -1.0
+    - Good values are in the range 0.0 to 1.0, while bad values are -1.0
 
     - N.B: Positive flow or speed measurements at zero occupancy are not flagged as errors
 
@@ -236,17 +231,15 @@ There are **20,816 files**, with a total of **122,313,754 rows** (all unique). F
 
     - Flag indicating an error
 
-    - Acceptable values: 0 (no error) or 1 (error)
+    - All values are 0 (no error) or 1 (error)
 
 `SPEED`:
 
     - FLOAT64
 
-    - Average vehicle speed (km/h) in the aggregation time-interval
+    - Mean vehicle speed (km/h) in the aggregation time-interval
 
-    - Acceptable range: non-negative
-
-    - Bad values = -1.0
+    - Good values are non-negative, while bad values are -1.0
 
 `ARIMA_FLOW`:
 
@@ -254,9 +247,7 @@ There are **20,816 files**, with a total of **122,313,754 rows** (all unique). F
 
     - ARIMA-smoothed flow (veh/hour)
 
-    - Acceptable range: non-negative
-
-    - Bad values = -1.0
+    - Good values are non-negative, while bad values are -1.0
 
 `ARIMA_OCCUPANCY`:
 
@@ -264,16 +255,12 @@ There are **20,816 files**, with a total of **122,313,754 rows** (all unique). F
 
     - ARIMA-smoothed occupancy
 
-    - Acceptable range: 0.0 to 1.0
-
-    - Bad values = -1.0
+    - Good values are in the range 0.0 to 1.0, while bad values are -1.0
 
 `ARIMA_SPEED`:
 
     - FLOAT64
 
-    - ARIMA-smoothed average vehicle speed (km/h) in the aggregation time-interval
+    - ARIMA-smoothed mean vehicle speed (km/h) in the aggregation time-interval
 
-    - Acceptable range: non-negative
-
-    - Bad values = -1.0
+    - Good values are non-negative, while bad values are -1.0
