@@ -94,7 +94,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
 `LINK_PTS_LONGITUDE`:
 
-    - FLOAT64 100-vector
+    - FLOAT64 100-element vector
 
     - Longitudes (deg; WGS84) of the points mapping out the corresponding link road
 
@@ -102,7 +102,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
 `LINK_PTS_LATITUDE`:
 
-    - FLOAT64 100-vector
+    - FLOAT64 100-element vector
 
     - Latitudes (deg; WGS84) of the points mapping out the corresponding link road
 
@@ -110,7 +110,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
 `LINK_PTS_FLAG`:
 
-    - INT32 100-vector
+    - INT32 100-element vector
 
     - Vector of flags indicating which points map out the corresponding link road [0 = Ignore; 1 = Point on the link road]
 
