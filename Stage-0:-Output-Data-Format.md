@@ -16,31 +16,33 @@ There are **41 files**, with a total of 23,767 rows, of which **23,766 correspon
 
     - FLOAT64
 
-    - Longitude (deg) of the loop detector
+    - Longitude (deg; WGS84) of the loop detector
 
-    - Acceptable range: -180.0 to 180.0
+    - All values are in the range -180.0 to 180.0 with no bad values
 
-    - Actual range: -118.303 to 145.080 [No bad values]
+    - Actual range: -118.303 to 145.080
 
 `LATITUDE`:
 
     - FLOAT64
 
-    - Latitude (deg) of the loop detector
+    - Latitude (deg; WGS84) of the loop detector
 
-    - Acceptable range: -90.0 to 90.0
+    - All values are in the range -90.0 to 90.0 with no bad values
 
-    - Actual range: -37.87 to 54.70 [No bad values]
+    - The values are sorted
+
+    - Actual range: -37.87 to 54.70
 
 `LENGTH`:
 
     - FLOAT64
 
-    - Length (km) of the corresponding link road
+    - Length (km) of the (link) road where the loop detector is located
 
-    - Acceptable range: positive
+    - All values are positive with no bad values
 
-    - Actual range: 0.00719 to 16.684 [No bad values]
+    - Actual range: 0.00719 to 16.684
 
 `POSITION`:
 
@@ -48,25 +50,25 @@ There are **41 files**, with a total of 23,767 rows, of which **23,766 correspon
 
     - Loop detector location as a distance (km) from the downstream intersection
 
-    - Acceptable range: non-negative
+    - Good values are non-negative, while bad values are -1.0
 
-    - Actual range: 0.0 to 6.67 [Bad values = -1.0]
+    - Actual range: 0.0 to 6.67
 
 `ROAD_CLASS`:
 
     - STRING
 
-    - Classification of the corresponding link road (from Open Street Maps)
+    - Classification of the (link) road where the loop detector is located (from Open Street Maps)
 
 `SPEED_LIMIT`:
 
     - FLOAT64
 
-    - Speed limit (km/h) of the corresponding link road (from Open Street Maps)
+    - Speed limit (km/h) of the (link) road where the loop detector is located (from Open Street Maps)
 
-    - Acceptable range: positive
+    - Good values are positive, while bad values are -1.0
 
-    - Actual range: 17.6 to 100.0 [Bad values = -1.0]
+    - Actual range: 17.6 to 100.0
 
 `NLANES`:
 
@@ -74,9 +76,9 @@ There are **41 files**, with a total of 23,767 rows, of which **23,766 correspon
 
     - Number of lanes covered by the loop detector
 
-    - Acceptable range: positive
+    - Good values are positive, while bad values are -1
 
-    - Actual range: 1 to 9 [Bad values = -1]
+    - Actual range: 1 to 9
 
 `LINK_ID`:
 
@@ -84,29 +86,29 @@ There are **41 files**, with a total of 23,767 rows, of which **23,766 correspon
 
     - An ID number for the corresponding link road
 
-    - Acceptable range: non-negative
+    - Good values are non-negative, while bad values are -1
 
-    - Actual range: 0 to 5268 [Bad values = -1]
+    - Actual range: 0 to 5268
 
 `LINK_PTS_LONGITUDE`:
 
-    - FLOAT64 100-vector
+    - FLOAT64 100-element vector
 
-    - Longitudes (deg) of the points mapping out the corresponding link road
+    - Longitudes (deg; WGS84) of the points mapping out the corresponding link road
 
-    - Acceptable range: -180.0 to 180.0
+    - All values are in the range -180.0 to 180.0
 
 `LINK_PTS_LATITUDE`:
 
-    - FLOAT64 100-vector
+    - FLOAT64 100-element vector
 
-    - Latitudes (deg) of the points mapping out the corresponding link road
+    - Latitudes (deg; WGS84) of the points mapping out the corresponding link road
 
-    - Acceptable range: -90.0 to 90.0
+    - All values are in the range -90.0 to 90.0
 
 `LINK_PTS_FLAG`:
 
-    - INT32 100-vector
+    - INT32 100-element vector
 
     - Vector of flags indicating which points map out the corresponding link road [0 = Ignore; 1 = Point on the link road]
 
