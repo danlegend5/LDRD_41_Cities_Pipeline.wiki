@@ -128,7 +128,9 @@ There are **23,590 files**, with a total of **265,663,941 rows** (all unique). F
 
     - Date (YYYY-MM-DD) on which the measurement was taken (local time)
 
-    - Actual range: 2008-05-16 to 2018-06-30 [Bad values = 0000-00-00]
+    - Good values are valid dates, while bad values are '0000-00-00'
+
+    - Actual range: 2008-05-16 to 2018-06-30
 
 `INTERVAL_START`:
 
