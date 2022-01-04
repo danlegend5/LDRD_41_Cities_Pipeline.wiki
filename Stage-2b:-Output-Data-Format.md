@@ -52,8 +52,6 @@ The columns in each file are as follows:
 
     - Length (km) of the (link) road where the loop detector is located
 
-    - Acceptable range: positive
-
     - All values are positive with no bad values
 
 `POSITION`:
