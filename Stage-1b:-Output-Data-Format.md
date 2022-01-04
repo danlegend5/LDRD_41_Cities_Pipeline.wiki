@@ -32,15 +32,15 @@ The columns in each file are as follows:
 
     - Made up exclusively from characters in the set: {'_', '-', '+', '0', ..., '9', 'a', ..., 'z', 'A', ..., 'Z'}
 
+    - All values are unique
+
 `LONGITUDE`:
 
     - FLOAT64
 
     - Longitude (deg; WGS84) of the loop detector
 
-    - Acceptable range: -180.0 to 180.0
-
-    - No bad values
+    - All values are in the range -180.0 to 180.0 with no bad values
 
 `LATITUDE`:
 
@@ -48,49 +48,39 @@ The columns in each file are as follows:
 
     - Latitude (deg; WGS84) of the loop detector
 
-    - Acceptable range: -90.0 to 90.0
-
-    - No bad values
+    - All values are in the range -90.0 to 90.0 with no bad values
 
 `LENGTH`:
 
     - FLOAT64
 
-    - Length (km) of the corresponding link road
+    - Length (km) of the (link) road where the loop detector is located
 
-    - Acceptable range: positive
-
-    - No bad values
+    - All values are positive with no bad values
 
 `POSITION`:
 
     - FLOAT64
 
-    - Loop detector location as a ratio of the distance from the downstream intersection to the length of the link road
+    - Loop detector location as a ratio of the distance from the downstream intersection to the length of the (link) road where the loop detector is located
 
-    - Acceptable range: 0.0 to 1.0
-
-    - No bad values
+    - All values are in the range 0.0 to 1.0 with no bad values
 
 `ROAD_CLASS`:
 
     - STRING
 
-    - Classification of the corresponding link road (from Open Street Maps)
+    - Classification of the (link) road where the loop detector is located (from Open Street Maps)
 
-    - Acceptable values from the set: {'living_street', 'motorway', 'motorway_link', 'primary', 'primary_link', 'residential', 'secondary', 'secondary_link', 'service', 'tertiary', 'tertiary_link', 'trunk', 'trunk_link', 'unclassified'}
-
-    - No bad values
+    - All values are from the set {'living_street', 'motorway', 'motorway_link', 'primary', 'primary_link', 'residential', 'secondary', 'secondary_link', 'service', 'tertiary', 'tertiary_link', 'trunk', 'trunk_link', 'unclassified'} with no bad values
 
 `SPEED_LIMIT`:
 
     - FLOAT64
 
-    - Speed limit (km/h) of the corresponding link road (from Open Street Maps)
+    - Speed limit (km/h) of the (link) road where the loop detector is located (from Open Street Maps)
 
-    - Acceptable range: positive
-
-    - Bad values = -1.0
+    - Good values are positive, while bad values are -1.0
 
 `NLANES`:
 
@@ -98,9 +88,7 @@ The columns in each file are as follows:
 
     - Number of lanes covered by the loop detector
 
-    - Acceptable range: positive
-
-    - No bad values
+    - All values are positive with no bad values
 
 `LINK_ID`:
 
@@ -108,9 +96,7 @@ The columns in each file are as follows:
 
     - An ID number for the corresponding link road
 
-    - Acceptable range: non-negative
-
-    - Bad values = -1
+    - Good values are non-negative, while bad values are -1
 
 `LINK_PTS_LONGITUDE`:
 
@@ -118,7 +104,7 @@ The columns in each file are as follows:
 
     - Longitudes (deg; WGS84) of the points mapping out the corresponding link road
 
-    - Acceptable range: -180.0 to 180.0
+    - All values are in the range -180.0 to 180.0 with no bad values
 
 `LINK_PTS_LATITUDE`:
 
@@ -126,7 +112,7 @@ The columns in each file are as follows:
 
     - Latitudes (deg; WGS84) of the points mapping out the corresponding link road
 
-    - Acceptable range: -90.0 to 90.0
+    - All values are in the range -90.0 to 90.0 with no bad values
 
 `LINK_PTS_FLAG`:
 
@@ -150,7 +136,9 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
     - Date (YYYY-MM-DD) on which the measurement was taken (local time)
 
-    - No bad values
+    - All values are valid dates with no bad values
+
+    - The values are sorted
 
 `INTERVAL_START`:
 
@@ -158,9 +146,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
     - Time at the start of the aggregation time-interval (seconds after midnight local time)
 
-    - Acceptable range: non-negative
-
-    - No bad values
+    - All values are in the range 0 to 86400 with no bad values
 
 `FLOW`:
 
@@ -168,9 +154,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
     - Vehicle count in the aggregation time-interval scaled to 1 hour (veh/hour; flow)
 
-    - Acceptable range: non-negative
-
-    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+    - Good values are non-negative, while bad values are -1.0 (flagged with ERROR_FLAG = 1)
 
 `OCCUPANCY`:
 
@@ -178,9 +162,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
     - Fraction of time in the aggregation time-interval that the loop detector is occupied (occupancy)
 
-    - Acceptable range: 0.0 to 1.0
-
-    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+    - Good values are in the range 0.0 to 1.0, while bad values are -1.0 (flagged with ERROR_FLAG = 1)
 
     - N.B: Positive flow or speed measurements at zero occupancy are not flagged as errors
 
@@ -190,17 +172,15 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
     - Flag indicating an error
 
-    - Acceptable values: 0 (no error) or 1 (error)
+    - All values are 0 (no error) or 1 (error)
 
 `SPEED`:
 
     - FLOAT64
 
-    - Average vehicle speed (km/h) in the aggregation time-interval
+    - Mean vehicle speed (km/h) in the aggregation time-interval
 
-    - Acceptable range: non-negative
-
-    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+    - Good values are non-negative, while bad values are -1.0 (flagged with ERROR_FLAG = 1)
 
     - This column is only present if DATA_SOURCE = 'LD.Flow.LD.Occupancy.LD.Speed'
 
@@ -218,7 +198,9 @@ where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **10,675 files**, with 
 
     - Date (YYYY-MM-DD) on which the measurement was taken (local time)
 
-    - No bad values
+    - All values are valid dates with no bad values
+
+    - The values are sorted
 
 `INTERVAL_START`:
 
@@ -226,9 +208,7 @@ where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **10,675 files**, with 
 
     - Time at the start of the aggregation time-interval (seconds after midnight local time)
 
-    - Acceptable range: non-negative
-
-    - No bad values
+    - All values are in the range 0 to 86400 with no bad values
 
 `FLOW`:
 
@@ -236,9 +216,7 @@ where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **10,675 files**, with 
 
     - Vehicle count in the aggregation time-interval scaled to 1 hour (veh/hour; flow)
 
-    - Acceptable range: non-negative
-
-    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+    - Good values are non-negative, while bad values are -1.0 (flagged with ERROR_FLAG = 1)
 
 `OCCUPANCY`:
 
@@ -246,9 +224,7 @@ where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **10,675 files**, with 
 
     - Fraction of time in the aggregation time-interval that the loop detector is occupied (occupancy)
 
-    - Acceptable range: 0.0 to 1.0
-
-    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+    - Good values are in the range 0.0 to 1.0, while bad values are -1.0 (flagged with ERROR_FLAG = 1)
 
     - N.B: Positive flow or speed measurements at zero occupancy are not flagged as errors
 
@@ -258,7 +234,7 @@ where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **10,675 files**, with 
 
     - Flag indicating an error
 
-    - Acceptable values: 0 (no error) or 1 (error)
+    - All values are 0 (no error) or 1 (error)
 
 `ARIMA_FLOW`:
 
@@ -266,9 +242,7 @@ where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **10,675 files**, with 
 
     - ARIMA-smoothed flow (veh/hour)
 
-    - Acceptable range: non-negative
-
-    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+    - Good values are non-negative, while bad values are -1.0 (flagged with ERROR_FLAG = 1)
 
 `ARIMA_OCCUPANCY`:
 
@@ -276,9 +250,7 @@ where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **10,675 files**, with 
 
     - ARIMA-smoothed occupancy
 
-    - Acceptable range: 0.0 to 1.0
-
-    - Bad values = -1.0 (flagged with ERROR_FLAG = 1)
+    - Good values are in the range 0.0 to 1.0, while bad values are -1.0 (flagged with ERROR_FLAG = 1)
 
 ------------------------------
 
