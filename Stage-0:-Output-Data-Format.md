@@ -8,9 +8,9 @@ There are **41 files**, with a total of 23,767 rows, of which **23,766 correspon
 
     - STRING
 
-    - Detector ID
+    - Loop detector ID
 
-    - Only characters from the set: {'_', '-', '+', '0', ..., '9', 'a', ..., 'z', 'A', ..., 'Z'}
+    - Made up exclusively from characters in the set: {'_', '-', '+', '0', ..., '9', 'a', ..., 'z', 'A', ..., 'Z'}
 
 `LONGITUDE`:
 
