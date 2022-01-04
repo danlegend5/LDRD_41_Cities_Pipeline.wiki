@@ -1,4 +1,4 @@
-Welcome to the wiki for the **Loop Detector Reformatted Data 41 Cities** pipeline.
+Welcome to the wiki for the **Loop Detector Reformatted Data 41 Cities Pipeline**.
 
 ### Requirements ###
 
