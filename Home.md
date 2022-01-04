@@ -48,7 +48,7 @@ or:
 
 The `a` and `b` branches of the pipeline are the same except that the `b` branch includes an extra filter on the minimum acceptable number of measurements for a single loop detector and a manual acceptance of each empirical fundamental diagram.
 
-Note that a description of each stage is available in each script file.
+Note that a description of each stage is available in the corresponding script file.
 
 Also, in the directory `<dir>/LDRD_41_Cities_Pipeline/extract_osm_network`, there is a set of instructions in the `README` file for downloading, extracting, and preparing the files describing the underlying network for each city.
 
