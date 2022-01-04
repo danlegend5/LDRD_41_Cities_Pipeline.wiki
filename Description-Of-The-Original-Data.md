@@ -66,7 +66,7 @@ Most of the data on the **loop detector measurements** are stored in the file `l
 
 `city` = City name [41 unique values; all are in lowercase letters].
 
-`speed` = Average vehicle speed (km/h) in the aggregation time-interval.
+`speed` = Mean vehicle speed (km/h) in the aggregation time-interval.
     
 ------------------------------
 
@@ -76,7 +76,7 @@ The file `loops_measurements_arima.csv` stores the **ARIMA-smoothed version of t
 
 `arima.occ` = ARIMA-smoothed occupancy.
 
-`arima.speed` = ARIMA-smoothed average vehicle speed (km/h) in the aggregation time-interval.
+`arima.speed` = ARIMA-smoothed mean vehicle speed (km/h) in the aggregation time-interval.
 
 ------------------------------
 
@@ -92,13 +92,13 @@ The file `loops_measurements_innsbruck_corrected.csv` stores the **corrected dat
 
 `occ` = Fraction of time in the aggregation time-interval that the loop detector is occupied (occupancy).
 
-`speed` = Average vehicle speed (km/h) in the aggregation time-interval.
+`speed` = Mean vehicle speed (km/h) in the aggregation time-interval.
 
 `error` = Flag indicating an error [values 0 and 'NA' are not errors; values 1 and 2 are errors].
 
 `arima.flow` = ARIMA-smoothed flow (veh/hour).
 
-`arima.speed` = ARIMA-smoothed average vehicle speed (km/h) in the aggregation time-interval.
+`arima.speed` = ARIMA-smoothed mean vehicle speed (km/h) in the aggregation time-interval.
 
 `interval` = Time at the start of the aggregation time-interval (seconds after midnight local time).
 
