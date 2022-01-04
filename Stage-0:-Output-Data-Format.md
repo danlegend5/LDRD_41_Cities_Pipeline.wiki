@@ -152,7 +152,6 @@ There are **23,590 files**, with a total of **265,663,941 rows** (all unique). F
 
     - Good values are non-negative, while bad values are -1.0
 
-
 `OCCUPANCY`:
 
     - FLOAT64
