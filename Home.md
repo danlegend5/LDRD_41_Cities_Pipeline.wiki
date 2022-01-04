@@ -46,7 +46,7 @@ or:
 
 `./s3b_convert_data_to_2D_format.py`
 
-The `b` branch of the pipeline, compared to the `a` branch, includes an extra filter on the minimum acceptable number of measurements for a single loop detector and a manual acceptance of each fundamental diagram.
+The `a` and `b` branches of the pipeline are the same except that the `b` branch includes an extra filter on the minimum acceptable number of measurements for a single loop detector and a manual acceptance of each empirical fundamental diagram.
 
 Note that a description of each stage is available in each script file.
 
