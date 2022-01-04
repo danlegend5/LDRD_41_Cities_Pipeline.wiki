@@ -56,7 +56,7 @@ Most of the data on the **loop detector measurements** are stored in the file `l
 
 `interval` = Time at the start of the aggregation time-interval (seconds after midnight local time).
 
-`detid` = Detector ID [some entries have spaces].
+`detid` = Loop detector ID [some entries have spaces].
 
 `flow` = Vehicle count in the aggregation time-interval scaled to 1 hour (veh/hour; flow).
 
@@ -84,7 +84,7 @@ The file `loops_measurements_innsbruck_corrected.csv` stores the **corrected dat
 
 `day` = Date (DD.MM.YYYY) on which the measurement was taken (local time).
 
-`detid` = Detector ID.
+`detid` = Loop detector ID.
 
 `outlier` = Ignore.
 
@@ -108,7 +108,7 @@ The file `loops_measurements_zurich_corrected.csv` stores the **corrected data**
 
 `day` = Date (DD.MM.YYYY) on which the measurement was taken (local time).
 
-`detid` = Detector ID.
+`detid` = Loop detector ID.
 
 `outlier` = Ignore.
 
@@ -130,7 +130,7 @@ The file `loops_measurements_zurich_corrected.csv` stores the **corrected data**
 
 The file `loops_measurements_zurich_3min_1year.csv` stores the **extra year of data** for `zurich` (01/07/2017 to 30/06/2018 inclusive). This file has 93,502,299 rows with one row per measurement. There are **93,502,299 unique rows**. The columns in this file are:
 
-`detid` = Detector ID.
+`detid` = Loop detector ID.
 
 `day` = Date (DD.MM.YYYY) on which the measurement was taken (local time).
 
