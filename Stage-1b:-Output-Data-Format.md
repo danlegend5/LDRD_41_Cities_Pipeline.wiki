@@ -28,9 +28,9 @@ The columns in each file are as follows:
 
     - STRING
 
-    - Detector ID
+    - Loop detector ID
 
-    - Only characters from the set: {'_', '-', '+', '0', ..., '9', 'a', ..., 'z', 'A', ..., 'Z'}
+    - Made up exclusively from characters in the set: {'_', '-', '+', '0', ..., '9', 'a', ..., 'z', 'A', ..., 'Z'}
 
 `LONGITUDE`:
 
