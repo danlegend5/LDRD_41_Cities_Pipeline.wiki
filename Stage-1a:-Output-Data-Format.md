@@ -28,6 +28,8 @@ The columns in each file are as follows:
 
     - Made up exclusively from characters in the set: {'_', '-', '+', '0', ..., '9', 'a', ..., 'z', 'A', ..., 'Z'}
 
+    - All values are unique
+
 `LONGITUDE`:
 
     - FLOAT64
