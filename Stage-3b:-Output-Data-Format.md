@@ -16,7 +16,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
     - FLOAT64
 
-    - Longitude (deg) of the loop detector
+    - Longitude (deg; WGS84) of the loop detector
 
     - Acceptable range: -180.0 to 180.0
 
@@ -26,7 +26,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
     - FLOAT64
 
-    - Latitude (deg) of the loop detector
+    - Latitude (deg; WGS84) of the loop detector
 
     - Acceptable range: -90.0 to 90.0
 
@@ -94,23 +94,23 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
 `LINK_PTS_LONGITUDE`:
 
-    - FLOAT64 100-vector
+    - FLOAT64 100-element vector
 
-    - Longitudes (deg) of the points mapping out the corresponding link road
+    - Longitudes (deg; WGS84) of the points mapping out the corresponding link road
 
     - Acceptable range: -180.0 to 180.0
 
 `LINK_PTS_LATITUDE`:
 
-    - FLOAT64 100-vector
+    - FLOAT64 100-element vector
 
-    - Latitudes (deg) of the points mapping out the corresponding link road
+    - Latitudes (deg; WGS84) of the points mapping out the corresponding link road
 
     - Acceptable range: -90.0 to 90.0
 
 `LINK_PTS_FLAG`:
 
-    - INT32 100-vector
+    - INT32 100-element vector
 
     - Vector of flags indicating which points map out the corresponding link road [0 = Ignore; 1 = Point on the link road]
 
