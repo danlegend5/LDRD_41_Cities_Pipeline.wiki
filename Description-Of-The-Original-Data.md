@@ -8,7 +8,7 @@ The document `spatial_data_preparation_description.docx` (from June 2017) descri
 
 The data on the **loop detector locations** are stored in the file `detectors.csv`. This file has data on 23,767 detectors with one row per detector. There are **23,766 unique** "`citycode` + `detid`" entries. The columns in this file are:
 
-`detid` = Detector ID [some entries have spaces].
+`detid` = Loop detector ID [some entries have spaces].
 
 `length` = Length (km) of the road where the loop detector is located [range 0.007 to 16.684].
 
