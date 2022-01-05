@@ -18,7 +18,7 @@ There are **41 files**, with a total of 23,767 rows, of which **23,766 correspon
 
     - Longitude (deg; WGS84) of the loop detector
 
-    - All values are in the range -180.0 to 180.0 with no bad values
+    - All values are in the range -180.0 to 180.0 inclusive with no bad values
 
     - Actual range: -118.303 to 145.080
 
@@ -28,7 +28,7 @@ There are **41 files**, with a total of 23,767 rows, of which **23,766 correspon
 
     - Latitude (deg; WGS84) of the loop detector
 
-    - All values are in the range -90.0 to 90.0 with no bad values
+    - All values are in the range -90.0 to 90.0 inclusive with no bad values
 
     - The values are sorted into ascending order
 
@@ -96,7 +96,7 @@ There are **41 files**, with a total of 23,767 rows, of which **23,766 correspon
 
     - Longitudes (deg; WGS84) of the points mapping out the corresponding link road
 
-    - All values are in the range -180.0 to 180.0 with no bad values
+    - All values are in the range -180.0 to 180.0 inclusive with no bad values
 
 `LINK_PTS_LATITUDE`:
 
@@ -104,7 +104,7 @@ There are **41 files**, with a total of 23,767 rows, of which **23,766 correspon
 
     - Latitudes (deg; WGS84) of the points mapping out the corresponding link road
 
-    - All values are in the range -90.0 to 90.0 with no bad values
+    - All values are in the range -90.0 to 90.0 inclusive with no bad values
 
 `LINK_PTS_FLAG`:
 
@@ -140,7 +140,7 @@ There are **23,590 files**, with a total of **265,663,941 rows** (all unique). F
 
     - Time at the start of the aggregation time-interval (seconds after midnight local time)
 
-    - Good values are in the range 0 to 86400, while bad values are -1
+    - Good values are in the range 0 to 86400 inclusive, while bad values are -1
 
     - For any specific DATE value, the INTERVAL_START values are sorted into ascending order 
 
@@ -160,7 +160,7 @@ There are **23,590 files**, with a total of **265,663,941 rows** (all unique). F
 
     - Fraction of time in the aggregation time-interval that the loop detector is occupied (occupancy)
 
-    - Good values are in the range 0.0 to 1.0, while bad values are -1.0
+    - Good values are in the range 0.0 to 1.0 inclusive, while bad values are -1.0
 
     - Actual range: 0.0 to 1.0
 
@@ -206,7 +206,7 @@ There are **20,816 files**, with a total of **122,313,754 rows** (all unique). F
 
     - Time at the start of the aggregation time-interval (seconds after midnight local time)
 
-    - Good values are in the range 0 to 86400, while bad values are -1
+    - Good values are in the range 0 to 86400 inclusive, while bad values are -1
 
     - For any specific DATE value, the INTERVAL_START values are sorted into ascending order
 
@@ -224,7 +224,7 @@ There are **20,816 files**, with a total of **122,313,754 rows** (all unique). F
 
     - Fraction of time in the aggregation time-interval that the loop detector is occupied (occupancy)
 
-    - Good values are in the range 0.0 to 1.0, while bad values are -1.0
+    - Good values are in the range 0.0 to 1.0 inclusive, while bad values are -1.0
 
     - N.B: Positive flow or speed measurements at zero occupancy are not flagged as errors
 
@@ -258,7 +258,7 @@ There are **20,816 files**, with a total of **122,313,754 rows** (all unique). F
 
     - ARIMA-smoothed occupancy
 
-    - Good values are in the range 0.0 to 1.0, while bad values are -1.0
+    - Good values are in the range 0.0 to 1.0 inclusive, while bad values are -1.0
 
 `ARIMA_SPEED`:
 
