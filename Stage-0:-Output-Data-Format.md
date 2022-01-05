@@ -130,7 +130,7 @@ There are **23,590 files**, with a total of **265,663,941 rows** (all unique). F
 
     - Good values are valid dates, while bad values are 0000-00-00
 
-    - The values are sorted
+    - The values are sorted into ascending order
 
     - Actual range: 2008-05-16 to 2018-06-30
 
@@ -141,6 +141,8 @@ There are **23,590 files**, with a total of **265,663,941 rows** (all unique). F
     - Time at the start of the aggregation time-interval (seconds after midnight local time)
 
     - Good values are in the range 0 to 86400, while bad values are -1
+
+    - For any specific DATE value, the INTERVAL_START values are sorted into ascending order 
 
     - Actual range: 0 to 86400
 
@@ -196,7 +198,7 @@ There are **20,816 files**, with a total of **122,313,754 rows** (all unique). F
 
     - Good values are valid dates, while bad values are 0000-00-00
 
-    - The values are sorted
+    - The values are sorted into ascending order
 
 `INTERVAL_START`:
 
@@ -205,6 +207,8 @@ There are **20,816 files**, with a total of **122,313,754 rows** (all unique). F
     - Time at the start of the aggregation time-interval (seconds after midnight local time)
 
     - Good values are in the range 0 to 86400, while bad values are -1
+
+    - For any specific DATE value, the INTERVAL_START values are sorted into ascending order
 
 `FLOW`:
 
