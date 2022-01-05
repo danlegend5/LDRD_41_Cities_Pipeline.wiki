@@ -40,7 +40,7 @@ The columns in each file are as follows:
 
     - Longitude (deg; WGS84) of the loop detector
 
-    - All values are in the range -180.0 to 180.0 with no bad values
+    - All values are in the range -180.0 to 180.0 inclusive with no bad values
 
 `LATITUDE`:
 
@@ -48,7 +48,7 @@ The columns in each file are as follows:
 
     - Latitude (deg; WGS84) of the loop detector
 
-    - All values are in the range -90.0 to 90.0 with no bad values
+    - All values are in the range -90.0 to 90.0 inclusive with no bad values
 
     - The values are sorted into ascending order
 
@@ -66,7 +66,7 @@ The columns in each file are as follows:
 
     - Loop detector location as a ratio of the distance from the downstream intersection to the length of the (link) road where the loop detector is located
 
-    - All values are in the range 0.0 to 1.0 with no bad values
+    - All values are in the range 0.0 to 1.0 inclusive with no bad values
 
 `ROAD_CLASS`:
 
@@ -106,7 +106,7 @@ The columns in each file are as follows:
 
     - Longitudes (deg; WGS84) of the points mapping out the corresponding link road
 
-    - All values are in the range -180.0 to 180.0 with no bad values
+    - All values are in the range -180.0 to 180.0 inclusive with no bad values
 
 `LINK_PTS_LATITUDE`:
 
@@ -114,7 +114,7 @@ The columns in each file are as follows:
 
     - Latitudes (deg; WGS84) of the points mapping out the corresponding link road
 
-    - All values are in the range -90.0 to 90.0 with no bad values
+    - All values are in the range -90.0 to 90.0 inclusive with no bad values
 
 `LINK_PTS_FLAG`:
 
@@ -148,7 +148,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
     - Time at the start of the aggregation time-interval (seconds after midnight local time)
 
-    - All values are in the range 0 to 86400 with no bad values
+    - All values are in the range 0 to 86400 inclusive with no bad values
 
     - For any specific DATE value, the INTERVAL_START values are sorted into ascending order
 
@@ -166,7 +166,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
     - Fraction of time in the aggregation time-interval that the loop detector is occupied (occupancy)
 
-    - Good values are in the range 0.0 to 1.0, while bad values are -1.0 (flagged with ERROR_FLAG = 1)
+    - Good values are in the range 0.0 to 1.0 inclusive, while bad values are -1.0 (flagged with ERROR_FLAG = 1)
 
     - N.B: Positive flow or speed measurements at zero occupancy are not flagged as errors
 
@@ -212,7 +212,7 @@ where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **10,675 files**, with 
 
     - Time at the start of the aggregation time-interval (seconds after midnight local time)
 
-    - All values are in the range 0 to 86400 with no bad values
+    - All values are in the range 0 to 86400 inclusive with no bad values
 
     - For any specific DATE value, the INTERVAL_START values are sorted into ascending order
 
@@ -230,7 +230,7 @@ where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **10,675 files**, with 
 
     - Fraction of time in the aggregation time-interval that the loop detector is occupied (occupancy)
 
-    - Good values are in the range 0.0 to 1.0, while bad values are -1.0 (flagged with ERROR_FLAG = 1)
+    - Good values are in the range 0.0 to 1.0 inclusive, while bad values are -1.0 (flagged with ERROR_FLAG = 1)
 
     - N.B: Positive flow or speed measurements at zero occupancy are not flagged as errors
 
@@ -256,7 +256,7 @@ where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **10,675 files**, with 
 
     - ARIMA-smoothed occupancy
 
-    - Good values are in the range 0.0 to 1.0, while bad values are -1.0 (flagged with ERROR_FLAG = 1)
+    - Good values are in the range 0.0 to 1.0 inclusive, while bad values are -1.0 (flagged with ERROR_FLAG = 1)
 
 ------------------------------
 
