@@ -116,49 +116,61 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - STRING
 
-    - Time stamp (YYYY-MM-DDTHH:MM:SS.SSS; local time) for the lower limit of the time bin for the corresponding loop detector measurement
+    - Time stamp (YYYY-MM-DDTHH:MM:SS.SSS; local time) for the lower limit of the time bin for the corresponding loop detector measurements
 
-    - No bad values
+    - All values are valid time stamps with no bad values
+
+    - The values are sorted into ascending order
 
 `UPPER_BIN_LIMIT_TIMESTAMP`:
 
     - STRING
 
-    - Time stamp (YYYY-MM-DDTHH:MM:SS.SSS; local time) for the upper limit of the time bin for the corresponding loop detector measurement
+    - Time stamp (YYYY-MM-DDTHH:MM:SS.SSS; local time) for the upper limit of the time bin for the corresponding loop detector measurements
 
-    - No bad values
+    - All values are valid time stamps with no bad values
+
+    - The values are sorted into ascending order
 
 `BIN_MIDPOINT_TIMESTAMP`:
 
     - STRING
 
-    - Time stamp (YYYY-MM-DDTHH:MM:SS.SSS; local time) for the mid-point of the time bin for the corresponding loop detector measurement
+    - Time stamp (YYYY-MM-DDTHH:MM:SS.SSS; local time) for the mid-point of the time bin for the corresponding loop detector measurements
 
-    - No bad values
+    - All values are valid time stamps with no bad values
+
+    - The values are sorted into ascending order
 
 `LOWER_BIN_LIMIT_MJD`:
 
     - STRING
 
-    - Time stamp (Modified Julian Date; days; local time) for the lower limit of the time bin for the corresponding loop detector measurement
+    - Time stamp (Modified Julian Date; days; local time) for the lower limit of the time bin for the corresponding loop detector measurements
 
-    - No bad values
+    - All values are valid time stamps with no bad values
+
+    - The values are sorted into ascending order
 
 `UPPER_BIN_LIMIT_MJD`:
 
     - STRING
 
-    - Time stamp (Modified Julian Date; days; local time) for the upper limit of the time bin for the corresponding loop detector measurement
+    - Time stamp (Modified Julian Date; days; local time) for the upper limit of the time bin for the corresponding loop detector measurements
 
-    - No bad values
+    - All values are valid time stamps with no bad values
+
+    - The values are sorted into ascending order
 
 `BIN_MIDPOINT_MJD`:
 
     - STRING
 
-    - Time stamp (Modified Julian Date; days; local time) for the mid-point of the time bin for the corresponding loop detector measurement
+    - Time stamp (Modified Julian Date; days; local time) for the mid-point of the time bin for the corresponding loop detector measurements
 
-    - No bad values
+    - All values are valid time stamps with no bad values
+
+    - The values are sorted into ascending order
 
 ------------------------------
 
