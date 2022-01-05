@@ -46,7 +46,7 @@ The columns in each file are as follows:
 
     - All values are in the range -90.0 to 90.0 with no bad values
 
-    - The values are sorted
+    - The values are sorted into ascending order
 
 `LENGTH`:
 
@@ -136,7 +136,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Fl
 
     - All values are valid dates with no bad values
 
-    - The values are sorted
+    - The values are sorted into ascending order
 
 `INTERVAL_START`:
 
@@ -145,6 +145,8 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', 'LD.Fl
     - Time at the start of the aggregation time-interval (seconds after midnight local time)
 
     - All values are in the range 0 to 86400 with no bad values
+
+    - For any specific DATE value, the INTERVAL_START values are sorted into ascending order
 
 `FLOW`:
 
@@ -202,7 +204,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - All values are valid dates with no bad values
 
-    - The values are sorted
+    - The values are sorted into ascending order
 
 `INTERVAL_START`:
 
@@ -211,6 +213,8 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
     - Time at the start of the aggregation time-interval (seconds after midnight local time)
 
     - All values are in the range 0 to 86400 with no bad values
+
+    - For any specific DATE value, the INTERVAL_START values are sorted into ascending order
 
 `FLOW`:
 
