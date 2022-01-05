@@ -204,9 +204,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
     - Pixel values represent the vehicle count in the aggregation time-interval scaled to 1 hour (veh/hour; flow)
 
-    - Acceptable range: non-negative
-
-    - Bad values = -1.0 (flagged with the value 1 in the ".error_flag.fits" image)
+    - Good pixel values are non-negative, while bad pixel values are -1.0 (flagged with 1 in the ".error_flag.fits" image)
 
 `measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.occupancy.fits`
 
@@ -214,9 +212,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
     - Pixel values represent the fraction of time in the aggregation time-interval that the loop detector is occupied (occupancy)
 
-    - Acceptable range: 0.0 to 1.0
-
-    - Bad values = -1.0 (flagged with the value 1 in the ".error_flag.fits" image)
+    - Good pixel values are in the range 0.0 to 1.0 inclusive, while bad pixel values are -1.0 (flagged with 1 in the ".error_flag.fits" image)
 
     - N.B: Positive flow or speed measurements at zero occupancy are not flagged as errors
 
@@ -224,11 +220,9 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
     - FLOAT64
 
-    - Pixel values represent the average vehicle speed (km/h) in the aggregation time-interval
+    - Pixel values represent the mean vehicle speed (km/h) in the aggregation time-interval
 
-    - Acceptable range: non-negative
-
-    - Bad values = -1.0 (flagged with the value 1 in the ".error_flag.fits" image)
+    - Good pixel values are non-negative, while bad pixel values are -1.0 (flagged with 1 in the ".error_flag.fits" image)
 
 `measurements.raw.<DATA_SOURCE>.<COUNTRY>.<CITY>.error_flag.fits`:
 
@@ -236,7 +230,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy' or 'LD.Flow.LD.Occupancy.LD
 
     - Pixel values represent a flag indicating an error
 
-    - Acceptable values: 0 (no error) or 1 (error)
+    - All pixel values are 0 (no error) or 1 (error)
 
 ------------------------------
 
@@ -256,9 +250,7 @@ where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **22 sets of 3 files**.
 
     - Pixel values represent the ARIMA-smoothed flow (veh/hour)
 
-    - Acceptable range: non-negative
-
-    - Bad values = -1.0 (flagged with the value 1 in the ".error_flag.fits" image)
+    - Good pixel values are non-negative, while bad pixel values are -1.0 (flagged with 1 in the ".error_flag.fits" image)
 
 `measurements.ARIMA.<DATA_SOURCE>.<COUNTRY>.<CITY>.occupancy.fits`
 
@@ -266,9 +258,7 @@ where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **22 sets of 3 files**.
 
     - Pixel values represent the ARIMA-smoothed occupancy
 
-    - Acceptable range: 0.0 to 1.0
-
-    - Bad values = -1.0 (flagged with the value 1 in the ".error_flag.fits" image)
+    - Good pixel values are in the range 0.0 to 1.0 inclusive, while bad pixel values are -1.0 (flagged with 1 in the ".error_flag.fits" image)
 
     - N.B: Positive flow measurements at zero occupancy are not flagged as errors
 
@@ -278,7 +268,7 @@ where `DATA_SOURCE` is 'LD.Flow.LD.Occupancy'. There are **22 sets of 3 files**.
 
     - Pixel values represent a flag indicating an error
 
-    - Acceptable values: 0 (no error) or 1 (error)
+    - All pixel values are 0 (no error) or 1 (error)
 
 ------------------------------
 
