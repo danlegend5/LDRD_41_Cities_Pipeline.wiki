@@ -12,15 +12,15 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - Made up exclusively from characters in the set: {'_', '-', '+', '0', ..., '9', 'a', ..., 'z', 'A', ..., 'Z'}
 
+    - All values are unique
+
 `LONGITUDE`:
 
     - FLOAT64
 
     - Longitude (deg; WGS84) of the loop detector
 
-    - Acceptable range: -180.0 to 180.0
-
-    - No bad values
+    - All values are in the range -180.0 to 180.0 inclusive with no bad values
 
 `LATITUDE`:
 
@@ -28,49 +28,41 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - Latitude (deg; WGS84) of the loop detector
 
-    - Acceptable range: -90.0 to 90.0
+    - All values are in the range -90.0 to 90.0 inclusive with no bad values
 
-    - No bad values
+    - The values are sorted into ascending order
 
 `LENGTH`:
 
     - FLOAT64
 
-    - Length (km) of the corresponding link road
+    - Length (km) of the (link) road where the loop detector is located
 
-    - Acceptable range: positive
-
-    - No bad values
+    - All values are positive with no bad values
 
 `POSITION`:
 
     - FLOAT64
 
-    - Loop detector location as a ratio of the distance from the downstream intersection to the length of the link road
+    - Loop detector location as a ratio of the distance from the downstream intersection to the length of the (link) road where the loop detector is located
 
-    - Acceptable range: 0.0 to 1.0
-
-    - Bad values = -1.0
+    - Good values are in the range 0.0 to 1.0 inclusive, while bad values are -1.0
 
 `ROAD_CLASS`:
 
     - STRING
 
-    - Classification of the corresponding link road (from Open Street Maps)
+    - Classification of the (link) road where the loop detector is located (from Open Street Maps)
 
-    - Acceptable values from the set: {'living_street', 'motorway', 'motorway_link', 'primary', 'primary_link', 'residential', 'secondary', 'secondary_link', 'service', 'tertiary', 'tertiary_link', 'trunk', 'trunk_link', 'unclassified'}
-
-    - No bad values
+    - All values are from the set {'living_street', 'motorway', 'motorway_link', 'primary', 'primary_link', 'residential', 'secondary', 'secondary_link', 'service', 'tertiary', 'tertiary_link', 'trunk', 'trunk_link', 'unclassified'} with no bad values
 
 `SPEED_LIMIT`:
 
     - FLOAT64
 
-    - Speed limit (km/h) of the corresponding link road (from Open Street Maps)
+    - Speed limit (km/h) of the (link) road where the loop detector is located (from Open Street Maps)
 
-    - Acceptable range: positive
-
-    - Bad values = -1.0
+    - Good values are positive, while bad values are -1.0
 
 `NLANES`:
 
@@ -78,9 +70,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - Number of lanes covered by the loop detector
 
-    - Acceptable range: positive
-
-    - No bad values
+    - All values are positive with no bad values
 
 `LINK_ID`:
 
@@ -88,9 +78,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - An ID number for the corresponding link road
 
-    - Acceptable range: non-negative
-
-    - Bad values = -1
+    - Good values are non-negative, while bad values are -1
 
 `LINK_PTS_LONGITUDE`:
 
@@ -98,7 +86,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - Longitudes (deg; WGS84) of the points mapping out the corresponding link road
 
-    - Acceptable range: -180.0 to 180.0
+    - All values are in the range -180.0 to 180.0 inclusive with no bad values
 
 `LINK_PTS_LATITUDE`:
 
@@ -106,7 +94,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - Latitudes (deg; WGS84) of the points mapping out the corresponding link road
 
-    - Acceptable range: -90.0 to 90.0
+    - All values are in the range -90.0 to 90.0 inclusive with no bad values
 
 `LINK_PTS_FLAG`:
 
