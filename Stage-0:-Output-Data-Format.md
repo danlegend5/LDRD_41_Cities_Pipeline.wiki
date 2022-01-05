@@ -30,7 +30,7 @@ There are **41 files**, with a total of 23,767 rows, of which **23,766 correspon
 
     - All values are in the range -90.0 to 90.0 with no bad values
 
-    - The values are sorted
+    - The values are sorted in ascending order
 
     - Actual range: -37.87 to 54.70
 
