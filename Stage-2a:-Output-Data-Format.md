@@ -122,6 +122,8 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - The values are sorted into ascending order
 
+    - All values are unique
+
 `UPPER_BIN_LIMIT_TIMESTAMP`:
 
     - STRING
@@ -131,6 +133,8 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
     - All values are valid time stamps with no bad values
 
     - The values are sorted into ascending order
+
+    - All values are unique
 
 `BIN_MIDPOINT_TIMESTAMP`:
 
@@ -142,15 +146,19 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - The values are sorted into ascending order
 
+    - All values are unique
+
 `LOWER_BIN_LIMIT_MJD`:
 
     - STRING
 
     - Time stamp (Modified Julian Date; days; local time) for the lower limit of the time bin for the corresponding loop detector measurements
 
-    - All values are valid time stamps with no bad values
+    - All values are valid times with no bad values
 
     - The values are sorted into ascending order
+
+    - All values are unique
 
 `UPPER_BIN_LIMIT_MJD`:
 
@@ -158,9 +166,11 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - Time stamp (Modified Julian Date; days; local time) for the upper limit of the time bin for the corresponding loop detector measurements
 
-    - All values are valid time stamps with no bad values
+    - All values are valid times with no bad values
 
     - The values are sorted into ascending order
+
+    - All values are unique
 
 `BIN_MIDPOINT_MJD`:
 
@@ -168,9 +178,11 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - Time stamp (Modified Julian Date; days; local time) for the mid-point of the time bin for the corresponding loop detector measurements
 
-    - All values are valid time stamps with no bad values
+    - All values are valid times with no bad values
 
     - The values are sorted into ascending order
+
+    - All values are unique
 
 ------------------------------
 
