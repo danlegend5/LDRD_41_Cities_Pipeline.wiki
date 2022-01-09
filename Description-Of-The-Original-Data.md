@@ -10,21 +10,21 @@ The data on the **loop detector locations** are stored in the file `detectors.cs
 
 `detid` = Loop detector ID [some entries have spaces].
 
-`length` = Length (km) of the road where the loop detector is located [range 0.007 to 16.684].
+`length` = Length (km) of the road on which the loop detector is located [range 0.007 to 16.684].
 
 `pos` = Loop detector location as a distance (km) from the downstream intersection [some values are 'NA'; range 0.0 to 6.674].
 
-`fclass` = Classification of the road where the loop detector is located, as taken from Open Street Maps.
+`fclass` = Classification of the road on which the loop detector is located, as taken from Open Street Maps.
 
-`road` = Name of the road where the loop detector is located [many have unintelligible characters].
+`road` = Name of the road on which the loop detector is located [many have unintelligible characters].
 
-`limit` = Speed limit (km/h) of the road where the loop detector is located, as taken from Open Street Maps [not very reliable; some entries are 'NA', 0.0, or strings].
+`limit` = Speed limit (km/h) of the road on which the loop detector is located, as taken from Open Street Maps [not very reliable; some entries are 'NA', 0.0, or strings].
 
 `citycode` = City name [41 unique values; some are in uppercase letters, while others are in lowercase letters].
 
 `lanes` = Number of lanes covered by the loop detector.
 
-`linkid` = An ID number for the road where the loop detector is located [range 0 to 5268].
+`linkid` = An ID number for the road on which the loop detector is located [range 0 to 5268].
 
 `coords.x1` = Longitude (deg) of the loop detector [WGS84 - World geodetic system 1984].
 
