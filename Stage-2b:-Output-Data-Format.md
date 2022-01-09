@@ -52,7 +52,7 @@ The columns in each file are as follows:
 
     - FLOAT64
 
-    - Length (km) of the (link) road where the loop detector is located
+    - Length (km) of the (link) road on which the loop detector is located
 
     - All values are positive with no bad values
 
@@ -60,7 +60,7 @@ The columns in each file are as follows:
 
     - FLOAT64
 
-    - Loop detector location as a ratio of the distance from the downstream intersection to the length of the (link) road where the loop detector is located
+    - Loop detector location as a ratio of the distance from the downstream intersection to the length of the (link) road on which the loop detector is located
 
     - All values are in the range 0.0 to 1.0 inclusive with no bad values
 
@@ -68,7 +68,7 @@ The columns in each file are as follows:
 
     - STRING
 
-    - Classification of the (link) road where the loop detector is located (from Open Street Maps)
+    - Classification of the (link) road on which the loop detector is located (from Open Street Maps)
 
     - All values are from the set {'living_street', 'motorway', 'motorway_link', 'primary', 'primary_link', 'residential', 'secondary', 'secondary_link', 'service', 'tertiary', 'tertiary_link', 'trunk', 'trunk_link', 'unclassified'} with no bad values
 
@@ -76,7 +76,7 @@ The columns in each file are as follows:
 
     - FLOAT64
 
-    - Speed limit (km/h) of the (link) road where the loop detector is located (from Open Street Maps)
+    - Speed limit (km/h) of the (link) road on which the loop detector is located (from Open Street Maps)
 
     - Good values are positive, while bad values are -1.0
 
