@@ -1,4 +1,4 @@
-The data on the **loop detector locations**, and their corresponding (link) roads where they are located, are stored in FITS binary table files with names of the form:
+The data on the **loop detector locations**, and the corresponding (link) roads where they are located, are stored in FITS binary table files with names of the form:
 
 `<config.output_dir>/s2b.Loop.Detector.Locations/detectors.<DATA_SOURCE>.<COUNTRY>.<CITY>.fits`
 
