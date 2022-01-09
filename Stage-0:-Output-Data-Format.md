@@ -38,7 +38,7 @@ There are **41 files**, with a total of 23,767 rows, of which **23,766 correspon
 
     - FLOAT64
 
-    - Length (km) of the (link) road where the loop detector is located
+    - Length (km) of the (link) road on which the loop detector is located
 
     - All values are positive with no bad values
 
@@ -58,13 +58,13 @@ There are **41 files**, with a total of 23,767 rows, of which **23,766 correspon
 
     - STRING
 
-    - Classification of the (link) road where the loop detector is located (from Open Street Maps)
+    - Classification of the (link) road on which the loop detector is located (from Open Street Maps)
 
 `SPEED_LIMIT`:
 
     - FLOAT64
 
-    - Speed limit (km/h) of the (link) road where the loop detector is located (from Open Street Maps)
+    - Speed limit (km/h) of the (link) road on which the loop detector is located (from Open Street Maps)
 
     - Good values are positive, while bad values are -1.0
 
