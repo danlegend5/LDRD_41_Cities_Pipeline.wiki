@@ -100,7 +100,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - INT32 100-element vector
 
-    - Vector of flags indicating which points map out the corresponding link road
+    - Flags indicating which points map out the corresponding link road
 
     - All values are 0 (ignore) or 1 (point on the link road)
 
