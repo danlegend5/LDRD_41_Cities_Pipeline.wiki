@@ -110,7 +110,7 @@ There are **41 files**, with a total of 23,767 rows, of which **23,766 correspon
 
     - INT32 100-element vector
 
-    - Vector of flags indicating which points map out the corresponding link road
+    - Flags indicating which points map out the corresponding link road
 
     - All values are 0 (ignore) or 1 (point on the link road)
 
