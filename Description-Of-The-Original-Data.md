@@ -42,7 +42,7 @@ The data **on the roads where the loop detectors are located** are stored in the
 
 `piece` = Ignore.
 
-`id` = An ID number for the link road the point belongs to [range 0 to 5223].
+`id` = An ID number for the link road that the point belongs to [range 0 to 5223].
 
 `group` = Ignore.
 
