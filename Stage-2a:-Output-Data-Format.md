@@ -202,7 +202,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - FLOAT64
 
-    - Pixel values represent the vehicle count in the aggregation time-interval scaled to 1 hour (veh/hour; flow)
+    - Each pixel value represents the vehicle count in the corresponding aggregation time-interval scaled to 1 hour (veh/hour; flow)
 
     - Good pixel values are non-negative, while bad pixel values are -1.0 (flagged with 1 in the ".error_flag.fits" image)
 
@@ -210,7 +210,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - FLOAT64
 
-    - Pixel values represent the fraction of time in the aggregation time-interval that the loop detector is occupied (occupancy)
+    - Each pixel value represents the fraction of time in the corresponding aggregation time-interval that the loop detector is occupied (occupancy)
 
     - Good pixel values are in the range 0.0 to 1.0 inclusive, while bad pixel values are -1.0 (flagged with 1 in the ".error_flag.fits" image)
 
@@ -220,7 +220,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - FLOAT64
 
-    - Pixel values represent the mean vehicle speed (km/h) in the aggregation time-interval
+    - Each pixel value represents the mean vehicle speed (km/h) in the corresponding aggregation time-interval
 
     - Good pixel values are non-negative, while bad pixel values are -1.0 (flagged with 1 in the ".error_flag.fits" image)
 
@@ -228,7 +228,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', 'LD.Flow.LD.Speed', or 'LD
 
     - INT32
 
-    - Pixel values represent a flag indicating an error
+    - Each pixel value represents a flag indicating an error
 
     - All pixel values are 0 (no error) or 1 (error)
 
@@ -250,7 +250,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', or 'LD.Flow.LD.Speed'. The
 
     - FLOAT64
 
-    - Pixel values represent the ARIMA-smoothed flow (veh/hour)
+    - Each pixel value represents the ARIMA-smoothed flow (veh/hour)
 
     - Good pixel values are non-negative, while bad pixel values are -1.0 (flagged with 1 in the ".error_flag.fits" image)
 
@@ -258,7 +258,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', or 'LD.Flow.LD.Speed'. The
 
     - FLOAT64
 
-    - Pixel values represent the ARIMA-smoothed occupancy
+    - Each pixel value represents the ARIMA-smoothed occupancy
 
     - Good pixel values are in the range 0.0 to 1.0 inclusive, while bad pixel values are -1.0 (flagged with 1 in the ".error_flag.fits" image)
 
@@ -268,7 +268,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', or 'LD.Flow.LD.Speed'. The
 
     - FLOAT64
 
-    - Pixel values represent the ARIMA-smoothed mean vehicle speed (km/h) in the aggregation time-interval
+    - Each pixel value represents the ARIMA-smoothed mean vehicle speed (km/h) in the aggregation time-interval
 
     - Good pixel values are non-negative, while bad pixel values are -1.0 (flagged with 1 in the ".error_flag.fits" image)
 
@@ -276,7 +276,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', or 'LD.Flow.LD.Speed'. The
 
     - INT32
 
-    - Pixel values represent a flag indicating an error
+    - Each pixel value represents a flag indicating an error
 
     - All pixel values are 0 (no error) or 1 (error)
 
