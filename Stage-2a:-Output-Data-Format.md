@@ -268,7 +268,7 @@ where `DATA_SOURCE` is one of 'LD.Flow.LD.Occupancy', or 'LD.Flow.LD.Speed'. The
 
     - FLOAT64
 
-    - Each pixel value represents the ARIMA-smoothed mean vehicle speed (km/h) in the aggregation time-interval
+    - Each pixel value represents the ARIMA-smoothed mean vehicle speed (km/h) in the corresponding aggregation time-interval
 
     - Good pixel values are non-negative, while bad pixel values are -1.0 (flagged with 1 in the ".error_flag.fits" image)
 
